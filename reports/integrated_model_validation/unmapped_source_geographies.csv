@@ -1,0 +1,2 @@
+Source,Country,Country_M49,Geography_Status,Records,First_Year,Last_Year,Included_In_Fact_Food,Included_In_Country_Year_Join
+FAOSTAT,China,159,China aggregate (FAOSTAT code 159); not mapped to mainland China,225,2010,2024,True,False

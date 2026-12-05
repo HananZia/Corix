@@ -1,0 +1,30 @@
+Country,Total_Records,Missing_Generation,Missing_Capacity,Missing_Emissions,Missing_Intensity
+Argentina,256,0,32,16,17
+Australia,240,0,32,16,32
+Bangladesh,272,0,32,16,76
+Brazil,256,0,32,16,18
+Canada,256,0,32,16,16
+China,256,0,32,16,16
+Egypt,240,0,48,16,48
+Ethiopia,272,0,64,16,99
+France,272,0,32,16,16
+Germany,272,0,35,16,18
+India,256,0,32,16,16
+Indonesia,256,0,46,16,20
+Iran,255,0,56,16,16
+Italy,272,0,32,16,32
+Japan,256,0,32,16,33
+Kenya,272,0,64,16,68
+Mexico,256,0,32,16,16
+Nepal,255,0,60,15,120
+Nigeria,272,0,48,16,106
+Pakistan,256,0,32,16,16
+Saudi Arabia,224,0,59,16,71
+South Africa,256,0,32,16,27
+Spain,272,0,32,16,25
+Thailand,240,0,48,16,16
+Türkiye,272,0,38,16,36
+United Arab Emirates,236,0,60,16,69
+United Kingdom,266,0,32,16,24
+United States,272,0,32,16,16
+Viet Nam,256,0,44,16,32

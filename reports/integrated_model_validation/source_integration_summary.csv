@@ -1,0 +1,5 @@
+Source,Input_Records,Integration_Method,Integrated_Grain
+World Bank,480,Country-year base,Country-year
+FAOSTAT,6300,Pivot by crop and indicator,Country-year
+Ember,7492,Total generation metrics plus individual generation-source shares,Country-year
+UN Comtrade,6075,Trade value pivot by selected commodity and flow,Country-year

@@ -1,0 +1,53 @@
+column,domain,unit,source,grain,definition,non_null,missing,missing_pct,min,max
+Country_Name,Identifier,Text,World Bank,Country,Country display name,480,0,0.0,,
+Country_ISO3,Identifier,ISO 3166-1 alpha-3,World Bank,Country,Primary country key,480,0,0.0,,
+Year,Identifier,Calendar year,Model dimension,Year,Observation year (2010-2025),480,0,0.0,2010.0,2025.0
+water_stress,Water,Percent (%),World Bank (ER.H2O.FWST.ZS),Country-year,Freshwater withdrawal as a proportion of available freshwater resources,390,90,18.75,1.464112726,1781.515152
+average_precipitation,Climate,mm per year,World Bank (AG.LND.PRCP.MM),Country-year,Long-term or annual average precipitation in depth,390,90,18.75,18.1,2702.0
+gdp_current_usd,Economy,Current USD,World Bank (NY.GDP.MKTP.CD),Country-year,Gross domestic product in current US dollars,479,1,0.21,16002656434.4746,30769700000000.0
+inflation,Economy,Percent (%),World Bank (FP.CPI.TOTL.ZG),Country-year,"Consumer price inflation, annual percentage",470,10,2.08,-2.07940317940943,219.883929014578
+population,Economy,Persons,World Bank (SP.POP.TOTL),Country-year,Total national population,480,0,0.0,6869838.0,1463865525.0
+Food_Maize_Area_harvested,Food,ha,FAOSTAT,Country-year,Maize area harvested (standard M49-mapped countries only; CHN M49=159 excluded),390,90,18.75,21.0,35390550.0
+Food_Maize_Production,Food,tonnes (t),FAOSTAT,Country-year,Maize production quantity (standard M49-mapped countries only; CHN M49=159 excluded),390,90,18.75,144.48,412262180.0
+Food_Maize_Yield,Food,kg/ha,FAOSTAT,Country-year,Maize yield per hectare (standard M49-mapped countries only; CHN M49=159 excluded),390,90,18.75,1428.4,36761.9
+Food_Rice_Area_harvested,Food,ha,FAOSTAT,Country-year,Rice area harvested (standard M49-mapped countries only; CHN M49=159 excluded),344,136,28.33,0.0,50511930.0
+Food_Rice_Production,Food,tonnes (t),FAOSTAT,Country-year,Rice production quantity (standard M49-mapped countries only; CHN M49=159 excluded),344,136,28.33,0.0,217867864.16
+Food_Rice_Yield,Food,kg/ha,FAOSTAT,Country-year,Rice yield per hectare (standard M49-mapped countries only; CHN M49=159 excluded),337,143,29.79,141.7,9620.3
+Food_Soybeans_Area_harvested,Food,ha,FAOSTAT,Country-year,Soybeans area harvested (standard M49-mapped countries only; CHN M49=159 excluded),360,120,25.0,5.0,45906902.0
+Food_Soybeans_Production,Food,tonnes (t),FAOSTAT,Country-year,Soybeans production quantity (standard M49-mapped countries only; CHN M49=159 excluded),360,120,25.0,3.0,152144238.0
+Food_Soybeans_Yield,Food,kg/ha,FAOSTAT,Country-year,Soybeans yield per hectare (standard M49-mapped countries only; CHN M49=159 excluded),360,120,25.0,536.6,4420.6
+Food_Sugar_cane_Area_harvested,Food,ha,FAOSTAT,Country-year,Sugar cane area harvested (standard M49-mapped countries only; CHN M49=159 excluded),278,202,42.08,2.0,10419678.0
+Food_Sugar_cane_Production,Food,tonnes (t),FAOSTAT,Country-year,Sugar cane production quantity (standard M49-mapped countries only; CHN M49=159 excluded),278,202,42.08,100.0,782058236.0
+Food_Sugar_cane_Yield,Food,kg/ha,FAOSTAT,Country-year,Sugar cane yield per hectare (standard M49-mapped countries only; CHN M49=159 excluded),278,202,42.08,16831.7,116761.7
+Food_Wheat_Area_harvested,Food,ha,FAOSTAT,Country-year,Wheat area harvested (standard M49-mapped countries only; CHN M49=159 excluded),345,135,28.12,1150.0,31832884.0
+Food_Wheat_Production,Food,tonnes (t),FAOSTAT,Country-year,Wheat production quantity (standard M49-mapped countries only; CHN M49=159 excluded),345,135,28.12,1000.0,113292368.0
+Food_Wheat_Yield,Food,kg/ha,FAOSTAT,Country-year,Wheat yield per hectare (standard M49-mapped countries only; CHN M49=159 excluded),345,135,28.12,869.6,8976.0
+Energy_Total_Generation_TWh,Energy,TWh,Ember,Country-year,Total annual electricity generation,463,17,3.54,3.18,10505.74
+Energy_Total_Capacity_GW,Energy,GW,Ember,Country-year,Total installed electricity generation capacity,455,25,5.21,0.7300000000000001,3726.51
+Energy_Total_Emissions_MtCO2e,Energy,MtCO2e,Ember,Country-year,Total power-sector greenhouse gas emissions,463,17,3.54,0.076,5603.628
+Energy_Total_Intensity_gCO2e_kWh,Energy,gCO2e/kWh,Ember,Country-year,Power-sector carbon emissions intensity per kWh generated,463,17,3.54,23.292,807.604
+Energy_Share_Bioenergy_Percent,Energy,Percent (%),Ember,Country-year,Share of total electricity generation from Bioenergy (individual non-aggregated source),463,17,3.54,0.0,14.092
+Energy_Share_Coal_Percent,Energy,Percent (%),Ember,Country-year,Share of total electricity generation from Coal (individual non-aggregated source),463,17,3.54,0.0,93.783
+Energy_Share_Gas_Percent,Energy,Percent (%),Ember,Country-year,Share of total electricity generation from Gas (individual non-aggregated source),463,17,3.54,0.0,99.977
+Energy_Share_Hydro_Percent,Energy,Percent (%),Ember,Country-year,Share of total electricity generation from Hydro (individual non-aggregated source),431,49,10.21,0.245,99.711
+Energy_Share_Nuclear_Percent,Energy,Percent (%),Ember,Country-year,Share of total electricity generation from Nuclear (individual non-aggregated source),378,102,21.25,0.0,77.932
+Energy_Share_Other_fossil_Percent,Energy,Percent (%),Ember,Country-year,Share of total electricity generation from Other fossil (individual non-aggregated source),463,17,3.54,0.0,55.389
+Energy_Share_Other_renewables_Percent,Energy,Percent (%),Ember,Country-year,Share of total electricity generation from Other renewables (individual non-aggregated source),201,279,58.13,0.0,48.45
+Energy_Share_Solar_Percent,Energy,Percent (%),Ember,Country-year,Share of total electricity generation from Solar (individual non-aggregated source),463,17,3.54,0.0,21.862
+Energy_Share_Wind_Percent,Energy,Percent (%),Ember,Country-year,Share of total electricity generation from Wind (individual non-aggregated source),463,17,3.54,0.0,29.436
+Exports_Crude_Petroleum_USD,Trade,USD,UN Comtrade (World partner),Country-year,Exports of Crude Petroleum to World partner,390,90,18.75,101.0,305237240213.0
+Exports_Maize_USD,Trade,USD,UN Comtrade (World partner),Country-year,Exports of Maize to World partner,427,53,11.04,232.217,19112372560.0
+Exports_Petroleum_Gases_USD,Trade,USD,UN Comtrade (World partner),Country-year,Exports of Petroleum Gases to World partner,424,56,11.67,2.384,96272764568.0
+Exports_Refined_Petroleum_USD,Trade,USD,UN Comtrade (World partner),Country-year,Exports of Refined Petroleum to World partner,443,37,7.71,47.0,135405081430.0
+Exports_Rice_USD,Trade,USD,UN Comtrade (World partner),Country-year,Exports of Rice to World partner,443,37,7.71,1.68,12050606244.135
+Exports_Soybeans_USD,Trade,USD,UN Comtrade (World partner),Country-year,Exports of Soybeans to World partner,428,52,10.83,10.0,53244619427.0
+Exports_Wheat_USD,Trade,USD,UN Comtrade (World partner),Country-year,Exports of Wheat to World partner,390,90,18.75,1.0,11148795233.0
+Imports_Crude_Petroleum_USD,Trade,USD,UN Comtrade (World partner),Country-year,Imports of Crude Petroleum from World partner,391,89,18.54,4.0,365512019551.0
+Imports_Maize_USD,Trade,USD,UN Comtrade (World partner),Country-year,Imports of Maize from World partner,457,23,4.79,1034053.0,9016159307.0
+Imports_Petroleum_Gases_USD,Trade,USD,UN Comtrade (World partner),Country-year,Imports of Petroleum Gases from World partner,457,23,4.79,33965.0,90727470395.0
+Imports_Refined_Petroleum_USD,Trade,USD,UN Comtrade (World partner),Country-year,Imports of Refined Petroleum from World partner,457,23,4.79,96868738.0,94483060984.0
+Imports_Rice_USD,Trade,USD,UN Comtrade (World partner),Country-year,Imports of Rice from World partner,457,23,4.79,90801.95,2710255303.0
+Imports_Soybeans_USD,Trade,USD,UN Comtrade (World partner),Country-year,Imports of Soybeans from World partner,457,23,4.79,1631.0,61235992820.0
+Imports_Wheat_USD,Trade,USD,UN Comtrade (World partner),Country-year,Imports of Wheat from World partner,454,26,5.42,47.991,4442761266.927
+Trade_Selected_Commodities_Imports_USD,Trade,USD,UN Comtrade (World partner),Country-year,Sum of import values across the 7 selected commodities (not total national imports),457,23,4.79,934182748.0,550586223950.0
+Trade_Selected_Commodities_Exports_USD,Trade,USD,UN Comtrade (World partner),Country-year,Sum of export values across the 7 selected commodities (not total national exports),457,23,4.79,598.46,412460789140.0

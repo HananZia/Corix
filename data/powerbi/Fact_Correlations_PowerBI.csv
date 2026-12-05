@@ -1,0 +1,316 @@
+analysis_level,var_x,var_y,spearman_rho,p_value,pairwise_n,countries_represented
+Pooled country-year (2010-2025),water_stress,average_precipitation,-0.5699,5.823259528117609e-35,390,30
+Pooled country-year (2010-2025),water_stress,GDP_Per_Capita_USD,-0.0369,0.4677942586391915,390,30
+Pooled country-year (2010-2025),water_stress,inflation,0.042,0.41309291602893766,382,30
+Pooled country-year (2010-2025),water_stress,population,0.0646,0.203201297084227,390,30
+Pooled country-year (2010-2025),water_stress,Food_Wheat_Yield,0.2382,3.162488610275749e-05,299,23
+Pooled country-year (2010-2025),water_stress,Food_Maize_Yield,0.1895,0.0004610484405699194,338,26
+Pooled country-year (2010-2025),water_stress,Food_Rice_Yield,0.1123,0.05573817331679565,291,23
+Pooled country-year (2010-2025),water_stress,Energy_Total_Generation_TWh,0.0995,0.0534938050431865,377,29
+Pooled country-year (2010-2025),water_stress,Energy_Total_Intensity_gCO2e_kWh,0.4146,4.2799669750046006e-17,377,29
+Pooled country-year (2010-2025),water_stress,Energy_Renewable_Share_Percent,-0.4092,1.191482390113095e-16,377,29
+Pooled country-year (2010-2025),water_stress,Energy_Fossil_Share_Percent,0.4111,8.309125480082341e-17,377,29
+Pooled country-year (2010-2025),water_stress,Selected_Trade_Balance_USD,-0.1871,0.00024019863825868175,381,30
+Pooled country-year (2010-2025),water_stress,Trade_Selected_Food_Balance_USD,-0.4538,1.1929720834222157e-20,379,30
+Pooled country-year (2010-2025),water_stress,Trade_Selected_Energy_Balance_USD,-0.0816,0.1170186271134369,370,30
+Pooled country-year (2010-2025),average_precipitation,GDP_Per_Capita_USD,-0.2627,1.401783409406006e-07,390,30
+Pooled country-year (2010-2025),average_precipitation,inflation,-0.0843,0.1000992319418603,382,30
+Pooled country-year (2010-2025),average_precipitation,population,0.4392,8.10803464371929e-20,390,30
+Pooled country-year (2010-2025),average_precipitation,Food_Wheat_Yield,-0.1434,0.01307509903674319,299,23
+Pooled country-year (2010-2025),average_precipitation,Food_Maize_Yield,-0.3964,3.661604324961768e-14,338,26
+Pooled country-year (2010-2025),average_precipitation,Food_Rice_Yield,-0.1344,0.021836530153445315,291,23
+Pooled country-year (2010-2025),average_precipitation,Energy_Total_Generation_TWh,0.0583,0.2586017106595429,377,29
+Pooled country-year (2010-2025),average_precipitation,Energy_Total_Intensity_gCO2e_kWh,-0.2073,4.9791944919124105e-05,377,29
+Pooled country-year (2010-2025),average_precipitation,Energy_Renewable_Share_Percent,0.2492,9.551640896807896e-07,377,29
+Pooled country-year (2010-2025),average_precipitation,Energy_Fossil_Share_Percent,-0.2578,3.877038245384171e-07,377,29
+Pooled country-year (2010-2025),average_precipitation,Selected_Trade_Balance_USD,-0.2933,5.351379053682896e-09,381,30
+Pooled country-year (2010-2025),average_precipitation,Trade_Selected_Food_Balance_USD,0.0291,0.5717096770764397,379,30
+Pooled country-year (2010-2025),average_precipitation,Trade_Selected_Energy_Balance_USD,-0.3316,6.00683597436186e-11,370,30
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,inflation,-0.5958,2.1368082051460457e-46,469,30
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,population,-0.3467,5.656575327689992e-15,479,30
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,Food_Wheat_Yield,0.5374,3.284182688127187e-27,345,23
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,Food_Maize_Yield,0.6983,2.6966990928656618e-58,390,26
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,Food_Rice_Yield,0.5431,2.9725983401895665e-27,337,23
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,Energy_Total_Generation_TWh,0.5769,2.47005874752922e-42,462,29
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,Energy_Total_Intensity_gCO2e_kWh,-0.0029,0.9504753438227853,462,29
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,Energy_Renewable_Share_Percent,-0.1359,0.0034320422625122595,462,29
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,Energy_Fossil_Share_Percent,-0.0113,0.80914699619144,462,29
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,Selected_Trade_Balance_USD,-0.0856,0.06763676312338662,457,30
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,Trade_Selected_Food_Balance_USD,0.0821,0.08038142900201672,455,30
+Pooled country-year (2010-2025),GDP_Per_Capita_USD,Trade_Selected_Energy_Balance_USD,-0.1169,0.013462505348293187,446,30
+Pooled country-year (2010-2025),inflation,population,0.2155,2.4191416327778525e-06,470,30
+Pooled country-year (2010-2025),inflation,Food_Wheat_Yield,-0.4195,8.575919877758691e-16,337,23
+Pooled country-year (2010-2025),inflation,Food_Maize_Yield,-0.3218,1.1923988721923183e-10,382,26
+Pooled country-year (2010-2025),inflation,Food_Rice_Yield,-0.1708,0.0018787718039687295,329,23
+Pooled country-year (2010-2025),inflation,Energy_Total_Generation_TWh,-0.446,1.6000489030979987e-23,453,29
+Pooled country-year (2010-2025),inflation,Energy_Total_Intensity_gCO2e_kWh,-0.0399,0.39729439416815954,453,29
+Pooled country-year (2010-2025),inflation,Energy_Renewable_Share_Percent,0.1117,0.017396715677496104,453,29
+Pooled country-year (2010-2025),inflation,Energy_Fossil_Share_Percent,0.0172,0.7145294601668504,453,29
+Pooled country-year (2010-2025),inflation,Selected_Trade_Balance_USD,0.3276,1.2069082019778653e-12,447,30
+Pooled country-year (2010-2025),inflation,Trade_Selected_Food_Balance_USD,0.0166,0.7271123275301581,445,30
+Pooled country-year (2010-2025),inflation,Trade_Selected_Energy_Balance_USD,0.3411,2.431181329655412e-13,436,30
+Pooled country-year (2010-2025),population,Food_Wheat_Yield,-0.1406,0.008945043840845216,345,23
+Pooled country-year (2010-2025),population,Food_Maize_Yield,-0.2787,2.1732022418154126e-08,390,26
+Pooled country-year (2010-2025),population,Food_Rice_Yield,0.025,0.6472957709796481,337,23
+Pooled country-year (2010-2025),population,Energy_Total_Generation_TWh,0.3354,1.241784976631201e-13,463,29
+Pooled country-year (2010-2025),population,Energy_Total_Intensity_gCO2e_kWh,0.1826,7.748723442281905e-05,463,29
+Pooled country-year (2010-2025),population,Energy_Renewable_Share_Percent,-0.0391,0.40075313416930225,463,29
+Pooled country-year (2010-2025),population,Energy_Fossil_Share_Percent,0.0752,0.10616057457290294,463,29
+Pooled country-year (2010-2025),population,Selected_Trade_Balance_USD,-0.3638,9.445391029697285e-16,457,30
+Pooled country-year (2010-2025),population,Trade_Selected_Food_Balance_USD,-0.1444,0.0020106894560259483,455,30
+Pooled country-year (2010-2025),population,Trade_Selected_Energy_Balance_USD,-0.3574,6.90368610109153e-15,446,30
+Pooled country-year (2010-2025),Food_Wheat_Yield,Food_Maize_Yield,0.438,6.662021896656756e-17,330,22
+Pooled country-year (2010-2025),Food_Wheat_Yield,Food_Rice_Yield,0.4168,1.0649952062182705e-13,292,20
+Pooled country-year (2010-2025),Food_Wheat_Yield,Energy_Total_Generation_TWh,0.4478,2.031383661420741e-18,345,23
+Pooled country-year (2010-2025),Food_Wheat_Yield,Energy_Total_Intensity_gCO2e_kWh,0.0771,0.15282403025623378,345,23
+Pooled country-year (2010-2025),Food_Wheat_Yield,Energy_Renewable_Share_Percent,-0.2105,8.121226811719913e-05,345,23
+Pooled country-year (2010-2025),Food_Wheat_Yield,Energy_Fossil_Share_Percent,0.0334,0.5364676374683418,345,23
+Pooled country-year (2010-2025),Food_Wheat_Yield,Selected_Trade_Balance_USD,-0.3967,6.965278015966801e-14,330,23
+Pooled country-year (2010-2025),Food_Wheat_Yield,Trade_Selected_Food_Balance_USD,-0.2255,3.7575742239569136e-05,328,23
+Pooled country-year (2010-2025),Food_Wheat_Yield,Trade_Selected_Energy_Balance_USD,-0.3483,1.569008812962758e-10,319,23
+Pooled country-year (2010-2025),Food_Maize_Yield,Food_Rice_Yield,0.6187,5.545154701794699e-37,337,23
+Pooled country-year (2010-2025),Food_Maize_Yield,Energy_Total_Generation_TWh,0.3565,1.1220720071826328e-12,375,25
+Pooled country-year (2010-2025),Food_Maize_Yield,Energy_Total_Intensity_gCO2e_kWh,0.0061,0.906380141552112,375,25
+Pooled country-year (2010-2025),Food_Maize_Yield,Energy_Renewable_Share_Percent,-0.1947,0.00014813609477733056,375,25
+Pooled country-year (2010-2025),Food_Maize_Yield,Energy_Fossil_Share_Percent,0.0698,0.17727675686408217,375,25
+Pooled country-year (2010-2025),Food_Maize_Yield,Selected_Trade_Balance_USD,-0.0313,0.5468423013744301,373,26
+Pooled country-year (2010-2025),Food_Maize_Yield,Trade_Selected_Food_Balance_USD,-0.0096,0.8530859509135998,371,26
+Pooled country-year (2010-2025),Food_Maize_Yield,Trade_Selected_Energy_Balance_USD,-0.0149,0.7768815952450004,362,26
+Pooled country-year (2010-2025),Food_Rice_Yield,Energy_Total_Generation_TWh,0.4263,1.1915552981565897e-15,322,22
+Pooled country-year (2010-2025),Food_Rice_Yield,Energy_Total_Intensity_gCO2e_kWh,-0.1135,0.04187397818514485,322,22
+Pooled country-year (2010-2025),Food_Rice_Yield,Energy_Renewable_Share_Percent,0.0438,0.43385950726579164,322,22
+Pooled country-year (2010-2025),Food_Rice_Yield,Energy_Fossil_Share_Percent,-0.0872,0.1183072445024172,322,22
+Pooled country-year (2010-2025),Food_Rice_Yield,Selected_Trade_Balance_USD,-0.2605,2.226016851388949e-06,321,23
+Pooled country-year (2010-2025),Food_Rice_Yield,Trade_Selected_Food_Balance_USD,-0.1816,0.0011188996515024332,319,23
+Pooled country-year (2010-2025),Food_Rice_Yield,Trade_Selected_Energy_Balance_USD,-0.2193,9.904266884072464e-05,310,23
+Pooled country-year (2010-2025),Energy_Total_Generation_TWh,Energy_Total_Intensity_gCO2e_kWh,0.1747,0.00015813918647915721,463,29
+Pooled country-year (2010-2025),Energy_Total_Generation_TWh,Energy_Renewable_Share_Percent,-0.1217,0.008774544951011546,463,29
+Pooled country-year (2010-2025),Energy_Total_Generation_TWh,Energy_Fossil_Share_Percent,0.0007,0.9878636507675944,463,29
+Pooled country-year (2010-2025),Energy_Total_Generation_TWh,Selected_Trade_Balance_USD,-0.4174,5.0595526432341137e-20,441,29
+Pooled country-year (2010-2025),Energy_Total_Generation_TWh,Trade_Selected_Food_Balance_USD,-0.0427,0.37164908812083264,439,29
+Pooled country-year (2010-2025),Energy_Total_Generation_TWh,Trade_Selected_Energy_Balance_USD,-0.4537,3.227081901000402e-23,430,29
+Pooled country-year (2010-2025),Energy_Total_Intensity_gCO2e_kWh,Energy_Renewable_Share_Percent,-0.822,8.78297713888863e-115,463,29
+Pooled country-year (2010-2025),Energy_Total_Intensity_gCO2e_kWh,Energy_Fossil_Share_Percent,0.9178,4.5029365210172395e-187,463,29
+Pooled country-year (2010-2025),Energy_Total_Intensity_gCO2e_kWh,Selected_Trade_Balance_USD,-0.0625,0.19025271110060304,441,29
+Pooled country-year (2010-2025),Energy_Total_Intensity_gCO2e_kWh,Trade_Selected_Food_Balance_USD,-0.2635,2.0780169363641954e-08,439,29
+Pooled country-year (2010-2025),Energy_Total_Intensity_gCO2e_kWh,Trade_Selected_Energy_Balance_USD,-0.0034,0.9438374531828506,430,29
+Pooled country-year (2010-2025),Energy_Renewable_Share_Percent,Energy_Fossil_Share_Percent,-0.9054,1.1284966569031509e-173,463,29
+Pooled country-year (2010-2025),Energy_Renewable_Share_Percent,Selected_Trade_Balance_USD,-0.004,0.9336499992553655,441,29
+Pooled country-year (2010-2025),Energy_Renewable_Share_Percent,Trade_Selected_Food_Balance_USD,0.2018,2.0448773135653498e-05,439,29
+Pooled country-year (2010-2025),Energy_Renewable_Share_Percent,Trade_Selected_Energy_Balance_USD,-0.062,0.19972658615319977,430,29
+Pooled country-year (2010-2025),Energy_Fossil_Share_Percent,Selected_Trade_Balance_USD,0.1051,0.027349778154721102,441,29
+Pooled country-year (2010-2025),Energy_Fossil_Share_Percent,Trade_Selected_Food_Balance_USD,-0.3167,1.1025484001732911e-11,439,29
+Pooled country-year (2010-2025),Energy_Fossil_Share_Percent,Trade_Selected_Energy_Balance_USD,0.1801,0.00017338240028005056,430,29
+Pooled country-year (2010-2025),Selected_Trade_Balance_USD,Trade_Selected_Food_Balance_USD,0.2849,6.057661290863501e-10,455,30
+Pooled country-year (2010-2025),Selected_Trade_Balance_USD,Trade_Selected_Energy_Balance_USD,0.9757,6.260175510628119e-295,446,30
+Pooled country-year (2010-2025),Trade_Selected_Food_Balance_USD,Trade_Selected_Energy_Balance_USD,0.1536,0.0011686107423167684,444,30
+"Between-country means (2010-2022, max n=30)",water_stress,average_precipitation,-0.576,0.0008663354585571732,30,30
+"Between-country means (2010-2022, max n=30)",water_stress,GDP_Per_Capita_USD,-0.0407,0.8308578560214513,30,30
+"Between-country means (2010-2022, max n=30)",water_stress,inflation,-0.0287,0.880338585135367,30,30
+"Between-country means (2010-2022, max n=30)",water_stress,population,0.0612,0.7480936237982676,30,30
+"Between-country means (2010-2022, max n=30)",water_stress,Food_Wheat_Yield,0.2678,0.21669824664481468,23,23
+"Between-country means (2010-2022, max n=30)",water_stress,Food_Maize_Yield,0.1884,0.3567470170788151,26,26
+"Between-country means (2010-2022, max n=30)",water_stress,Food_Rice_Yield,-0.0168,0.9393596194740437,23,23
+"Between-country means (2010-2022, max n=30)",water_stress,Energy_Total_Generation_TWh,0.099,0.6093404638385995,29,29
+"Between-country means (2010-2022, max n=30)",water_stress,Energy_Total_Intensity_gCO2e_kWh,0.4005,0.03132790187308141,29,29
+"Between-country means (2010-2022, max n=30)",water_stress,Energy_Renewable_Share_Percent,-0.4232,0.022186734863098325,29,29
+"Between-country means (2010-2022, max n=30)",water_stress,Energy_Fossil_Share_Percent,0.4118,0.02643693631806141,29,29
+"Between-country means (2010-2022, max n=30)",water_stress,Selected_Trade_Balance_USD,-0.18,0.3412523548230721,30,30
+"Between-country means (2010-2022, max n=30)",water_stress,Trade_Selected_Food_Balance_USD,-0.4554,0.011445695272747879,30,30
+"Between-country means (2010-2022, max n=30)",water_stress,Trade_Selected_Energy_Balance_USD,-0.1083,0.5687567157299825,30,30
+"Between-country means (2010-2022, max n=30)",average_precipitation,GDP_Per_Capita_USD,-0.2801,0.13384378820520143,30,30
+"Between-country means (2010-2022, max n=30)",average_precipitation,inflation,-0.095,0.6175475919174652,30,30
+"Between-country means (2010-2022, max n=30)",average_precipitation,population,0.4354,0.016188118140262775,30,30
+"Between-country means (2010-2022, max n=30)",average_precipitation,Food_Wheat_Yield,-0.1462,0.5055081139657104,23,23
+"Between-country means (2010-2022, max n=30)",average_precipitation,Food_Maize_Yield,-0.4038,0.040800451782406676,26,26
+"Between-country means (2010-2022, max n=30)",average_precipitation,Food_Rice_Yield,-0.0366,0.868457309937357,23,23
+"Between-country means (2010-2022, max n=30)",average_precipitation,Energy_Total_Generation_TWh,0.0498,0.797715472669586,29,29
+"Between-country means (2010-2022, max n=30)",average_precipitation,Energy_Total_Intensity_gCO2e_kWh,-0.2064,0.2827119601590505,29,29
+"Between-country means (2010-2022, max n=30)",average_precipitation,Energy_Renewable_Share_Percent,0.2399,0.21002978051388474,29,29
+"Between-country means (2010-2022, max n=30)",average_precipitation,Energy_Fossil_Share_Percent,-0.2734,0.15127451155579993,29,29
+"Between-country means (2010-2022, max n=30)",average_precipitation,Selected_Trade_Balance_USD,-0.3161,0.08877507108908012,30,30
+"Between-country means (2010-2022, max n=30)",average_precipitation,Trade_Selected_Food_Balance_USD,0.0403,0.8326804047464437,30,30
+"Between-country means (2010-2022, max n=30)",average_precipitation,Trade_Selected_Energy_Balance_USD,-0.3362,0.06933876905332938,30,30
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,inflation,-0.6699,5.14664046490171e-05,30,30
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,population,-0.358,0.052114668793401944,30,30
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,Food_Wheat_Yield,0.6057,0.0021901983438907258,23,23
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,Food_Maize_Yield,0.7039,6.0009732385030735e-05,26,26
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,Food_Rice_Yield,0.5227,0.010494061987936199,23,23
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,Energy_Total_Generation_TWh,0.5857,0.0008431881439669358,29,29
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,Energy_Total_Intensity_gCO2e_kWh,0.0493,0.7996778546381467,29,29
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,Energy_Renewable_Share_Percent,-0.166,0.3894248052313537,29,29
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,Energy_Fossil_Share_Percent,0.0217,0.9111395171783192,29,29
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,Selected_Trade_Balance_USD,-0.1422,0.4536377262539489,30,30
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,Trade_Selected_Food_Balance_USD,0.0799,0.6748285199154292,30,30
+"Between-country means (2010-2022, max n=30)",GDP_Per_Capita_USD,Trade_Selected_Energy_Balance_USD,-0.1471,0.4380773551924662,30,30
+"Between-country means (2010-2022, max n=30)",inflation,population,0.2129,0.2586536088355618,30,30
+"Between-country means (2010-2022, max n=30)",inflation,Food_Wheat_Yield,-0.5455,0.007103198332730007,23,23
+"Between-country means (2010-2022, max n=30)",inflation,Food_Maize_Yield,-0.347,0.08241942822942935,26,26
+"Between-country means (2010-2022, max n=30)",inflation,Food_Rice_Yield,-0.1087,0.6215302402954627,23,23
+"Between-country means (2010-2022, max n=30)",inflation,Energy_Total_Generation_TWh,-0.4921,0.006694289284970871,29,29
+"Between-country means (2010-2022, max n=30)",inflation,Energy_Total_Intensity_gCO2e_kWh,-0.0867,0.6547324023623174,29,29
+"Between-country means (2010-2022, max n=30)",inflation,Energy_Renewable_Share_Percent,0.1872,0.33087654304787856,29,29
+"Between-country means (2010-2022, max n=30)",inflation,Energy_Fossil_Share_Percent,-0.0236,0.9030973036912737,29,29
+"Between-country means (2010-2022, max n=30)",inflation,Selected_Trade_Balance_USD,0.4149,0.02261785034095311,30,30
+"Between-country means (2010-2022, max n=30)",inflation,Trade_Selected_Food_Balance_USD,0.0763,0.6885846533599633,30,30
+"Between-country means (2010-2022, max n=30)",inflation,Trade_Selected_Energy_Balance_USD,0.386,0.03514256462910928,30,30
+"Between-country means (2010-2022, max n=30)",population,Food_Wheat_Yield,-0.1512,0.4910738624547539,23,23
+"Between-country means (2010-2022, max n=30)",population,Food_Maize_Yield,-0.2636,0.1932240742799767,26,26
+"Between-country means (2010-2022, max n=30)",population,Food_Rice_Yield,0.0909,0.6799528986653569,23,23
+"Between-country means (2010-2022, max n=30)",population,Energy_Total_Generation_TWh,0.3291,0.08132793513902929,29,29
+"Between-country means (2010-2022, max n=30)",population,Energy_Total_Intensity_gCO2e_kWh,0.1837,0.34002141186380613,29,29
+"Between-country means (2010-2022, max n=30)",population,Energy_Renewable_Share_Percent,-0.0867,0.6547324023623174,29,29
+"Between-country means (2010-2022, max n=30)",population,Energy_Fossil_Share_Percent,0.0601,0.7568009700963965,29,29
+"Between-country means (2010-2022, max n=30)",population,Selected_Trade_Balance_USD,-0.4407,0.01478730335682003,30,30
+"Between-country means (2010-2022, max n=30)",population,Trade_Selected_Food_Balance_USD,-0.1462,0.44088472389295164,30,30
+"Between-country means (2010-2022, max n=30)",population,Trade_Selected_Energy_Balance_USD,-0.4256,0.019042433916117367,30,30
+"Between-country means (2010-2022, max n=30)",Food_Wheat_Yield,Food_Maize_Yield,0.5121,0.014820252429627798,22,22
+"Between-country means (2010-2022, max n=30)",Food_Wheat_Yield,Food_Rice_Yield,0.3669,0.1115351994023919,20,20
+"Between-country means (2010-2022, max n=30)",Food_Wheat_Yield,Energy_Total_Generation_TWh,0.5484,0.006737311002097813,23,23
+"Between-country means (2010-2022, max n=30)",Food_Wheat_Yield,Energy_Total_Intensity_gCO2e_kWh,0.1206,0.5837489207688703,23,23
+"Between-country means (2010-2022, max n=30)",Food_Wheat_Yield,Energy_Renewable_Share_Percent,-0.2411,0.26774342064545337,23,23
+"Between-country means (2010-2022, max n=30)",Food_Wheat_Yield,Energy_Fossil_Share_Percent,0.0534,0.8089311975158356,23,23
+"Between-country means (2010-2022, max n=30)",Food_Wheat_Yield,Selected_Trade_Balance_USD,-0.4763,0.021590042575246247,23,23
+"Between-country means (2010-2022, max n=30)",Food_Wheat_Yield,Trade_Selected_Food_Balance_USD,-0.1966,0.3684991870704837,23,23
+"Between-country means (2010-2022, max n=30)",Food_Wheat_Yield,Trade_Selected_Energy_Balance_USD,-0.4368,0.03718028976152966,23,23
+"Between-country means (2010-2022, max n=30)",Food_Maize_Yield,Food_Rice_Yield,0.6156,0.0017658182140105221,23,23
+"Between-country means (2010-2022, max n=30)",Food_Maize_Yield,Energy_Total_Generation_TWh,0.3777,0.06268687606793089,25,25
+"Between-country means (2010-2022, max n=30)",Food_Maize_Yield,Energy_Total_Intensity_gCO2e_kWh,0.0269,0.8983497047434486,25,25
+"Between-country means (2010-2022, max n=30)",Food_Maize_Yield,Energy_Renewable_Share_Percent,-0.1992,0.3396925245488784,25,25
+"Between-country means (2010-2022, max n=30)",Food_Maize_Yield,Energy_Fossil_Share_Percent,0.0931,0.6581118998948553,25,25
+"Between-country means (2010-2022, max n=30)",Food_Maize_Yield,Selected_Trade_Balance_USD,-0.0824,0.6890506826294659,26,26
+"Between-country means (2010-2022, max n=30)",Food_Maize_Yield,Trade_Selected_Food_Balance_USD,-0.0325,0.8748464667916028,26,26
+"Between-country means (2010-2022, max n=30)",Food_Maize_Yield,Trade_Selected_Energy_Balance_USD,-0.0851,0.679259163006367,26,26
+"Between-country means (2010-2022, max n=30)",Food_Rice_Yield,Energy_Total_Generation_TWh,0.3823,0.07913423131078054,22,22
+"Between-country means (2010-2022, max n=30)",Food_Rice_Yield,Energy_Total_Intensity_gCO2e_kWh,-0.1485,0.509537703044494,22,22
+"Between-country means (2010-2022, max n=30)",Food_Rice_Yield,Energy_Renewable_Share_Percent,0.0966,0.6690506468846464,22,22
+"Between-country means (2010-2022, max n=30)",Food_Rice_Yield,Energy_Fossil_Share_Percent,-0.1474,0.5127986614526048,22,22
+"Between-country means (2010-2022, max n=30)",Food_Rice_Yield,Selected_Trade_Balance_USD,-0.3913,0.06483534410937349,23,23
+"Between-country means (2010-2022, max n=30)",Food_Rice_Yield,Trade_Selected_Food_Balance_USD,-0.167,0.4463021295256066,23,23
+"Between-country means (2010-2022, max n=30)",Food_Rice_Yield,Trade_Selected_Energy_Balance_USD,-0.3834,0.07093240274833554,23,23
+"Between-country means (2010-2022, max n=30)",Energy_Total_Generation_TWh,Energy_Total_Intensity_gCO2e_kWh,0.2084,0.2780399193720339,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Total_Generation_TWh,Energy_Renewable_Share_Percent,-0.1704,0.37670452897798334,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Total_Generation_TWh,Energy_Fossil_Share_Percent,0.0182,0.9252336080556403,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Total_Generation_TWh,Selected_Trade_Balance_USD,-0.4764,0.008993422356371808,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Total_Generation_TWh,Trade_Selected_Food_Balance_USD,-0.0517,0.7898781073350563,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Total_Generation_TWh,Trade_Selected_Energy_Balance_USD,-0.4719,0.009748580151504036,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Total_Intensity_gCO2e_kWh,Energy_Renewable_Share_Percent,-0.8153,7.204409138610797e-08,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Total_Intensity_gCO2e_kWh,Energy_Fossil_Share_Percent,0.9128,5.222916299686794e-12,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Total_Intensity_gCO2e_kWh,Selected_Trade_Balance_USD,-0.0586,0.7626094680984032,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Total_Intensity_gCO2e_kWh,Trade_Selected_Food_Balance_USD,-0.2734,0.15127451155579993,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Total_Intensity_gCO2e_kWh,Trade_Selected_Energy_Balance_USD,0.0034,0.9858361244602545,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Renewable_Share_Percent,Energy_Fossil_Share_Percent,-0.9133,4.852764137902186e-12,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Renewable_Share_Percent,Selected_Trade_Balance_USD,0.0276,0.887041747730547,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Renewable_Share_Percent,Trade_Selected_Food_Balance_USD,0.2241,0.2424554411986993,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Renewable_Share_Percent,Trade_Selected_Energy_Balance_USD,-0.0374,0.8471069709564463,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Fossil_Share_Percent,Selected_Trade_Balance_USD,0.1266,0.5128417181025344,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Fossil_Share_Percent,Trade_Selected_Food_Balance_USD,-0.3345,0.07614647692065205,29,29
+"Between-country means (2010-2022, max n=30)",Energy_Fossil_Share_Percent,Trade_Selected_Energy_Balance_USD,0.1877,0.3295825027283597,29,29
+"Between-country means (2010-2022, max n=30)",Selected_Trade_Balance_USD,Trade_Selected_Food_Balance_USD,0.1573,0.40649970997409246,30,30
+"Between-country means (2010-2022, max n=30)",Selected_Trade_Balance_USD,Trade_Selected_Energy_Balance_USD,0.9689,1.6362572497851242e-18,30,30
+"Between-country means (2010-2022, max n=30)",Trade_Selected_Food_Balance_USD,Trade_Selected_Energy_Balance_USD,0.0145,0.9395449585639919,30,30
+Two-way demeaned within-country/year (2010-2022),water_stress,average_precipitation,,,390,30
+Two-way demeaned within-country/year (2010-2022),water_stress,GDP_Per_Capita_USD,0.0157,0.7570471209239348,390,30
+Two-way demeaned within-country/year (2010-2022),water_stress,inflation,-0.1542,0.0025138573466460807,382,30
+Two-way demeaned within-country/year (2010-2022),water_stress,population,-0.0936,0.06493871571754294,390,30
+Two-way demeaned within-country/year (2010-2022),water_stress,Food_Wheat_Yield,0.0112,0.8472969399866748,299,23
+Two-way demeaned within-country/year (2010-2022),water_stress,Food_Maize_Yield,0.0488,0.3710392280903529,338,26
+Two-way demeaned within-country/year (2010-2022),water_stress,Food_Rice_Yield,0.0225,0.7025752640874751,291,23
+Two-way demeaned within-country/year (2010-2022),water_stress,Energy_Total_Generation_TWh,-0.2851,1.746878797354395e-08,377,29
+Two-way demeaned within-country/year (2010-2022),water_stress,Energy_Total_Intensity_gCO2e_kWh,0.1309,0.010929869739314845,377,29
+Two-way demeaned within-country/year (2010-2022),water_stress,Energy_Renewable_Share_Percent,-0.0791,0.1250688759614367,377,29
+Two-way demeaned within-country/year (2010-2022),water_stress,Energy_Fossil_Share_Percent,0.097,0.05995443646882374,377,29
+Two-way demeaned within-country/year (2010-2022),water_stress,Selected_Trade_Balance_USD,-0.2972,3.2777950824008806e-09,381,30
+Two-way demeaned within-country/year (2010-2022),water_stress,Trade_Selected_Food_Balance_USD,-0.1022,0.046817235082460225,379,30
+Two-way demeaned within-country/year (2010-2022),water_stress,Trade_Selected_Energy_Balance_USD,-0.2971,5.613848578605932e-09,370,30
+Two-way demeaned within-country/year (2010-2022),average_precipitation,GDP_Per_Capita_USD,,,390,30
+Two-way demeaned within-country/year (2010-2022),average_precipitation,inflation,,,382,30
+Two-way demeaned within-country/year (2010-2022),average_precipitation,population,,,390,30
+Two-way demeaned within-country/year (2010-2022),average_precipitation,Food_Wheat_Yield,,,299,23
+Two-way demeaned within-country/year (2010-2022),average_precipitation,Food_Maize_Yield,,,338,26
+Two-way demeaned within-country/year (2010-2022),average_precipitation,Food_Rice_Yield,,,291,23
+Two-way demeaned within-country/year (2010-2022),average_precipitation,Energy_Total_Generation_TWh,,,377,29
+Two-way demeaned within-country/year (2010-2022),average_precipitation,Energy_Total_Intensity_gCO2e_kWh,,,377,29
+Two-way demeaned within-country/year (2010-2022),average_precipitation,Energy_Renewable_Share_Percent,,,377,29
+Two-way demeaned within-country/year (2010-2022),average_precipitation,Energy_Fossil_Share_Percent,,,377,29
+Two-way demeaned within-country/year (2010-2022),average_precipitation,Selected_Trade_Balance_USD,,,381,30
+Two-way demeaned within-country/year (2010-2022),average_precipitation,Trade_Selected_Food_Balance_USD,,,379,30
+Two-way demeaned within-country/year (2010-2022),average_precipitation,Trade_Selected_Energy_Balance_USD,,,370,30
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,inflation,-0.1496,0.0033769136234091247,382,30
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,population,0.1911,0.00014645090326674787,390,30
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,Food_Wheat_Yield,-0.0529,0.36199559073114596,299,23
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,Food_Maize_Yield,-0.0251,0.6459755329120366,338,26
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,Food_Rice_Yield,-0.1276,0.0295829164389964,291,23
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,Energy_Total_Generation_TWh,0.1765,0.0005746788893380126,377,29
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,Energy_Total_Intensity_gCO2e_kWh,-0.1736,0.0007119862763886626,377,29
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,Energy_Renewable_Share_Percent,0.0697,0.1769667367830357,377,29
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,Energy_Fossil_Share_Percent,-0.0892,0.08361807447088614,377,29
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,Selected_Trade_Balance_USD,0.0395,0.4417648778470381,381,30
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,Trade_Selected_Food_Balance_USD,0.022,0.6693697620524525,379,30
+Two-way demeaned within-country/year (2010-2022),GDP_Per_Capita_USD,Trade_Selected_Energy_Balance_USD,0.0448,0.3902760278488052,370,30
+Two-way demeaned within-country/year (2010-2022),inflation,population,0.1854,0.0002694679539825003,382,30
+Two-way demeaned within-country/year (2010-2022),inflation,Food_Wheat_Yield,-0.0733,0.21251601269444909,291,23
+Two-way demeaned within-country/year (2010-2022),inflation,Food_Maize_Yield,-0.0641,0.24546934506095341,330,26
+Two-way demeaned within-country/year (2010-2022),inflation,Food_Rice_Yield,-0.2049,0.0005230648559081057,283,23
+Two-way demeaned within-country/year (2010-2022),inflation,Energy_Total_Generation_TWh,0.1568,0.002516279500977334,369,29
+Two-way demeaned within-country/year (2010-2022),inflation,Energy_Total_Intensity_gCO2e_kWh,-0.0144,0.7824050098022641,369,29
+Two-way demeaned within-country/year (2010-2022),inflation,Energy_Renewable_Share_Percent,0.0304,0.5603526121565015,369,29
+Two-way demeaned within-country/year (2010-2022),inflation,Energy_Fossil_Share_Percent,-0.0215,0.6805129863080521,369,29
+Two-way demeaned within-country/year (2010-2022),inflation,Selected_Trade_Balance_USD,0.031,0.5502771667738817,373,30
+Two-way demeaned within-country/year (2010-2022),inflation,Trade_Selected_Food_Balance_USD,0.0716,0.1684664858242166,371,30
+Two-way demeaned within-country/year (2010-2022),inflation,Trade_Selected_Energy_Balance_USD,0.0183,0.7291014287226893,362,30
+Two-way demeaned within-country/year (2010-2022),population,Food_Wheat_Yield,0.0789,0.17352659320451735,299,23
+Two-way demeaned within-country/year (2010-2022),population,Food_Maize_Yield,0.1688,0.0018400629814362337,338,26
+Two-way demeaned within-country/year (2010-2022),population,Food_Rice_Yield,-0.0213,0.718039279498619,291,23
+Two-way demeaned within-country/year (2010-2022),population,Energy_Total_Generation_TWh,0.6538,2.490208830317394e-47,377,29
+Two-way demeaned within-country/year (2010-2022),population,Energy_Total_Intensity_gCO2e_kWh,0.0965,0.06132224703753323,377,29
+Two-way demeaned within-country/year (2010-2022),population,Energy_Renewable_Share_Percent,-0.2103,3.849970402003234e-05,377,29
+Two-way demeaned within-country/year (2010-2022),population,Energy_Fossil_Share_Percent,0.1304,0.011294808733137323,377,29
+Two-way demeaned within-country/year (2010-2022),population,Selected_Trade_Balance_USD,-0.0908,0.07683078624361184,381,30
+Two-way demeaned within-country/year (2010-2022),population,Trade_Selected_Food_Balance_USD,0.005,0.9234593641490606,379,30
+Two-way demeaned within-country/year (2010-2022),population,Trade_Selected_Energy_Balance_USD,-0.1086,0.036829549294921854,370,30
+Two-way demeaned within-country/year (2010-2022),Food_Wheat_Yield,Food_Maize_Yield,0.0239,0.6877765353760225,286,22
+Two-way demeaned within-country/year (2010-2022),Food_Wheat_Yield,Food_Rice_Yield,0.1468,0.01973988995547681,252,20
+Two-way demeaned within-country/year (2010-2022),Food_Wheat_Yield,Energy_Total_Generation_TWh,0.0145,0.803408942544219,299,23
+Two-way demeaned within-country/year (2010-2022),Food_Wheat_Yield,Energy_Total_Intensity_gCO2e_kWh,0.0377,0.5157567565204549,299,23
+Two-way demeaned within-country/year (2010-2022),Food_Wheat_Yield,Energy_Renewable_Share_Percent,-0.0514,0.3761103236938654,299,23
+Two-way demeaned within-country/year (2010-2022),Food_Wheat_Yield,Energy_Fossil_Share_Percent,0.0106,0.8551196280979073,299,23
+Two-way demeaned within-country/year (2010-2022),Food_Wheat_Yield,Selected_Trade_Balance_USD,-0.0376,0.5236073612656575,290,23
+Two-way demeaned within-country/year (2010-2022),Food_Wheat_Yield,Trade_Selected_Food_Balance_USD,0.0762,0.1973425248885832,288,23
+Two-way demeaned within-country/year (2010-2022),Food_Wheat_Yield,Trade_Selected_Energy_Balance_USD,-0.0284,0.6364535228585989,279,23
+Two-way demeaned within-country/year (2010-2022),Food_Maize_Yield,Food_Rice_Yield,0.042,0.475268556141742,291,23
+Two-way demeaned within-country/year (2010-2022),Food_Maize_Yield,Energy_Total_Generation_TWh,-0.0125,0.8220562286231777,325,25
+Two-way demeaned within-country/year (2010-2022),Food_Maize_Yield,Energy_Total_Intensity_gCO2e_kWh,0.0186,0.7383445538474831,325,25
+Two-way demeaned within-country/year (2010-2022),Food_Maize_Yield,Energy_Renewable_Share_Percent,-0.0664,0.23230319590717494,325,25
+Two-way demeaned within-country/year (2010-2022),Food_Maize_Yield,Energy_Fossil_Share_Percent,0.0095,0.8638642322411743,325,25
+Two-way demeaned within-country/year (2010-2022),Food_Maize_Yield,Selected_Trade_Balance_USD,-0.002,0.9709856350436347,329,26
+Two-way demeaned within-country/year (2010-2022),Food_Maize_Yield,Trade_Selected_Food_Balance_USD,-0.0483,0.38440332678012457,327,26
+Two-way demeaned within-country/year (2010-2022),Food_Maize_Yield,Trade_Selected_Energy_Balance_USD,-0.0029,0.9589358813092552,318,26
+Two-way demeaned within-country/year (2010-2022),Food_Rice_Yield,Energy_Total_Generation_TWh,-0.0052,0.9317608601395396,278,22
+Two-way demeaned within-country/year (2010-2022),Food_Rice_Yield,Energy_Total_Intensity_gCO2e_kWh,0.1656,0.005652329490843704,278,22
+Two-way demeaned within-country/year (2010-2022),Food_Rice_Yield,Energy_Renewable_Share_Percent,-0.1512,0.01157033238136803,278,22
+Two-way demeaned within-country/year (2010-2022),Food_Rice_Yield,Energy_Fossil_Share_Percent,0.1548,0.009719648205539054,278,22
+Two-way demeaned within-country/year (2010-2022),Food_Rice_Yield,Selected_Trade_Balance_USD,0.0106,0.8591517202969979,282,23
+Two-way demeaned within-country/year (2010-2022),Food_Rice_Yield,Trade_Selected_Food_Balance_USD,0.1952,0.0010277365729228294,280,23
+Two-way demeaned within-country/year (2010-2022),Food_Rice_Yield,Trade_Selected_Energy_Balance_USD,-0.0112,0.8544484461645115,271,23
+Two-way demeaned within-country/year (2010-2022),Energy_Total_Generation_TWh,Energy_Total_Intensity_gCO2e_kWh,-0.0394,0.4458036530739413,377,29
+Two-way demeaned within-country/year (2010-2022),Energy_Total_Generation_TWh,Energy_Renewable_Share_Percent,-0.0279,0.5897764222295558,377,29
+Two-way demeaned within-country/year (2010-2022),Energy_Total_Generation_TWh,Energy_Fossil_Share_Percent,-0.0102,0.844206200462944,377,29
+Two-way demeaned within-country/year (2010-2022),Energy_Total_Generation_TWh,Selected_Trade_Balance_USD,0.005,0.9242727749985428,368,29
+Two-way demeaned within-country/year (2010-2022),Energy_Total_Generation_TWh,Trade_Selected_Food_Balance_USD,-0.0092,0.8612404132917277,366,29
+Two-way demeaned within-country/year (2010-2022),Energy_Total_Generation_TWh,Trade_Selected_Energy_Balance_USD,-0.0105,0.843347012501823,357,29
+Two-way demeaned within-country/year (2010-2022),Energy_Total_Intensity_gCO2e_kWh,Energy_Renewable_Share_Percent,-0.8074,5.865784977497308e-88,377,29
+Two-way demeaned within-country/year (2010-2022),Energy_Total_Intensity_gCO2e_kWh,Energy_Fossil_Share_Percent,0.8882,1.0152558604524883e-128,377,29
+Two-way demeaned within-country/year (2010-2022),Energy_Total_Intensity_gCO2e_kWh,Selected_Trade_Balance_USD,-0.2658,2.2700174537897264e-07,368,29
+Two-way demeaned within-country/year (2010-2022),Energy_Total_Intensity_gCO2e_kWh,Trade_Selected_Food_Balance_USD,-0.0337,0.52060663455887,366,29
+Two-way demeaned within-country/year (2010-2022),Energy_Total_Intensity_gCO2e_kWh,Trade_Selected_Energy_Balance_USD,-0.2719,1.7999764900634205e-07,357,29
+Two-way demeaned within-country/year (2010-2022),Energy_Renewable_Share_Percent,Energy_Fossil_Share_Percent,-0.8837,1.0799790136011932e-125,377,29
+Two-way demeaned within-country/year (2010-2022),Energy_Renewable_Share_Percent,Selected_Trade_Balance_USD,0.247,1.619166003042197e-06,368,29
+Two-way demeaned within-country/year (2010-2022),Energy_Renewable_Share_Percent,Trade_Selected_Food_Balance_USD,0.0332,0.5266637382669256,366,29
+Two-way demeaned within-country/year (2010-2022),Energy_Renewable_Share_Percent,Trade_Selected_Energy_Balance_USD,0.259,7.009155474386015e-07,357,29
+Two-way demeaned within-country/year (2010-2022),Energy_Fossil_Share_Percent,Selected_Trade_Balance_USD,-0.2089,5.390070714263977e-05,368,29
+Two-way demeaned within-country/year (2010-2022),Energy_Fossil_Share_Percent,Trade_Selected_Food_Balance_USD,0.0103,0.8447586933153962,366,29
+Two-way demeaned within-country/year (2010-2022),Energy_Fossil_Share_Percent,Trade_Selected_Energy_Balance_USD,-0.2198,2.795257789695934e-05,357,29
+Two-way demeaned within-country/year (2010-2022),Selected_Trade_Balance_USD,Trade_Selected_Food_Balance_USD,0.232,5.0084482534431894e-06,379,30
+Two-way demeaned within-country/year (2010-2022),Selected_Trade_Balance_USD,Trade_Selected_Energy_Balance_USD,0.9904,0.0,370,30
+Two-way demeaned within-country/year (2010-2022),Trade_Selected_Food_Balance_USD,Trade_Selected_Energy_Balance_USD,0.1529,0.003275288377472595,368,30

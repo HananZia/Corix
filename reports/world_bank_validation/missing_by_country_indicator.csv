@@ -1,0 +1,151 @@
+ISO3,Country,Indicator,Total_Years,Available_Values,Missing_Values
+ARE,United Arab Emirates,water_stress,16,13,3
+ARE,United Arab Emirates,average_precipitation,16,13,3
+ARE,United Arab Emirates,gdp_current_usd,16,15,1
+ARE,United Arab Emirates,inflation,16,16,0
+ARE,United Arab Emirates,population,16,16,0
+ARG,Argentina,water_stress,16,13,3
+ARG,Argentina,average_precipitation,16,13,3
+ARG,Argentina,gdp_current_usd,16,16,0
+ARG,Argentina,inflation,16,7,9
+ARG,Argentina,population,16,16,0
+AUS,Australia,water_stress,16,13,3
+AUS,Australia,average_precipitation,16,13,3
+AUS,Australia,gdp_current_usd,16,16,0
+AUS,Australia,inflation,16,16,0
+AUS,Australia,population,16,16,0
+BGD,Bangladesh,water_stress,16,13,3
+BGD,Bangladesh,average_precipitation,16,13,3
+BGD,Bangladesh,gdp_current_usd,16,16,0
+BGD,Bangladesh,inflation,16,16,0
+BGD,Bangladesh,population,16,16,0
+BRA,Brazil,water_stress,16,13,3
+BRA,Brazil,average_precipitation,16,13,3
+BRA,Brazil,gdp_current_usd,16,16,0
+BRA,Brazil,inflation,16,16,0
+BRA,Brazil,population,16,16,0
+CAN,Canada,water_stress,16,13,3
+CAN,Canada,average_precipitation,16,13,3
+CAN,Canada,gdp_current_usd,16,16,0
+CAN,Canada,inflation,16,16,0
+CAN,Canada,population,16,16,0
+CHN,China,water_stress,16,13,3
+CHN,China,average_precipitation,16,13,3
+CHN,China,gdp_current_usd,16,16,0
+CHN,China,inflation,16,16,0
+CHN,China,population,16,16,0
+DEU,Germany,water_stress,16,13,3
+DEU,Germany,average_precipitation,16,13,3
+DEU,Germany,gdp_current_usd,16,16,0
+DEU,Germany,inflation,16,16,0
+DEU,Germany,population,16,16,0
+EGY,"Egypt, Arab Rep.",water_stress,16,13,3
+EGY,"Egypt, Arab Rep.",average_precipitation,16,13,3
+EGY,"Egypt, Arab Rep.",gdp_current_usd,16,16,0
+EGY,"Egypt, Arab Rep.",inflation,16,16,0
+EGY,"Egypt, Arab Rep.",population,16,16,0
+ESP,Spain,water_stress,16,13,3
+ESP,Spain,average_precipitation,16,13,3
+ESP,Spain,gdp_current_usd,16,16,0
+ESP,Spain,inflation,16,16,0
+ESP,Spain,population,16,16,0
+ETH,Ethiopia,water_stress,16,13,3
+ETH,Ethiopia,average_precipitation,16,13,3
+ETH,Ethiopia,gdp_current_usd,16,16,0
+ETH,Ethiopia,inflation,16,16,0
+ETH,Ethiopia,population,16,16,0
+FRA,France,water_stress,16,13,3
+FRA,France,average_precipitation,16,13,3
+FRA,France,gdp_current_usd,16,16,0
+FRA,France,inflation,16,16,0
+FRA,France,population,16,16,0
+GBR,United Kingdom,water_stress,16,13,3
+GBR,United Kingdom,average_precipitation,16,13,3
+GBR,United Kingdom,gdp_current_usd,16,16,0
+GBR,United Kingdom,inflation,16,16,0
+GBR,United Kingdom,population,16,16,0
+IDN,Indonesia,water_stress,16,13,3
+IDN,Indonesia,average_precipitation,16,13,3
+IDN,Indonesia,gdp_current_usd,16,16,0
+IDN,Indonesia,inflation,16,16,0
+IDN,Indonesia,population,16,16,0
+IND,India,water_stress,16,13,3
+IND,India,average_precipitation,16,13,3
+IND,India,gdp_current_usd,16,16,0
+IND,India,inflation,16,16,0
+IND,India,population,16,16,0
+IRN,"Iran, Islamic Rep.",water_stress,16,13,3
+IRN,"Iran, Islamic Rep.",average_precipitation,16,13,3
+IRN,"Iran, Islamic Rep.",gdp_current_usd,16,16,0
+IRN,"Iran, Islamic Rep.",inflation,16,16,0
+IRN,"Iran, Islamic Rep.",population,16,16,0
+ITA,Italy,water_stress,16,13,3
+ITA,Italy,average_precipitation,16,13,3
+ITA,Italy,gdp_current_usd,16,16,0
+ITA,Italy,inflation,16,16,0
+ITA,Italy,population,16,16,0
+JPN,Japan,water_stress,16,13,3
+JPN,Japan,average_precipitation,16,13,3
+JPN,Japan,gdp_current_usd,16,16,0
+JPN,Japan,inflation,16,16,0
+JPN,Japan,population,16,16,0
+KEN,Kenya,water_stress,16,13,3
+KEN,Kenya,average_precipitation,16,13,3
+KEN,Kenya,gdp_current_usd,16,16,0
+KEN,Kenya,inflation,16,16,0
+KEN,Kenya,population,16,16,0
+MEX,Mexico,water_stress,16,13,3
+MEX,Mexico,average_precipitation,16,13,3
+MEX,Mexico,gdp_current_usd,16,16,0
+MEX,Mexico,inflation,16,16,0
+MEX,Mexico,population,16,16,0
+NGA,Nigeria,water_stress,16,13,3
+NGA,Nigeria,average_precipitation,16,13,3
+NGA,Nigeria,gdp_current_usd,16,16,0
+NGA,Nigeria,inflation,16,16,0
+NGA,Nigeria,population,16,16,0
+NPL,Nepal,water_stress,16,13,3
+NPL,Nepal,average_precipitation,16,13,3
+NPL,Nepal,gdp_current_usd,16,16,0
+NPL,Nepal,inflation,16,16,0
+NPL,Nepal,population,16,16,0
+PAK,Pakistan,water_stress,16,13,3
+PAK,Pakistan,average_precipitation,16,13,3
+PAK,Pakistan,gdp_current_usd,16,16,0
+PAK,Pakistan,inflation,16,16,0
+PAK,Pakistan,population,16,16,0
+PHL,Philippines,water_stress,16,13,3
+PHL,Philippines,average_precipitation,16,13,3
+PHL,Philippines,gdp_current_usd,16,16,0
+PHL,Philippines,inflation,16,16,0
+PHL,Philippines,population,16,16,0
+SAU,Saudi Arabia,water_stress,16,13,3
+SAU,Saudi Arabia,average_precipitation,16,13,3
+SAU,Saudi Arabia,gdp_current_usd,16,16,0
+SAU,Saudi Arabia,inflation,16,16,0
+SAU,Saudi Arabia,population,16,16,0
+THA,Thailand,water_stress,16,13,3
+THA,Thailand,average_precipitation,16,13,3
+THA,Thailand,gdp_current_usd,16,16,0
+THA,Thailand,inflation,16,16,0
+THA,Thailand,population,16,16,0
+TUR,Turkiye,water_stress,16,13,3
+TUR,Turkiye,average_precipitation,16,13,3
+TUR,Turkiye,gdp_current_usd,16,16,0
+TUR,Turkiye,inflation,16,16,0
+TUR,Turkiye,population,16,16,0
+USA,United States,water_stress,16,13,3
+USA,United States,average_precipitation,16,13,3
+USA,United States,gdp_current_usd,16,16,0
+USA,United States,inflation,16,15,1
+USA,United States,population,16,16,0
+VNM,Viet Nam,water_stress,16,13,3
+VNM,Viet Nam,average_precipitation,16,13,3
+VNM,Viet Nam,gdp_current_usd,16,16,0
+VNM,Viet Nam,inflation,16,16,0
+VNM,Viet Nam,population,16,16,0
+ZAF,South Africa,water_stress,16,13,3
+ZAF,South Africa,average_precipitation,16,13,3
+ZAF,South Africa,gdp_current_usd,16,16,0
+ZAF,South Africa,inflation,16,16,0
+ZAF,South Africa,population,16,16,0

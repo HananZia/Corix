@@ -1,0 +1,2 @@
+Original_Records,Clean_Records,Countries,First_Year,Last_Year,Commodity_Count,Flow_Count,Unique_Grain_Keys,Duplicate_Rows,Expected_Combinations,Available_Combinations,Missing_Combinations,PrimaryValue_Missing
+198294,6075,30,2010,2025,7,2,6075,0,6720,6075,645,0

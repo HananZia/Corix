@@ -1,0 +1,11 @@
+File,Rows,Columns,Column_Names
+food/faostat_crop_production_2010_2024.csv,6300,16,Country | Country_M49 | Year | Crop | Original_Crop_Name | Crop_Code | Indicator | Indicator_Code | Value | Unit | Flag | Flag_Description | Domain Code | Domain | Year Code | Note
+energy/ember_electricity_2010_2025.csv,7492,24,Country | Country_ISO3 | Year | Area_Type | Electricity_Source | Is_Aggregated_Source | Generation_TWh | Generation_YoY_TWh | Generation_YoY_Percent | Generation_Share_Percent | Generation_Share_YoY_Points | Capacity_GW | Emissions_MtCO2e | Emissions_YoY_MtCO2e | Emissions_YoY_Percent | Emissions_Share_Percent | Emissions_Intensity_gCO2e_kWh | Continent | Ember region | EU member | OECD member | G20 member | G7 member | ASEAN member
+water/water_stress_2010_2025.csv,480,4,country_name | iso3 | year | water_stress
+climate/average_precipitation_2010_2025.csv,480,4,country_name | iso3 | year | average_precipitation
+economy/gdp_current_usd_2010_2025.csv,480,4,country_name | iso3 | year | gdp_current_usd
+economy/inflation_2010_2025.csv,480,4,country_name | iso3 | year | inflation
+economy/population_2010_2025.csv,480,4,country_name | iso3 | year | population
+world_bank_country_year_2010_2025.csv,480,8,Country | ISO3 | Year | water_stress | average_precipitation | gdp_current_usd | inflation | population
+world_bank_long_2010_2025.csv,2400,5,Country | ISO3 | Year | Indicator | Value
+trade/Fact_Trade.csv,6075,21,Country_ISO3 | Year | Commodity_Code | Commodity | Flow_Code | Flow | Classification_Code | Trade_Value_USD | FOB_Value_USD | CIF_Value_USD | Quantity | Quantity_Unit_Code | Quantity_Unit | Net_Weight_KG | Gross_Weight_KG | Is_Original_Classification | Is_Reported | Is_Aggregate | Is_Quantity_Estimated | Is_Net_Weight_Estimated | Is_Gross_Weight_Estimated

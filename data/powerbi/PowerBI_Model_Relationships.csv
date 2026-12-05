@@ -1,0 +1,11 @@
+From_Table,From_Column,To_Table,To_Column,Cardinality,Cross_Filter,Notes
+Fact_Country_Year_PowerBI,Country_ISO3,Dim_Country,Country_ISO3,Many-to-One (*:1),Single,Primary geographic dimension join (30 countries).
+Fact_Country_Year_PowerBI,Year,Dim_Year,Year,Many-to-One (*:1),Single,Primary time dimension join (2010-2025).
+Fact_Food_PowerBI,Country_ISO3,Dim_Country,Country_ISO3,Many-to-One (*:1),Single,Note: 225 FAOSTAT M49=159 China aggregate rows have blank Country_ISO3.
+Fact_Food_PowerBI,Year,Dim_Year,Year,Many-to-One (*:1),Single,2010-2024 coverage.
+Fact_Energy_PowerBI,Country_ISO3,Dim_Country,Country_ISO3,Many-to-One (*:1),Single,29 countries (PHL absent). Filter Is_Aggregated_Source=False for mix stacked charts.
+Fact_Energy_PowerBI,Year,Dim_Year,Year,Many-to-One (*:1),Single,2010-2025 coverage.
+Fact_Trade_PowerBI,Country_ISO3,Dim_Country,Country_ISO3,Many-to-One (*:1),Single,"7 selected commodities, World partner only."
+Fact_Trade_PowerBI,Year,Dim_Year,Year,Many-to-One (*:1),Single,2010-2025 coverage.
+Fact_ML_Forecast_Predictions_PowerBI,Country_ISO3,Dim_Country,Country_ISO3,Many-to-One (*:1),Single,Join on Country_ISO3 for forecast actual-vs-predicted country slicers.
+Fact_ML_Forecast_Predictions_PowerBI,year_to_predict,Dim_Year,Year,Many-to-One (*:1),Single,Links predicted year (2022-2025) to Dim_Year.

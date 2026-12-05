@@ -1,0 +1,18 @@
+Electricity_Source,Is_Aggregated_Source,Records,Missing_Generation,Missing_Capacity,Missing_Emissions,Missing_Intensity
+Bioenergy,False,463,0,3,0,74
+Clean,True,463,0,8,0,0
+Coal,False,463,0,98,0,109
+Demand,True,463,0,463,463,463
+Fossil,True,463,0,5,0,23
+Gas,False,463,0,52,0,58
+Hydro,False,431,0,3,0,0
+"Hydro, bioenergy and other renewables",True,463,0,5,0,27
+Net imports,False,463,0,463,0,48
+Nuclear,False,378,0,4,0,136
+Other fossil,False,463,0,52,0,39
+Other renewables,False,201,0,1,0,73
+Renewables,True,463,0,5,0,0
+Solar,False,463,0,4,0,13
+Total generation,True,463,0,8,0,0
+Wind,False,463,0,4,0,49
+Wind and solar,True,463,0,4,0,3

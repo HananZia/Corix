@@ -1,0 +1,36 @@
+Classification,Classification_Name,Commodity_Code,Official_Description,Parent_Code,Is_Leaf,Aggregation_Level,Standard_Unit
+H2,HS2002,1001,1001 - Wheat and meslin.,10,0,4,n/a
+H2,HS2002,1005,1005 - Maize (corn).,10,0,4,n/a
+H2,HS2002,1006,1006 - Rice.,10,0,4,n/a
+H2,HS2002,1201,"1201 - Soya beans, whether or not broken.",12,0,4,n/a
+H2,HS2002,2709,"2709 - Petroleum oils and oils obtained from bituminous minerals, crude.",27,0,4,n/a
+H2,HS2002,2710,"2710 - Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations; waste oils.",27,0,4,n/a
+H2,HS2002,2711,2711 - Petroleum gases and other gaseous hydrocarbons.,27,0,4,n/a
+H3,HS2007,1001,1001 - Wheat and meslin.,10,0,4,n/a
+H3,HS2007,1005,1005 - Maize (corn).,10,0,4,n/a
+H3,HS2007,1006,1006 - Rice.,10,0,4,n/a
+H3,HS2007,1201,"1201 - Soya beans, whether or not broken.",12,0,4,n/a
+H3,HS2007,2709,"2709 - Petroleum oils and oils obtained from bituminous minerals, crude.",27,0,4,n/a
+H3,HS2007,2710,"2710 - Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic cons",27,0,4,n/a
+H3,HS2007,2711,2711 - Petroleum gases and other gaseous hydrocarbons.,27,0,4,n/a
+H4,HS2012,1001,1001 - Wheat and meslin.,10,0,4,n/a
+H4,HS2012,1005,1005 - Maize (corn).,10,0,4,n/a
+H4,HS2012,1006,1006 - Rice.,10,0,4,n/a
+H4,HS2012,1201,"1201 - Soya beans, whether or not broken.",12,0,4,n/a
+H4,HS2012,2709,"2709 - Petroleum oils and oils obtained from bituminous minerals, crude.",27,0,4,n/a
+H4,HS2012,2710,"2710 - Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations; waste oils.",27,0,4,n/a
+H4,HS2012,2711,2711 - Petroleum gases and other gaseous hydrocarbons.,27,0,4,n/a
+H5,HS2017,1001,1001 - Wheat and meslin,10,0,4,n/a
+H5,HS2017,1005,1005 - Maize (corn),10,0,4,n/a
+H5,HS2017,1006,1006 - Rice,10,0,4,n/a
+H5,HS2017,1201,"1201 - Soya beans, whether or not broken",12,0,4,n/a
+H5,HS2017,2709,2709 - Petroleum oils and oils obtained from bituminous minerals; crude,27,0,4,n/a
+H5,HS2017,2710,"2710 - Petroleum oils and oils from bituminous minerals, not crude; preparations n.e.c, containing by weight 70% or more of petroleum oils or oils from bituminous minerals; these being the basic constituents of the preparations; waste oils",27,0,4,n/a
+H5,HS2017,2711,2711 - Petroleum gases and other gaseous hydrocarbons,27,0,4,n/a
+H6,HS2022,1001,1001 - Wheat and meslin,10,0,4,n/a
+H6,HS2022,1005,1005 - Maize (corn),10,0,4,n/a
+H6,HS2022,1006,1006 - Rice,10,0,4,n/a
+H6,HS2022,1201,"1201 - Soya beans, whether or not broken",12,0,4,n/a
+H6,HS2022,2709,2709 - Petroleum oils and oils obtained from bituminous minerals; crude,27,0,4,n/a
+H6,HS2022,2710,"2710 - Petroleum oils and oils from bituminous minerals, not crude; preparations n.e.c, containing by weight 70% or more of petroleum oils or oils from bituminous minerals; these being the basic constituents of the preparations; waste oils",27,0,4,n/a
+H6,HS2022,2711,2711 - Petroleum gases and other gaseous hydrocarbons,27,0,4,n/a

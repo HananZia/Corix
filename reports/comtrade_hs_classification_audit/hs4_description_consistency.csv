@@ -1,0 +1,8 @@
+Commodity_Code,Selected_Commodity,Revisions_Found,Unique_Official_Descriptions,Descriptions_Identical,Descriptions
+1001,Wheat and meslin,5,2,False,1001 - Wheat and meslin. || 1001 - Wheat and meslin
+1005,Maize (corn),5,2,False,1005 - Maize (corn). || 1005 - Maize (corn)
+1006,Rice,5,2,False,1006 - Rice. || 1006 - Rice
+1201,Soybeans,5,2,False,"1201 - Soya beans, whether or not broken. || 1201 - Soya beans, whether or not broken"
+2709,Crude petroleum oils,5,2,False,"2709 - Petroleum oils and oils obtained from bituminous minerals, crude. || 2709 - Petroleum oils and oils obtained from bituminous minerals; crude"
+2710,Refined petroleum oils,5,3,False,"2710 - Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations; waste oils. || 2710 - Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic cons || 2710 - Petroleum oils and oils from bituminous minerals, not crude; preparations n.e.c, containing by weight 70% or more of petroleum oils or oils from bituminous minerals; these being the basic constituents of the preparations; waste oils"
+2711,Petroleum gases,5,2,False,2711 - Petroleum gases and other gaseous hydrocarbons. || 2711 - Petroleum gases and other gaseous hydrocarbons

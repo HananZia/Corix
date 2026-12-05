@@ -1,0 +1,31 @@
+Country_ISO3,Country_Name,Country_M49,Cluster_ID,Cluster_Archetype,Region_Group,Pakistan_Peer_Group
+ARE,United Arab Emirates,784,0,Hyper-Arid Fossil-Heavy Exporters,Middle East & North Africa,Global Comparison
+ARG,Argentina,32,1,Emerging & Industrializing Economies,Latin America,Global Comparison
+AUS,Australia,36,3,High-Income Transitioning OECD,East Asia & Pacific,Global Comparison
+BGD,Bangladesh,50,1,Emerging & Industrializing Economies,South Asia,Regional Peer
+BRA,Brazil,76,2,High-Renewable / Hydro-Dominated,Latin America,Global Comparison
+CAN,Canada,124,3,High-Income Transitioning OECD,North America,Global Comparison
+CHN,China,156,1,Emerging & Industrializing Economies,East Asia & Pacific,Global Comparison
+DEU,Germany,276,3,High-Income Transitioning OECD,Europe & Central Asia,Global Comparison
+EGY,"Egypt, Arab Rep.",818,1,Emerging & Industrializing Economies,Middle East & North Africa,Regional Peer
+ESP,Spain,724,3,High-Income Transitioning OECD,Europe & Central Asia,Global Comparison
+ETH,Ethiopia,231,2,High-Renewable / Hydro-Dominated,Sub-Saharan Africa,Global Comparison
+FRA,France,250,3,High-Income Transitioning OECD,Europe & Central Asia,Global Comparison
+GBR,United Kingdom,826,3,High-Income Transitioning OECD,Europe & Central Asia,Global Comparison
+IDN,Indonesia,360,1,Emerging & Industrializing Economies,East Asia & Pacific,Regional Peer
+IND,India,356,1,Emerging & Industrializing Economies,South Asia,Regional Peer
+IRN,"Iran, Islamic Rep.",364,1,Emerging & Industrializing Economies,Middle East & North Africa,Regional Peer
+ITA,Italy,380,3,High-Income Transitioning OECD,Europe & Central Asia,Global Comparison
+JPN,Japan,392,3,High-Income Transitioning OECD,East Asia & Pacific,Global Comparison
+KEN,Kenya,404,2,High-Renewable / Hydro-Dominated,Sub-Saharan Africa,Global Comparison
+MEX,Mexico,484,1,Emerging & Industrializing Economies,Latin America,Global Comparison
+NGA,Nigeria,566,1,Emerging & Industrializing Economies,Sub-Saharan Africa,Global Comparison
+NPL,Nepal,524,2,High-Renewable / Hydro-Dominated,South Asia,Regional Peer
+PAK,Pakistan,586,1,Emerging & Industrializing Economies,South Asia,Pakistan
+PHL,Philippines,608,,Unclustered (Incomplete Energy Data),East Asia & Pacific,Global Comparison
+SAU,Saudi Arabia,682,0,Hyper-Arid Fossil-Heavy Exporters,Middle East & North Africa,Global Comparison
+THA,Thailand,764,1,Emerging & Industrializing Economies,East Asia & Pacific,Global Comparison
+TUR,Turkiye,792,1,Emerging & Industrializing Economies,Europe & Central Asia,Regional Peer
+USA,United States,840,3,High-Income Transitioning OECD,North America,Global Comparison
+VNM,Viet Nam,704,1,Emerging & Industrializing Economies,East Asia & Pacific,Global Comparison
+ZAF,South Africa,710,1,Emerging & Industrializing Economies,Sub-Saharan Africa,Global Comparison

@@ -1,0 +1,36 @@
+Commodity_Code,Selected_Commodity,Classification,Code_Found_In_Reference,Official_Description,Parent_Code,Is_Leaf,Standard_Unit
+1001,Wheat and meslin,H2,True,1001 - Wheat and meslin.,10,0,n/a
+1001,Wheat and meslin,H3,True,1001 - Wheat and meslin.,10,0,n/a
+1001,Wheat and meslin,H4,True,1001 - Wheat and meslin.,10,0,n/a
+1001,Wheat and meslin,H5,True,1001 - Wheat and meslin,10,0,n/a
+1001,Wheat and meslin,H6,True,1001 - Wheat and meslin,10,0,n/a
+1005,Maize (corn),H2,True,1005 - Maize (corn).,10,0,n/a
+1005,Maize (corn),H3,True,1005 - Maize (corn).,10,0,n/a
+1005,Maize (corn),H4,True,1005 - Maize (corn).,10,0,n/a
+1005,Maize (corn),H5,True,1005 - Maize (corn),10,0,n/a
+1005,Maize (corn),H6,True,1005 - Maize (corn),10,0,n/a
+1006,Rice,H2,True,1006 - Rice.,10,0,n/a
+1006,Rice,H3,True,1006 - Rice.,10,0,n/a
+1006,Rice,H4,True,1006 - Rice.,10,0,n/a
+1006,Rice,H5,True,1006 - Rice,10,0,n/a
+1006,Rice,H6,True,1006 - Rice,10,0,n/a
+1201,Soybeans,H2,True,"1201 - Soya beans, whether or not broken.",12,0,n/a
+1201,Soybeans,H3,True,"1201 - Soya beans, whether or not broken.",12,0,n/a
+1201,Soybeans,H4,True,"1201 - Soya beans, whether or not broken.",12,0,n/a
+1201,Soybeans,H5,True,"1201 - Soya beans, whether or not broken",12,0,n/a
+1201,Soybeans,H6,True,"1201 - Soya beans, whether or not broken",12,0,n/a
+2709,Crude petroleum oils,H2,True,"2709 - Petroleum oils and oils obtained from bituminous minerals, crude.",27,0,n/a
+2709,Crude petroleum oils,H3,True,"2709 - Petroleum oils and oils obtained from bituminous minerals, crude.",27,0,n/a
+2709,Crude petroleum oils,H4,True,"2709 - Petroleum oils and oils obtained from bituminous minerals, crude.",27,0,n/a
+2709,Crude petroleum oils,H5,True,2709 - Petroleum oils and oils obtained from bituminous minerals; crude,27,0,n/a
+2709,Crude petroleum oils,H6,True,2709 - Petroleum oils and oils obtained from bituminous minerals; crude,27,0,n/a
+2710,Refined petroleum oils,H2,True,"2710 - Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations; waste oils.",27,0,n/a
+2710,Refined petroleum oils,H3,True,"2710 - Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic cons",27,0,n/a
+2710,Refined petroleum oils,H4,True,"2710 - Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations; waste oils.",27,0,n/a
+2710,Refined petroleum oils,H5,True,"2710 - Petroleum oils and oils from bituminous minerals, not crude; preparations n.e.c, containing by weight 70% or more of petroleum oils or oils from bituminous minerals; these being the basic constituents of the preparations; waste oils",27,0,n/a
+2710,Refined petroleum oils,H6,True,"2710 - Petroleum oils and oils from bituminous minerals, not crude; preparations n.e.c, containing by weight 70% or more of petroleum oils or oils from bituminous minerals; these being the basic constituents of the preparations; waste oils",27,0,n/a
+2711,Petroleum gases,H2,True,2711 - Petroleum gases and other gaseous hydrocarbons.,27,0,n/a
+2711,Petroleum gases,H3,True,2711 - Petroleum gases and other gaseous hydrocarbons.,27,0,n/a
+2711,Petroleum gases,H4,True,2711 - Petroleum gases and other gaseous hydrocarbons.,27,0,n/a
+2711,Petroleum gases,H5,True,2711 - Petroleum gases and other gaseous hydrocarbons,27,0,n/a
+2711,Petroleum gases,H6,True,2711 - Petroleum gases and other gaseous hydrocarbons,27,0,n/a

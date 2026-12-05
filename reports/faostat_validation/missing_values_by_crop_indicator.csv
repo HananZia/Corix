@@ -1,0 +1,16 @@
+Crop,Indicator,Total_Records,Missing_Values,Missing_Percent
+Maize,Area harvested,420,15,3.571428571428571
+Maize,Production,420,15,3.571428571428571
+Maize,Yield,420,15,3.571428571428571
+Rice,Area harvested,420,61,14.523809523809526
+Rice,Production,420,61,14.523809523809526
+Rice,Yield,420,68,16.19047619047619
+Soybeans,Area harvested,420,45,10.714285714285714
+Soybeans,Production,420,45,10.714285714285714
+Soybeans,Yield,420,45,10.714285714285714
+Sugar cane,Area harvested,420,127,30.238095238095237
+Sugar cane,Production,420,127,30.238095238095237
+Sugar cane,Yield,420,127,30.238095238095237
+Wheat,Area harvested,420,60,14.285714285714285
+Wheat,Production,420,60,14.285714285714285
+Wheat,Yield,420,60,14.285714285714285

@@ -1,0 +1,464 @@
+Country,Year,Total_Source_Records,Unique_Sources,Available_Generation,Available_Emissions
+Argentina,2010,16,16,16,15
+Argentina,2011,16,16,16,15
+Argentina,2012,16,16,16,15
+Argentina,2013,16,16,16,15
+Argentina,2014,16,16,16,15
+Argentina,2015,16,16,16,15
+Argentina,2016,16,16,16,15
+Argentina,2017,16,16,16,15
+Argentina,2018,16,16,16,15
+Argentina,2019,16,16,16,15
+Argentina,2020,16,16,16,15
+Argentina,2021,16,16,16,15
+Argentina,2022,16,16,16,15
+Argentina,2023,16,16,16,15
+Argentina,2024,16,16,16,15
+Argentina,2025,16,16,16,15
+Australia,2010,15,15,15,14
+Australia,2011,15,15,15,14
+Australia,2012,15,15,15,14
+Australia,2013,15,15,15,14
+Australia,2014,15,15,15,14
+Australia,2015,15,15,15,14
+Australia,2016,15,15,15,14
+Australia,2017,15,15,15,14
+Australia,2018,15,15,15,14
+Australia,2019,15,15,15,14
+Australia,2020,15,15,15,14
+Australia,2021,15,15,15,14
+Australia,2022,15,15,15,14
+Australia,2023,15,15,15,14
+Australia,2024,15,15,15,14
+Australia,2025,15,15,15,14
+Bangladesh,2010,17,17,17,16
+Bangladesh,2011,17,17,17,16
+Bangladesh,2012,17,17,17,16
+Bangladesh,2013,17,17,17,16
+Bangladesh,2014,17,17,17,16
+Bangladesh,2015,17,17,17,16
+Bangladesh,2016,17,17,17,16
+Bangladesh,2017,17,17,17,16
+Bangladesh,2018,17,17,17,16
+Bangladesh,2019,17,17,17,16
+Bangladesh,2020,17,17,17,16
+Bangladesh,2021,17,17,17,16
+Bangladesh,2022,17,17,17,16
+Bangladesh,2023,17,17,17,16
+Bangladesh,2024,17,17,17,16
+Bangladesh,2025,17,17,17,16
+Brazil,2010,16,16,16,15
+Brazil,2011,16,16,16,15
+Brazil,2012,16,16,16,15
+Brazil,2013,16,16,16,15
+Brazil,2014,16,16,16,15
+Brazil,2015,16,16,16,15
+Brazil,2016,16,16,16,15
+Brazil,2017,16,16,16,15
+Brazil,2018,16,16,16,15
+Brazil,2019,16,16,16,15
+Brazil,2020,16,16,16,15
+Brazil,2021,16,16,16,15
+Brazil,2022,16,16,16,15
+Brazil,2023,16,16,16,15
+Brazil,2024,16,16,16,15
+Brazil,2025,16,16,16,15
+Canada,2010,16,16,16,15
+Canada,2011,16,16,16,15
+Canada,2012,16,16,16,15
+Canada,2013,16,16,16,15
+Canada,2014,16,16,16,15
+Canada,2015,16,16,16,15
+Canada,2016,16,16,16,15
+Canada,2017,16,16,16,15
+Canada,2018,16,16,16,15
+Canada,2019,16,16,16,15
+Canada,2020,16,16,16,15
+Canada,2021,16,16,16,15
+Canada,2022,16,16,16,15
+Canada,2023,16,16,16,15
+Canada,2024,16,16,16,15
+Canada,2025,16,16,16,15
+China,2010,16,16,16,15
+China,2011,16,16,16,15
+China,2012,16,16,16,15
+China,2013,16,16,16,15
+China,2014,16,16,16,15
+China,2015,16,16,16,15
+China,2016,16,16,16,15
+China,2017,16,16,16,15
+China,2018,16,16,16,15
+China,2019,16,16,16,15
+China,2020,16,16,16,15
+China,2021,16,16,16,15
+China,2022,16,16,16,15
+China,2023,16,16,16,15
+China,2024,16,16,16,15
+China,2025,16,16,16,15
+Egypt,2010,15,15,15,14
+Egypt,2011,15,15,15,14
+Egypt,2012,15,15,15,14
+Egypt,2013,15,15,15,14
+Egypt,2014,15,15,15,14
+Egypt,2015,15,15,15,14
+Egypt,2016,15,15,15,14
+Egypt,2017,15,15,15,14
+Egypt,2018,15,15,15,14
+Egypt,2019,15,15,15,14
+Egypt,2020,15,15,15,14
+Egypt,2021,15,15,15,14
+Egypt,2022,15,15,15,14
+Egypt,2023,15,15,15,14
+Egypt,2024,15,15,15,14
+Egypt,2025,15,15,15,14
+Ethiopia,2010,17,17,17,16
+Ethiopia,2011,17,17,17,16
+Ethiopia,2012,17,17,17,16
+Ethiopia,2013,17,17,17,16
+Ethiopia,2014,17,17,17,16
+Ethiopia,2015,17,17,17,16
+Ethiopia,2016,17,17,17,16
+Ethiopia,2017,17,17,17,16
+Ethiopia,2018,17,17,17,16
+Ethiopia,2019,17,17,17,16
+Ethiopia,2020,17,17,17,16
+Ethiopia,2021,17,17,17,16
+Ethiopia,2022,17,17,17,16
+Ethiopia,2023,17,17,17,16
+Ethiopia,2024,17,17,17,16
+Ethiopia,2025,17,17,17,16
+France,2010,17,17,17,16
+France,2011,17,17,17,16
+France,2012,17,17,17,16
+France,2013,17,17,17,16
+France,2014,17,17,17,16
+France,2015,17,17,17,16
+France,2016,17,17,17,16
+France,2017,17,17,17,16
+France,2018,17,17,17,16
+France,2019,17,17,17,16
+France,2020,17,17,17,16
+France,2021,17,17,17,16
+France,2022,17,17,17,16
+France,2023,17,17,17,16
+France,2024,17,17,17,16
+France,2025,17,17,17,16
+Germany,2010,17,17,17,16
+Germany,2011,17,17,17,16
+Germany,2012,17,17,17,16
+Germany,2013,17,17,17,16
+Germany,2014,17,17,17,16
+Germany,2015,17,17,17,16
+Germany,2016,17,17,17,16
+Germany,2017,17,17,17,16
+Germany,2018,17,17,17,16
+Germany,2019,17,17,17,16
+Germany,2020,17,17,17,16
+Germany,2021,17,17,17,16
+Germany,2022,17,17,17,16
+Germany,2023,17,17,17,16
+Germany,2024,17,17,17,16
+Germany,2025,17,17,17,16
+India,2010,16,16,16,15
+India,2011,16,16,16,15
+India,2012,16,16,16,15
+India,2013,16,16,16,15
+India,2014,16,16,16,15
+India,2015,16,16,16,15
+India,2016,16,16,16,15
+India,2017,16,16,16,15
+India,2018,16,16,16,15
+India,2019,16,16,16,15
+India,2020,16,16,16,15
+India,2021,16,16,16,15
+India,2022,16,16,16,15
+India,2023,16,16,16,15
+India,2024,16,16,16,15
+India,2025,16,16,16,15
+Indonesia,2010,16,16,16,15
+Indonesia,2011,16,16,16,15
+Indonesia,2012,16,16,16,15
+Indonesia,2013,16,16,16,15
+Indonesia,2014,16,16,16,15
+Indonesia,2015,16,16,16,15
+Indonesia,2016,16,16,16,15
+Indonesia,2017,16,16,16,15
+Indonesia,2018,16,16,16,15
+Indonesia,2019,16,16,16,15
+Indonesia,2020,16,16,16,15
+Indonesia,2021,16,16,16,15
+Indonesia,2022,16,16,16,15
+Indonesia,2023,16,16,16,15
+Indonesia,2024,16,16,16,15
+Indonesia,2025,16,16,16,15
+Iran,2010,15,15,15,14
+Iran,2011,16,16,16,15
+Iran,2012,16,16,16,15
+Iran,2013,16,16,16,15
+Iran,2014,16,16,16,15
+Iran,2015,16,16,16,15
+Iran,2016,16,16,16,15
+Iran,2017,16,16,16,15
+Iran,2018,16,16,16,15
+Iran,2019,16,16,16,15
+Iran,2020,16,16,16,15
+Iran,2021,16,16,16,15
+Iran,2022,16,16,16,15
+Iran,2023,16,16,16,15
+Iran,2024,16,16,16,15
+Iran,2025,16,16,16,15
+Italy,2010,17,17,17,16
+Italy,2011,17,17,17,16
+Italy,2012,17,17,17,16
+Italy,2013,17,17,17,16
+Italy,2014,17,17,17,16
+Italy,2015,17,17,17,16
+Italy,2016,17,17,17,16
+Italy,2017,17,17,17,16
+Italy,2018,17,17,17,16
+Italy,2019,17,17,17,16
+Italy,2020,17,17,17,16
+Italy,2021,17,17,17,16
+Italy,2022,17,17,17,16
+Italy,2023,17,17,17,16
+Italy,2024,17,17,17,16
+Italy,2025,17,17,17,16
+Japan,2010,16,16,16,15
+Japan,2011,16,16,16,15
+Japan,2012,16,16,16,15
+Japan,2013,16,16,16,15
+Japan,2014,16,16,16,15
+Japan,2015,16,16,16,15
+Japan,2016,16,16,16,15
+Japan,2017,16,16,16,15
+Japan,2018,16,16,16,15
+Japan,2019,16,16,16,15
+Japan,2020,16,16,16,15
+Japan,2021,16,16,16,15
+Japan,2022,16,16,16,15
+Japan,2023,16,16,16,15
+Japan,2024,16,16,16,15
+Japan,2025,16,16,16,15
+Kenya,2010,17,17,17,16
+Kenya,2011,17,17,17,16
+Kenya,2012,17,17,17,16
+Kenya,2013,17,17,17,16
+Kenya,2014,17,17,17,16
+Kenya,2015,17,17,17,16
+Kenya,2016,17,17,17,16
+Kenya,2017,17,17,17,16
+Kenya,2018,17,17,17,16
+Kenya,2019,17,17,17,16
+Kenya,2020,17,17,17,16
+Kenya,2021,17,17,17,16
+Kenya,2022,17,17,17,16
+Kenya,2023,17,17,17,16
+Kenya,2024,17,17,17,16
+Kenya,2025,17,17,17,16
+Mexico,2010,16,16,16,15
+Mexico,2011,16,16,16,15
+Mexico,2012,16,16,16,15
+Mexico,2013,16,16,16,15
+Mexico,2014,16,16,16,15
+Mexico,2015,16,16,16,15
+Mexico,2016,16,16,16,15
+Mexico,2017,16,16,16,15
+Mexico,2018,16,16,16,15
+Mexico,2019,16,16,16,15
+Mexico,2020,16,16,16,15
+Mexico,2021,16,16,16,15
+Mexico,2022,16,16,16,15
+Mexico,2023,16,16,16,15
+Mexico,2024,16,16,16,15
+Mexico,2025,16,16,16,15
+Nepal,2010,17,17,17,16
+Nepal,2011,17,17,17,16
+Nepal,2012,17,17,17,16
+Nepal,2013,17,17,17,16
+Nepal,2014,17,17,17,16
+Nepal,2015,17,17,17,16
+Nepal,2016,17,17,17,16
+Nepal,2017,17,17,17,16
+Nepal,2018,17,17,17,16
+Nepal,2019,17,17,17,16
+Nepal,2020,17,17,17,16
+Nepal,2021,17,17,17,16
+Nepal,2022,17,17,17,16
+Nepal,2023,17,17,17,16
+Nepal,2024,17,17,17,16
+Nigeria,2010,17,17,17,16
+Nigeria,2011,17,17,17,16
+Nigeria,2012,17,17,17,16
+Nigeria,2013,17,17,17,16
+Nigeria,2014,17,17,17,16
+Nigeria,2015,17,17,17,16
+Nigeria,2016,17,17,17,16
+Nigeria,2017,17,17,17,16
+Nigeria,2018,17,17,17,16
+Nigeria,2019,17,17,17,16
+Nigeria,2020,17,17,17,16
+Nigeria,2021,17,17,17,16
+Nigeria,2022,17,17,17,16
+Nigeria,2023,17,17,17,16
+Nigeria,2024,17,17,17,16
+Nigeria,2025,17,17,17,16
+Pakistan,2010,16,16,16,15
+Pakistan,2011,16,16,16,15
+Pakistan,2012,16,16,16,15
+Pakistan,2013,16,16,16,15
+Pakistan,2014,16,16,16,15
+Pakistan,2015,16,16,16,15
+Pakistan,2016,16,16,16,15
+Pakistan,2017,16,16,16,15
+Pakistan,2018,16,16,16,15
+Pakistan,2019,16,16,16,15
+Pakistan,2020,16,16,16,15
+Pakistan,2021,16,16,16,15
+Pakistan,2022,16,16,16,15
+Pakistan,2023,16,16,16,15
+Pakistan,2024,16,16,16,15
+Pakistan,2025,16,16,16,15
+Saudi Arabia,2010,14,14,14,13
+Saudi Arabia,2011,14,14,14,13
+Saudi Arabia,2012,14,14,14,13
+Saudi Arabia,2013,14,14,14,13
+Saudi Arabia,2014,14,14,14,13
+Saudi Arabia,2015,14,14,14,13
+Saudi Arabia,2016,14,14,14,13
+Saudi Arabia,2017,14,14,14,13
+Saudi Arabia,2018,14,14,14,13
+Saudi Arabia,2019,14,14,14,13
+Saudi Arabia,2020,14,14,14,13
+Saudi Arabia,2021,14,14,14,13
+Saudi Arabia,2022,14,14,14,13
+Saudi Arabia,2023,14,14,14,13
+Saudi Arabia,2024,14,14,14,13
+Saudi Arabia,2025,14,14,14,13
+South Africa,2010,16,16,16,15
+South Africa,2011,16,16,16,15
+South Africa,2012,16,16,16,15
+South Africa,2013,16,16,16,15
+South Africa,2014,16,16,16,15
+South Africa,2015,16,16,16,15
+South Africa,2016,16,16,16,15
+South Africa,2017,16,16,16,15
+South Africa,2018,16,16,16,15
+South Africa,2019,16,16,16,15
+South Africa,2020,16,16,16,15
+South Africa,2021,16,16,16,15
+South Africa,2022,16,16,16,15
+South Africa,2023,16,16,16,15
+South Africa,2024,16,16,16,15
+South Africa,2025,16,16,16,15
+Spain,2010,17,17,17,16
+Spain,2011,17,17,17,16
+Spain,2012,17,17,17,16
+Spain,2013,17,17,17,16
+Spain,2014,17,17,17,16
+Spain,2015,17,17,17,16
+Spain,2016,17,17,17,16
+Spain,2017,17,17,17,16
+Spain,2018,17,17,17,16
+Spain,2019,17,17,17,16
+Spain,2020,17,17,17,16
+Spain,2021,17,17,17,16
+Spain,2022,17,17,17,16
+Spain,2023,17,17,17,16
+Spain,2024,17,17,17,16
+Spain,2025,17,17,17,16
+Thailand,2010,15,15,15,14
+Thailand,2011,15,15,15,14
+Thailand,2012,15,15,15,14
+Thailand,2013,15,15,15,14
+Thailand,2014,15,15,15,14
+Thailand,2015,15,15,15,14
+Thailand,2016,15,15,15,14
+Thailand,2017,15,15,15,14
+Thailand,2018,15,15,15,14
+Thailand,2019,15,15,15,14
+Thailand,2020,15,15,15,14
+Thailand,2021,15,15,15,14
+Thailand,2022,15,15,15,14
+Thailand,2023,15,15,15,14
+Thailand,2024,15,15,15,14
+Thailand,2025,15,15,15,14
+Türkiye,2010,17,17,17,16
+Türkiye,2011,17,17,17,16
+Türkiye,2012,17,17,17,16
+Türkiye,2013,17,17,17,16
+Türkiye,2014,17,17,17,16
+Türkiye,2015,17,17,17,16
+Türkiye,2016,17,17,17,16
+Türkiye,2017,17,17,17,16
+Türkiye,2018,17,17,17,16
+Türkiye,2019,17,17,17,16
+Türkiye,2020,17,17,17,16
+Türkiye,2021,17,17,17,16
+Türkiye,2022,17,17,17,16
+Türkiye,2023,17,17,17,16
+Türkiye,2024,17,17,17,16
+Türkiye,2025,17,17,17,16
+United Arab Emirates,2010,14,14,14,13
+United Arab Emirates,2011,14,14,14,13
+United Arab Emirates,2012,14,14,14,13
+United Arab Emirates,2013,14,14,14,13
+United Arab Emirates,2014,15,15,15,14
+United Arab Emirates,2015,15,15,15,14
+United Arab Emirates,2016,15,15,15,14
+United Arab Emirates,2017,15,15,15,14
+United Arab Emirates,2018,15,15,15,14
+United Arab Emirates,2019,15,15,15,14
+United Arab Emirates,2020,15,15,15,14
+United Arab Emirates,2021,15,15,15,14
+United Arab Emirates,2022,15,15,15,14
+United Arab Emirates,2023,15,15,15,14
+United Arab Emirates,2024,15,15,15,14
+United Arab Emirates,2025,15,15,15,14
+United Kingdom,2010,17,17,17,16
+United Kingdom,2011,17,17,17,16
+United Kingdom,2012,17,17,17,16
+United Kingdom,2013,17,17,17,16
+United Kingdom,2014,17,17,17,16
+United Kingdom,2015,17,17,17,16
+United Kingdom,2016,17,17,17,16
+United Kingdom,2017,17,17,17,16
+United Kingdom,2018,17,17,17,16
+United Kingdom,2019,17,17,17,16
+United Kingdom,2020,16,16,16,15
+United Kingdom,2021,16,16,16,15
+United Kingdom,2022,16,16,16,15
+United Kingdom,2023,16,16,16,15
+United Kingdom,2024,16,16,16,15
+United Kingdom,2025,16,16,16,15
+United States,2010,17,17,17,16
+United States,2011,17,17,17,16
+United States,2012,17,17,17,16
+United States,2013,17,17,17,16
+United States,2014,17,17,17,16
+United States,2015,17,17,17,16
+United States,2016,17,17,17,16
+United States,2017,17,17,17,16
+United States,2018,17,17,17,16
+United States,2019,17,17,17,16
+United States,2020,17,17,17,16
+United States,2021,17,17,17,16
+United States,2022,17,17,17,16
+United States,2023,17,17,17,16
+United States,2024,17,17,17,16
+United States,2025,17,17,17,16
+Viet Nam,2010,16,16,16,15
+Viet Nam,2011,16,16,16,15
+Viet Nam,2012,16,16,16,15
+Viet Nam,2013,16,16,16,15
+Viet Nam,2014,16,16,16,15
+Viet Nam,2015,16,16,16,15
+Viet Nam,2016,16,16,16,15
+Viet Nam,2017,16,16,16,15
+Viet Nam,2018,16,16,16,15
+Viet Nam,2019,16,16,16,15
+Viet Nam,2020,16,16,16,15
+Viet Nam,2021,16,16,16,15
+Viet Nam,2022,16,16,16,15
+Viet Nam,2023,16,16,16,15
+Viet Nam,2024,16,16,16,15
+Viet Nam,2025,16,16,16,15

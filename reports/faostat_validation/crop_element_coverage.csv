@@ -1,0 +1,16 @@
+Crop,Indicator,Total_Records,Available_Values,Missing_Values,Countries,First_Year,Last_Year
+Maize,Area harvested,420,405,15,28,2010,2024
+Maize,Production,420,405,15,28,2010,2024
+Maize,Yield,420,405,15,28,2010,2024
+Rice,Area harvested,420,359,61,28,2010,2024
+Rice,Production,420,359,61,28,2010,2024
+Rice,Yield,420,352,68,28,2010,2024
+Soybeans,Area harvested,420,375,45,28,2010,2024
+Soybeans,Production,420,375,45,28,2010,2024
+Soybeans,Yield,420,375,45,28,2010,2024
+Sugar cane,Area harvested,420,293,127,28,2010,2024
+Sugar cane,Production,420,293,127,28,2010,2024
+Sugar cane,Yield,420,293,127,28,2010,2024
+Wheat,Area harvested,420,360,60,28,2010,2024
+Wheat,Production,420,360,60,28,2010,2024
+Wheat,Yield,420,360,60,28,2010,2024

@@ -1,0 +1,31 @@
+Country_ISO3,Country_Name,Total_Rows,Water_Stress_NonNull,Precipitation_NonNull,GDP_NonNull,Inflation_NonNull,Population_NonNull,Food_Years_Any_NonNull,Energy_Years_Any_NonNull,Trade_Years_Any_NonNull,Energy_Total_Gen_NonNull,Energy_Total_Intensity_NonNull
+ARE,United Arab Emirates,16,13,13,15,16,16,15,16,14,16,16
+ARG,Argentina,16,13,13,16,7,16,15,16,16,16,16
+AUS,Australia,16,13,13,16,16,16,0,16,16,16,16
+BGD,Bangladesh,16,13,13,16,16,16,15,16,8,16,16
+BRA,Brazil,16,13,13,16,16,16,15,16,16,16,16
+CAN,Canada,16,13,13,16,16,16,15,16,16,16,16
+CHN,China,16,13,13,16,16,16,0,16,16,16,16
+DEU,Germany,16,13,13,16,16,16,15,16,16,16,16
+EGY,"Egypt, Arab Rep.",16,13,13,16,16,16,15,16,16,16,16
+ESP,Spain,16,13,13,16,16,16,15,16,16,16,16
+ETH,Ethiopia,16,13,13,16,16,16,15,16,14,16,16
+FRA,France,16,13,13,16,16,16,15,16,16,16,16
+GBR,United Kingdom,16,13,13,16,16,16,15,16,16,16,16
+IDN,Indonesia,16,13,13,16,16,16,15,16,16,16,16
+IND,India,16,13,13,16,16,16,15,16,16,16,16
+IRN,"Iran, Islamic Rep.",16,13,13,16,16,16,15,16,13,16,16
+ITA,Italy,16,13,13,16,16,16,15,16,16,16,16
+JPN,Japan,16,13,13,16,16,16,15,16,16,16,16
+KEN,Kenya,16,13,13,16,16,16,15,16,13,16,16
+MEX,Mexico,16,13,13,16,16,16,0,16,16,16,16
+NGA,Nigeria,16,13,13,16,16,16,15,16,16,16,16
+NPL,Nepal,16,13,13,16,16,16,15,15,13,15,15
+PAK,Pakistan,16,13,13,16,16,16,15,16,16,16,16
+PHL,Philippines,16,13,13,16,16,16,15,0,16,0,0
+SAU,Saudi Arabia,16,13,13,16,16,16,15,16,16,16,16
+THA,Thailand,16,13,13,16,16,16,15,16,16,16,16
+TUR,Turkiye,16,13,13,16,16,16,15,16,16,16,16
+USA,United States,16,13,13,16,15,16,15,16,16,16,16
+VNM,Viet Nam,16,13,13,16,16,16,15,16,14,16,16
+ZAF,South Africa,16,13,13,16,16,16,15,16,16,16,16

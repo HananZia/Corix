@@ -1,0 +1,6 @@
+Indicator,Total_Records,Available_Values,Missing_Values,Missing_Percent
+water_stress,480,390,90,18.75
+average_precipitation,480,390,90,18.75
+gdp_current_usd,480,479,1,0.21
+inflation,480,470,10,2.08
+population,480,480,0,0.0

@@ -1,0 +1,18 @@
+Electricity_Source,Is_Aggregated_Source,Total_Records,Countries,First_Year,Last_Year,Available_Generation,Available_Capacity,Available_Emissions
+Bioenergy,False,463,29,2010,2025,463,460,463
+Clean,True,463,29,2010,2025,463,455,463
+Coal,False,463,29,2010,2025,463,365,463
+Demand,True,463,29,2010,2025,463,0,0
+Fossil,True,463,29,2010,2025,463,458,463
+Gas,False,463,29,2010,2025,463,411,463
+Hydro,False,431,27,2010,2025,431,428,431
+"Hydro, bioenergy and other renewables",True,463,29,2010,2025,463,458,463
+Net imports,False,463,29,2010,2025,463,0,463
+Nuclear,False,378,24,2010,2025,378,374,378
+Other fossil,False,463,29,2010,2025,463,411,463
+Other renewables,False,201,13,2010,2025,201,200,201
+Renewables,True,463,29,2010,2025,463,458,463
+Solar,False,463,29,2010,2025,463,459,463
+Total generation,True,463,29,2010,2025,463,455,463
+Wind,False,463,29,2010,2025,463,459,463
+Wind and solar,True,463,29,2010,2025,463,459,463

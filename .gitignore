@@ -1,0 +1,28 @@
+# Secrets & environment
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Python caches & logs
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+logs/
+*.log
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# Large raw API dumps (~320 MB) & intermediate 44 MB raw Comtrade merge
+# Keep clean processed models, data/analysis/, data/powerbi/, reports/, models/, and docs/ tracked
+data/raw/
+data/processed/trade/comtrade_world_totals_2010_2025.csv

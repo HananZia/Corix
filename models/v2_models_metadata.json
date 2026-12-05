@@ -1,0 +1,76 @@
+{
+  "project": "Corix",
+  "version": "v2",
+  "random_seed": 42,
+  "targets": [
+    {
+      "target": "Energy_Total_Generation_TWh",
+      "best_v2_model": "HistGB_LogGrowth_v2",
+      "features": [
+        "target_yoy_pct_t",
+        "log_gdp_per_capita_t",
+        "gdp_yoy_pct_t",
+        "pop_yoy_pct_t",
+        "inflation_t",
+        "renewable_share_t",
+        "fossil_share_t",
+        "nuclear_share_t",
+        "intensity_gco2_kwh_t",
+        "gen_per_cap_mwh_t"
+      ],
+      "mode": "log_growth",
+      "countries_beating_persistence_v2": 18,
+      "countries_beating_persistence_delta_v1": 18,
+      "total_test_countries": 29
+    },
+    {
+      "target": "Energy_Total_Intensity_gCO2e_kWh",
+      "unit": "gCO2e/kWh",
+      "best_v2_model": "RandomForest_Delta_v2",
+      "features": [
+        "target_lag_1",
+        "target_lag_2",
+        "target_yoy_diff_t",
+        "target_yoy_pct_t",
+        "renewable_share_t",
+        "fossil_share_t",
+        "nuclear_share_t",
+        "coal_share_t",
+        "gas_share_t",
+        "log_gdp_per_capita_t",
+        "gdp_yoy_pct_t",
+        "gen_per_cap_mwh_t"
+      ],
+      "train_n": 203,
+      "valid_n": 87,
+      "test_n": 115
+    },
+    {
+      "target": "Food_Wheat_Yield",
+      "unit": "kg/ha",
+      "best_v2_model": "Ridge_Delta_v2",
+      "features": [
+        "target_lag_1",
+        "target_lag_2",
+        "target_yoy_diff_t",
+        "target_yoy_pct_t",
+        "wheat_area_ha_t",
+        "water_stress_t",
+        "precip_t",
+        "log_gdp_per_capita_t",
+        "log_population_t",
+        "log_trade_imports_t",
+        "log_trade_exports_t"
+      ],
+      "train_n": 161,
+      "valid_n": 69,
+      "test_n": 69
+    }
+  ],
+  "environment": {
+    "python": "3.11.0",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1"
+  }
+}

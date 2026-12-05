@@ -1,0 +1,6 @@
+﻿Indicator,Rows,Countries,Mexico_Records,Mexico_Available_Values,Mexico_Missing_Values,Duplicate_Country_Year_Keys,Status
+water_stress,480,30,16,13,3,0,VALIDATED
+average_precipitation,480,30,16,13,3,0,VALIDATED
+gdp_current_usd,480,30,16,16,0,0,VALIDATED
+inflation,480,30,16,16,0,0,VALIDATED
+population,480,30,16,16,0,0,VALIDATED

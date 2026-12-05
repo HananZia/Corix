@@ -1,0 +1,300 @@
+Country_ISO3,Country_Name,Year,year_to_predict,target_lag_1,target_next_year,target,unit,best_v2_model,persistence_pred,model_pred
+ARE,United Arab Emirates,2021,2022,149.053,155.439,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,149.053,150.69101533341126
+ARE,United Arab Emirates,2022,2023,155.439,167.533,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,155.439,159.93191426075728
+ARE,United Arab Emirates,2023,2024,167.533,179.258,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,167.533,170.0191034979324
+ARE,United Arab Emirates,2024,2025,179.258,184.411,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,179.258,183.3484285058533
+ARG,Argentina,2021,2022,153.575,146.051,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,153.575,154.09114330932516
+ARG,Argentina,2022,2023,146.051,148.975,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,146.051,149.20019055217895
+ARG,Argentina,2023,2024,148.975,153.614,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,148.975,148.48027918952485
+ARG,Argentina,2024,2025,153.614,153.726,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,153.614,152.69579853266407
+AUS,Australia,2021,2022,267.452,272.922,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,267.452,269.40848274701506
+AUS,Australia,2022,2023,272.922,274.78,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,272.922,279.1351317947115
+AUS,Australia,2023,2024,274.78,283.92,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,274.78,281.90229736021763
+AUS,Australia,2024,2025,283.92,285.922,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,283.92,289.7944868744264
+BGD,Bangladesh,2021,2022,95.677,102.204,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,95.677,103.7464166209449
+BGD,Bangladesh,2022,2023,102.204,100.766,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,102.204,108.67041396260402
+BGD,Bangladesh,2023,2024,100.766,102.139,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,100.766,107.6304175051462
+BGD,Bangladesh,2024,2025,102.139,104.321,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,102.139,109.2735354947824
+BRA,Brazil,2021,2022,656.396,677.162,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,656.396,656.4575501789285
+BRA,Brazil,2022,2023,677.162,708.119,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,677.162,672.5286901983953
+BRA,Brazil,2023,2024,708.119,751.335,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,708.119,714.6089552828179
+BRA,Brazil,2024,2025,751.335,763.673,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,751.335,736.1415565326419
+CAN,Canada,2021,2022,652.404,664.535,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,652.404,648.9510833874064
+CAN,Canada,2022,2023,664.535,643.455,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,664.535,666.3803930212447
+CAN,Canada,2023,2024,643.455,642.583,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,643.455,649.7065020645756
+CAN,Canada,2024,2025,642.583,660.182,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,642.583,654.7972565509389
+CHN,China,2021,2022,8495.849,8800.417,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,8495.849,8633.245518232874
+CHN,China,2022,2023,8800.417,9402.742,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,8800.417,8753.200424995364
+CHN,China,2023,2024,9402.742,10025.008,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,9402.742,9170.60299178851
+CHN,China,2024,2025,10025.008,10505.74,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,10025.008,9820.401087593584
+DEU,Germany,2021,2022,578.83,566.88,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,578.83,569.7754686370199
+DEU,Germany,2022,2023,566.88,506.72,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,566.88,560.1053917931698
+DEU,Germany,2023,2024,506.72,491.819,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,506.72,508.83856019183844
+DEU,Germany,2024,2025,491.819,497.035,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,491.819,490.448057179454
+EGY,"Egypt, Arab Rep.",2021,2022,210.468,217.65,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,210.468,222.1436587158662
+EGY,"Egypt, Arab Rep.",2022,2023,217.65,223.19,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,217.65,224.46627399308804
+EGY,"Egypt, Arab Rep.",2023,2024,223.19,237.625,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,223.19,229.76425319326648
+EGY,"Egypt, Arab Rep.",2024,2025,237.625,241.613,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,237.625,238.54597086054488
+ESP,Spain,2021,2022,270.75,287.15,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,270.75,270.77380699866427
+ESP,Spain,2022,2023,287.15,279.11,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,287.15,282.53157926944044
+ESP,Spain,2023,2024,279.11,280.922,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,279.11,281.28652013459055
+ESP,Spain,2024,2025,280.922,288.315,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,280.922,280.5580739189614
+ETH,Ethiopia,2021,2022,15.789,17.415,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,15.789,17.715968146915618
+ETH,Ethiopia,2022,2023,17.415,17.787,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,17.415,19.20340291195176
+ETH,Ethiopia,2023,2024,17.787,25.238,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,17.787,19.909171637940343
+ETH,Ethiopia,2024,2025,25.238,33.472,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,25.238,26.74303613598166
+FRA,France,2021,2022,550.31,468.37,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,550.31,552.9972423901623
+FRA,France,2022,2023,468.37,518.75,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,468.37,468.4233008592792
+FRA,France,2023,2024,518.75,564.492,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,518.75,520.9132496674745
+FRA,France,2024,2025,564.492,574.372,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,564.492,563.4163120267132
+GBR,United Kingdom,2021,2022,307.9,324.58,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,307.9,307.8961628227449
+GBR,United Kingdom,2022,2023,324.58,293.14,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,324.58,326.75921502503405
+GBR,United Kingdom,2023,2024,293.14,284.49,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,293.14,296.9271361233229
+GBR,United Kingdom,2024,2025,284.49,293.659,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,284.49,288.94417247778034
+IDN,Indonesia,2021,2022,405.963,440.677,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,405.963,433.69520332929915
+IDN,Indonesia,2022,2023,440.677,474.387,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,440.677,465.3517988193262
+IDN,Indonesia,2023,2024,474.387,507.263,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,474.387,497.2551851220202
+IDN,Indonesia,2024,2025,507.263,528.207,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,507.263,521.3579124181031
+IND,India,2021,2022,1688.635,1814.555,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,1688.635,1802.557237589968
+IND,India,2022,2023,1814.555,1935.641,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,1814.555,1873.034232935519
+IND,India,2023,2024,1935.641,2052.667,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,1935.641,2060.9282590462158
+IND,India,2024,2025,2052.667,2092.886,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,2052.667,2187.276289322203
+IRN,"Iran, Islamic Rep.",2021,2022,356.412,367.073,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,356.412,377.9435187015367
+IRN,"Iran, Islamic Rep.",2022,2023,367.073,382.864,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,367.073,385.1920976177359
+IRN,"Iran, Islamic Rep.",2023,2024,382.864,396.665,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,382.864,403.26164954786674
+IRN,"Iran, Islamic Rep.",2024,2025,396.665,398.68,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,396.665,416.8390368287608
+ITA,Italy,2021,2022,285.49,280.17,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,285.49,282.62277487559294
+ITA,Italy,2022,2023,280.17,261.55,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,280.17,277.4863131046179
+ITA,Italy,2023,2024,261.55,267.564,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,261.55,262.5490716253888
+ITA,Italy,2024,2025,267.564,265.199,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,267.564,267.71319585548133
+JPN,Japan,2021,2022,1034.66,1040.55,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,1034.66,1030.22736813947
+JPN,Japan,2022,2023,1040.55,1006.722,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,1040.55,1016.6625085625886
+JPN,Japan,2023,2024,1006.722,1014.974,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,1006.722,999.0212824003111
+JPN,Japan,2024,2025,1014.974,1027.353,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,1014.974,998.2986322827901
+KEN,Kenya,2021,2022,12.898,13.569,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,12.898,13.713160645339864
+KEN,Kenya,2022,2023,13.569,13.554,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,13.569,14.307449163127854
+KEN,Kenya,2023,2024,13.554,14.129,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,13.554,14.161913495014293
+KEN,Kenya,2024,2025,14.129,15.303,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,14.129,15.09509858828442
+MEX,Mexico,2021,2022,358.013,367.978,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,358.013,365.8764673379403
+MEX,Mexico,2022,2023,367.978,385.1,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,367.978,375.55299929760355
+MEX,Mexico,2023,2024,385.1,388.067,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,385.1,395.5110441740432
+MEX,Mexico,2024,2025,388.067,389.731,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,388.067,395.3734992629218
+NGA,Nigeria,2021,2022,39.614,38.601,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,39.614,41.79077493951388
+NGA,Nigeria,2022,2023,38.601,41.909,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,38.601,42.068886602014956
+NGA,Nigeria,2023,2024,41.909,39.306,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,41.909,41.71320911625235
+NGA,Nigeria,2024,2025,39.306,45.561,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,39.306,42.27235919481432
+NPL,Nepal,2021,2022,9.862,10.922,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,9.862,10.730541632049196
+NPL,Nepal,2022,2023,10.922,10.922,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,10.922,11.899131219677631
+NPL,Nepal,2023,2024,10.922,11.333,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,10.922,11.334777436215614
+PAK,Pakistan,2021,2022,148.247,152.025,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,148.247,155.85631715987415
+PAK,Pakistan,2022,2023,152.025,148.142,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,152.025,161.72479995952312
+PAK,Pakistan,2023,2024,148.142,151.351,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,148.142,154.51281105682062
+PAK,Pakistan,2024,2025,151.351,170.682,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,151.351,159.7326722575886
+SAU,Saudi Arabia,2021,2022,392.944,409.647,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,392.944,393.7466731666897
+SAU,Saudi Arabia,2022,2023,409.647,433.49,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,409.647,430.7286291444829
+SAU,Saudi Arabia,2023,2024,433.49,459.152,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,433.49,461.6907057382168
+SAU,Saudi Arabia,2024,2025,459.152,474.626,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,459.152,490.8081953998216
+THA,Thailand,2021,2022,186.699,191.323,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,186.699,187.04148605450013
+THA,Thailand,2022,2023,191.323,205.239,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,191.323,191.31042118290574
+THA,Thailand,2023,2024,205.239,217.311,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,205.239,202.02651469278672
+THA,Thailand,2024,2025,217.311,200.497,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,217.311,217.69880363048642
+TUR,Turkiye,2021,2022,327.88,320.56,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,327.88,341.2029950634576
+TUR,Turkiye,2022,2023,320.56,319.79,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,320.56,332.09827742045235
+TUR,Turkiye,2023,2024,319.79,341.23,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,319.79,320.7838447324211
+TUR,Turkiye,2024,2025,341.23,353.86,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,341.23,340.3805186400668
+USA,United States,2021,2022,4153.62,4286.89,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,4153.62,4088.5600361673705
+USA,United States,2022,2023,4286.89,4253.91,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,4286.89,4259.78775479264
+USA,United States,2023,2024,4253.91,4391.02,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,4253.91,4235.942093648231
+USA,United States,2024,2025,4391.02,4519.79,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,4391.02,4366.576217660629
+VNM,Viet Nam,2021,2022,254.98,267.293,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,254.98,266.9976106241649
+VNM,Viet Nam,2022,2023,267.293,282.0,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,267.293,280.95385319920246
+VNM,Viet Nam,2023,2024,282.0,310.633,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,282.0,295.63248720628894
+VNM,Viet Nam,2024,2025,310.633,329.044,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,310.633,325.0305765152507
+ZAF,South Africa,2021,2022,245.46,239.111,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,245.46,249.25086744653186
+ZAF,South Africa,2022,2023,239.111,232.883,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,239.111,242.3528312392265
+ZAF,South Africa,2023,2024,232.883,247.614,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,232.883,239.10948048764755
+ZAF,South Africa,2024,2025,247.614,242.831,Energy_Total_Generation_TWh,TWh,HistGB_LogGrowth_v2,247.614,253.629619676431
+ARE,United Arab Emirates,2021,2022,607.462,556.373,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,607.462,604.8304250047532
+ARE,United Arab Emirates,2022,2023,556.373,489.336,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,556.373,553.0307138530328
+ARE,United Arab Emirates,2023,2024,489.336,477.334,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,489.336,485.52370508528026
+ARE,United Arab Emirates,2024,2025,477.334,469.657,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,477.334,474.57053253953984
+ARG,Argentina,2021,2022,405.991,391.781,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,405.991,403.41632472275825
+ARG,Argentina,2022,2023,391.781,350.092,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,391.781,392.63249514887906
+ARG,Argentina,2023,2024,350.092,345.815,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,350.092,353.14163146112514
+ARG,Argentina,2024,2025,345.815,344.88,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,345.815,345.04005550410665
+AUS,Australia,2021,2022,606.038,577.949,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,606.038,595.1130617690709
+AUS,Australia,2022,2023,577.949,555.517,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,577.949,570.4082749994285
+AUS,Australia,2023,2024,555.517,549.454,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,555.517,546.6470807170414
+AUS,Australia,2024,2025,549.454,517.956,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,549.454,540.1130141577501
+BGD,Bangladesh,2021,2022,678.857,676.735,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,678.857,677.7979575090686
+BGD,Bangladesh,2022,2023,676.735,682.492,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,676.735,675.2918448179855
+BGD,Bangladesh,2023,2024,682.492,693.31,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,682.492,680.7108639375836
+BGD,Bangladesh,2024,2025,693.31,690.312,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,693.31,690.4145637051258
+BRA,Brazil,2021,2022,168.048,103.37,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,168.048,167.2249178704896
+BRA,Brazil,2022,2023,103.37,96.234,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,103.37,110.41503704348763
+BRA,Brazil,2023,2024,96.234,101.809,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,96.234,97.9376943850875
+BRA,Brazil,2024,2025,101.809,109.218,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,101.809,102.9500591189233
+CAN,Canada,2021,2022,165.463,161.063,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,165.463,160.67639226454028
+CAN,Canada,2022,2023,161.063,177.461,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,161.063,157.53599008506436
+CAN,Canada,2023,2024,177.461,184.765,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,177.461,172.39691577899788
+CAN,Canada,2024,2025,184.765,191.587,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,184.765,179.83417409199873
+CHN,China,2021,2022,602.329,589.968,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,602.329,595.1201795382455
+CHN,China,2022,2023,589.968,586.366,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,589.968,582.6647984195884
+CHN,China,2023,2024,586.366,558.965,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,586.366,579.0623644148184
+CHN,China,2024,2025,558.965,528.278,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,558.965,552.3836723278287
+DEU,Germany,2021,2022,394.651,419.708,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,394.651,395.71051796319597
+DEU,Germany,2022,2023,419.708,363.587,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,419.708,411.17111506928495
+DEU,Germany,2023,2024,363.587,339.873,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,363.587,363.84224062253776
+DEU,Germany,2024,2025,339.873,334.117,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,339.873,329.4334839030084
+EGY,"Egypt, Arab Rep.",2021,2022,566.067,567.746,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,566.067,564.4983697251665
+EGY,"Egypt, Arab Rep.",2022,2023,567.746,568.292,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,567.746,566.4888038645221
+EGY,"Egypt, Arab Rep.",2023,2024,568.292,570.041,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,568.292,565.8347613251043
+EGY,"Egypt, Arab Rep.",2024,2025,570.041,558.91,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,570.041,568.429095680762
+ESP,Spain,2021,2022,193.551,217.123,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,193.551,190.15289304679362
+ESP,Spain,2022,2023,217.123,169.661,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,217.123,216.22419573258227
+ESP,Spain,2023,2024,169.661,146.258,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,169.661,167.0088020838146
+ESP,Spain,2024,2025,146.258,154.064,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,146.258,146.28719270138234
+ETH,Ethiopia,2021,2022,23.307,23.486,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,23.307,23.26376231055529
+ETH,Ethiopia,2022,2023,23.486,23.5,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,23.486,23.562065899746734
+ETH,Ethiopia,2023,2024,23.5,23.536,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,23.5,23.40961462302108
+ETH,Ethiopia,2024,2025,23.536,23.452,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,23.536,23.704322494797474
+FRA,France,2021,2022,59.801,78.553,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,59.801,56.13598351507505
+FRA,France,2022,2023,78.553,53.286,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,78.553,73.11639306571851
+FRA,France,2023,2024,53.286,40.337,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,53.286,52.82973121183355
+FRA,France,2024,2025,40.337,41.224,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,40.337,37.627170417487406
+GBR,United Kingdom,2021,2022,267.064,255.04,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,267.064,266.87994528200227
+GBR,United Kingdom,2022,2023,255.04,235.15,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,255.04,250.3971622757439
+GBR,United Kingdom,2023,2024,235.15,216.236,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,235.15,233.24908808845692
+GBR,United Kingdom,2024,2025,216.236,218.001,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,216.236,215.06530915796571
+IDN,Indonesia,2021,2022,696.98,701.691,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,696.98,693.9207723827731
+IDN,Indonesia,2022,2023,701.691,710.466,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,701.691,698.2666592262489
+IDN,Indonesia,2023,2024,710.466,710.365,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,710.466,706.4968664999093
+IDN,Indonesia,2024,2025,710.365,705.326,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,710.365,706.6873233239302
+IND,India,2021,2022,711.725,702.461,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,711.725,707.6292609017468
+IND,India,2022,2023,702.461,710.49,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,702.461,698.6552146571645
+IND,India,2023,2024,710.49,702.535,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,710.49,706.523883062801
+IND,India,2024,2025,702.535,665.68,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,702.535,699.5435525037369
+IRN,"Iran, Islamic Rep.",2021,2022,657.523,651.214,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,657.523,665.6820200695374
+IRN,"Iran, Islamic Rep.",2022,2023,651.214,637.072,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,651.214,649.8449866859563
+IRN,"Iran, Islamic Rep.",2023,2024,637.072,642.149,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,637.072,637.8224339520523
+IRN,"Iran, Islamic Rep.",2024,2025,642.149,656.05,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,642.149,640.7632247734018
+ITA,Italy,2021,2022,339.101,377.849,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,339.101,333.92158654923054
+ITA,Italy,2022,2023,377.849,323.288,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,377.849,372.4562531088052
+ITA,Italy,2023,2024,323.288,281.435,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,323.288,320.44784332298843
+ITA,Italy,2024,2025,281.435,284.948,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,281.435,279.41670077867343
+JPN,Japan,2021,2022,514.59,519.692,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,514.59,507.72666364001986
+JPN,Japan,2022,2023,519.692,492.595,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,519.692,511.4535965084023
+JPN,Japan,2023,2024,492.595,484.34,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,492.595,486.15344060550655
+JPN,Japan,2024,2025,484.34,473.735,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,484.34,474.63281876423235
+KEN,Kenya,2021,2022,93.968,106.493,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,93.968,91.77295887050823
+KEN,Kenya,2022,2023,106.493,94.29,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,106.493,100.96306112570805
+KEN,Kenya,2023,2024,94.29,83.516,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,94.29,101.15121648887533
+KEN,Kenya,2024,2025,83.516,91.943,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,83.516,90.75573970344563
+MEX,Mexico,2021,2022,468.746,477.221,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,468.746,469.5551555224057
+MEX,Mexico,2022,2023,477.221,499.517,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,477.221,474.772650584154
+MEX,Mexico,2023,2024,499.517,489.745,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,499.517,501.81561948389697
+MEX,Mexico,2024,2025,489.745,481.442,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,489.745,489.3547317492349
+NGA,Nigeria,2021,2022,517.898,490.428,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,517.898,517.1073434633588
+NGA,Nigeria,2022,2023,490.428,499.272,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,490.428,491.0110616790665
+NGA,Nigeria,2023,2024,499.272,475.729,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,499.272,496.7696379068391
+NGA,Nigeria,2024,2025,475.729,424.749,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,475.729,474.4228499892856
+NPL,Nepal,2021,2022,24.539,24.446,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,24.539,25.007215474759015
+NPL,Nepal,2022,2023,24.446,24.446,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,24.446,25.545528384012172
+NPL,Nepal,2023,2024,24.446,24.442,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,24.446,26.17396923372592
+PAK,Pakistan,2021,2022,453.345,401.164,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,453.345,451.5040580303289
+PAK,Pakistan,2022,2023,401.164,365.028,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,401.164,408.0527544533764
+PAK,Pakistan,2023,2024,365.028,333.774,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,365.028,361.7154334188668
+PAK,Pakistan,2024,2025,333.774,308.662,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,333.774,335.4693638182804
+SAU,Saudi Arabia,2021,2022,702.418,700.364,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,702.418,701.3478591003352
+SAU,Saudi Arabia,2022,2023,700.364,697.259,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,700.364,699.0192656040964
+SAU,Saudi Arabia,2023,2024,697.259,688.018,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,697.259,695.9416773198604
+SAU,Saudi Arabia,2024,2025,688.018,675.563,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,688.018,686.4109149410411
+THA,Thailand,2021,2022,547.352,540.975,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,547.352,542.7192418676218
+THA,Thailand,2022,2023,540.975,525.733,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,540.975,535.5455705273794
+THA,Thailand,2023,2024,525.733,524.488,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,525.733,524.0155204824124
+THA,Thailand,2024,2025,524.488,525.878,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,524.488,522.2542492101588
+TUR,Turkiye,2021,2022,501.83,489.169,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,501.83,494.9265131328452
+TUR,Turkiye,2022,2023,489.169,494.887,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,489.169,482.5400319222516
+TUR,Turkiye,2023,2024,494.887,470.788,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,494.887,487.44666939394165
+TUR,Turkiye,2024,2025,470.788,475.776,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,470.788,465.92121543058994
+USA,United States,2021,2022,423.779,410.387,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,423.779,412.7170175757045
+USA,United States,2022,2023,410.387,392.9,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,410.387,400.00265062701686
+USA,United States,2023,2024,392.9,383.81,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,392.9,388.05580970252254
+USA,United States,2024,2025,383.81,384.403,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,383.81,378.0122517254193
+VNM,Viet Nam,2021,2022,475.477,414.504,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,475.477,478.26314591655876
+VNM,Viet Nam,2022,2023,414.504,466.532,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,414.504,417.8841570391149
+VNM,Viet Nam,2023,2024,466.532,477.02,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,466.532,466.3443462170481
+VNM,Viet Nam,2024,2025,477.02,458.945,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,477.02,469.71768503220915
+ZAF,South Africa,2021,2022,741.526,729.197,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,741.526,736.3001032241796
+ZAF,South Africa,2022,2023,729.197,714.625,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,729.197,723.6784185181248
+ZAF,South Africa,2023,2024,714.625,717.431,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,714.625,708.2199787074003
+ZAF,South Africa,2024,2025,717.431,698.914,Energy_Total_Intensity_gCO2e_kWh,gCO2e/kWh,RandomForest_Delta_v2,717.431,709.9616588366624
+ARG,Argentina,2021,2022,3382.5,2287.6,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3382.5,3100.5419913538235
+ARG,Argentina,2022,2023,2287.6,2843.4,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2287.6,2839.2081934114576
+ARG,Argentina,2023,2024,2843.4,2919.0,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2843.4,2628.5805731838295
+BGD,Bangladesh,2021,2022,3299.6,3450.0,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3299.6,3235.8689452787057
+BGD,Bangladesh,2022,2023,3450.0,3494.6,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3450.0,3403.929397281687
+BGD,Bangladesh,2023,2024,3494.6,3761.1,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3494.6,3540.919034585062
+BRA,Brazil,2021,2022,2862.1,3265.8,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2862.1,2786.063287216066
+BRA,Brazil,2022,2023,3265.8,2321.2,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3265.8,3123.185179798222
+BRA,Brazil,2023,2024,2321.2,2612.7,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2321.2,2832.935427902281
+CAN,Canada,2021,2022,2437.5,3449.0,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2437.5,2984.0776838830807
+CAN,Canada,2022,2023,3449.0,3120.1,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3449.0,3013.5808220598956
+CAN,Canada,2023,2024,3120.1,3373.9,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3120.1,3302.272206056011
+DEU,Germany,2021,2022,7301.5,7577.3,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,7301.5,7488.530890124272
+DEU,Germany,2022,2023,7577.3,7431.8,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,7577.3,7428.393915701938
+DEU,Germany,2023,2024,7431.8,7084.2,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,7431.8,7453.735952455111
+EGY,"Egypt, Arab Rep.",2021,2022,6850.5,6698.9,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,6850.5,6611.459866157022
+EGY,"Egypt, Arab Rep.",2022,2023,6698.9,6776.9,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,6698.9,6746.594034167625
+EGY,"Egypt, Arab Rep.",2023,2024,6776.9,6777.7,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,6776.9,6687.07894963094
+ESP,Spain,2021,2022,4023.8,2995.7,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,4023.8,4193.164070375157
+ESP,Spain,2022,2023,2995.7,2068.3,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2995.7,3575.7624876349187
+ESP,Spain,2023,2024,2068.3,3654.0,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2068.3,2630.535512556747
+ETH,Ethiopia,2021,2022,2922.3,2979.1,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2922.3,2966.3267801706925
+ETH,Ethiopia,2022,2023,2979.1,2813.4,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2979.1,2996.584609453086
+ETH,Ethiopia,2023,2024,2813.4,2904.0,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2813.4,2941.709401698257
+FRA,France,2021,2022,6928.4,6996.7,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,6928.4,6772.106501615741
+FRA,France,2022,2023,6996.7,7201.6,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,6996.7,6942.1929911109655
+FRA,France,2023,2024,7201.6,5973.5,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,7201.6,7074.217471446709
+GBR,United Kingdom,2021,2022,7814.5,8590.4,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,7814.5,7355.306377963708
+GBR,United Kingdom,2022,2023,8590.4,8127.9,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,8590.4,8159.087679268461
+GBR,United Kingdom,2023,2024,8127.9,7281.3,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,8127.9,8249.347861090597
+IND,India,2021,2022,3520.8,3537.3,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3520.8,3536.211277268073
+IND,India,2022,2023,3537.3,3520.7,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3537.3,3596.918500052016
+IND,India,2023,2024,3520.7,3559.0,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3520.7,3585.0567172442215
+IRN,"Iran, Islamic Rep.",2021,2022,2263.2,2429.6,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2263.2,2328.9375356452297
+IRN,"Iran, Islamic Rep.",2022,2023,2429.6,2528.9,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2429.6,2417.780744708724
+IRN,"Iran, Islamic Rep.",2023,2024,2528.9,2591.8,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2528.9,2513.176019906902
+ITA,Italy,2021,2022,4224.8,3720.0,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,4224.8,4155.782759155133
+ITA,Italy,2022,2023,3720.0,3691.7,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3720.0,4047.460661481777
+ITA,Italy,2023,2024,3691.7,3659.7,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3691.7,3796.5858042457467
+JPN,Japan,2021,2022,4986.4,4370.9,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,4986.4,4812.57839562539
+JPN,Japan,2022,2023,4370.9,4721.6,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,4370.9,4731.227953335862
+JPN,Japan,2023,2024,4721.6,4439.2,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,4721.6,4656.37112313308
+KEN,Kenya,2021,2022,2795.5,3083.9,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2795.5,2981.077637107169
+KEN,Kenya,2022,2023,3083.9,2963.3,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3083.9,3021.6529273575934
+KEN,Kenya,2023,2024,2963.3,3044.1,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2963.3,3085.8010173447337
+NGA,Nigeria,2021,2022,3125.5,2182.7,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3125.5,2146.034386881033
+NGA,Nigeria,2022,2023,2182.7,1586.6,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2182.7,2701.1006310865637
+NGA,Nigeria,2023,2024,1586.6,1574.1,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,1586.6,1989.8059922660616
+NPL,Nepal,2021,2022,2991.7,2991.1,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2991.7,3141.3717599412043
+NPL,Nepal,2022,2023,2991.1,3007.4,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2991.1,3111.8495045197033
+NPL,Nepal,2023,2024,3007.4,2985.3,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3007.4,3091.5837146616
+PAK,Pakistan,2021,2022,2995.6,2919.6,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2995.6,3036.15606495944
+PAK,Pakistan,2022,2023,2919.6,3117.6,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2919.6,3063.086809859107
+PAK,Pakistan,2023,2024,3117.6,3268.3,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3117.6,3093.263403665278
+SAU,Saudi Arabia,2021,2022,6700.0,6800.0,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,6700.0,6643.329550730348
+SAU,Saudi Arabia,2022,2023,6800.0,6256.1,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,6800.0,6857.390029097166
+SAU,Saudi Arabia,2023,2024,6256.1,6349.7,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,6256.1,6409.100094583713
+THA,Thailand,2021,2022,1009.8,1025.9,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,1009.8,1172.719045131937
+THA,Thailand,2022,2023,1025.9,1023.0,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,1025.9,1189.3578926971225
+THA,Thailand,2023,2024,1023.0,1018.9,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,1023.0,1211.6342034089262
+TUR,Turkiye,2021,2022,2664.9,2991.6,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2664.9,2873.8907310063096
+TUR,Turkiye,2022,2023,2991.6,3219.9,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2991.6,2919.3779188178655
+TUR,Turkiye,2023,2024,3219.9,3003.6,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3219.9,3177.192180248655
+USA,United States,2021,2022,2980.5,3126.5,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,2980.5,3234.8905994547904
+USA,United States,2022,2023,3126.5,3269.4,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3126.5,3160.145219915497
+USA,United States,2023,2024,3269.4,3446.2,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3269.4,3291.382928045454
+ZAF,South Africa,2021,2022,4364.9,3722.7,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,4364.9,4310.272625035649
+ZAF,South Africa,2022,2023,3722.7,3810.8,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3722.7,4086.862365076339
+ZAF,South Africa,2023,2024,3810.8,3809.4,Food_Wheat_Yield,kg/ha,Ridge_Delta_v2,3810.8,3831.1961354547734

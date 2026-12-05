@@ -1,0 +1,2401 @@
+Country,ISO3,Year,Indicator,Value
+United Arab Emirates,ARE,2010,water_stress,1781.515152
+United Arab Emirates,ARE,2011,water_stress,1764.484848
+United Arab Emirates,ARE,2012,water_stress,1747.454545
+United Arab Emirates,ARE,2013,water_stress,1730.424242
+United Arab Emirates,ARE,2014,water_stress,1713.393939
+United Arab Emirates,ARE,2015,water_stress,1696.363636
+United Arab Emirates,ARE,2016,water_stress,1679.333333
+United Arab Emirates,ARE,2017,water_stress,1630.0
+United Arab Emirates,ARE,2018,water_stress,1667.333333
+United Arab Emirates,ARE,2019,water_stress,1628.666667
+United Arab Emirates,ARE,2020,water_stress,1587.333333
+United Arab Emirates,ARE,2021,water_stress,1533.333333
+United Arab Emirates,ARE,2022,water_stress,1509.933333
+United Arab Emirates,ARE,2023,water_stress,
+United Arab Emirates,ARE,2024,water_stress,
+United Arab Emirates,ARE,2025,water_stress,
+Argentina,ARG,2010,water_stress,10.27152987
+Argentina,ARG,2011,water_stress,10.45666408
+Argentina,ARG,2012,water_stress,10.45666408
+Argentina,ARG,2013,water_stress,10.45666408
+Argentina,ARG,2014,water_stress,10.45666408
+Argentina,ARG,2015,water_stress,10.45666408
+Argentina,ARG,2016,water_stress,10.45666408
+Argentina,ARG,2017,water_stress,10.45666408
+Argentina,ARG,2018,water_stress,10.45666408
+Argentina,ARG,2019,water_stress,10.45666408
+Argentina,ARG,2020,water_stress,10.45666408
+Argentina,ARG,2021,water_stress,10.45666408
+Argentina,ARG,2022,water_stress,10.45666408
+Argentina,ARG,2023,water_stress,
+Argentina,ARG,2024,water_stress,
+Argentina,ARG,2025,water_stress,
+Australia,AUS,2010,water_stress,5.297547246
+Australia,AUS,2011,water_stress,5.313630881
+Australia,AUS,2012,water_stress,6.380377965
+Australia,AUS,2013,water_stress,7.699236027
+Australia,AUS,2014,water_stress,7.42380378
+Australia,AUS,2015,water_stress,3.707277845
+Australia,AUS,2016,water_stress,4.271411339
+Australia,AUS,2017,water_stress,4.84866963
+Australia,AUS,2018,water_stress,4.957780458
+Australia,AUS,2019,water_stress,4.246079614
+Australia,AUS,2020,water_stress,3.369521512
+Australia,AUS,2021,water_stress,4.44712505
+Australia,AUS,2022,water_stress,4.672295939
+Australia,AUS,2023,water_stress,
+Australia,AUS,2024,water_stress,
+Australia,AUS,2025,water_stress,
+Bangladesh,BGD,2010,water_stress,5.723339482
+Bangladesh,BGD,2011,water_stress,5.723339482
+Bangladesh,BGD,2012,water_stress,5.723339482
+Bangladesh,BGD,2013,water_stress,5.723339482
+Bangladesh,BGD,2014,water_stress,5.723339482
+Bangladesh,BGD,2015,water_stress,5.723339482
+Bangladesh,BGD,2016,water_stress,5.723339482
+Bangladesh,BGD,2017,water_stress,5.723339482
+Bangladesh,BGD,2018,water_stress,5.723339482
+Bangladesh,BGD,2019,water_stress,5.723339482
+Bangladesh,BGD,2020,water_stress,5.723339482
+Bangladesh,BGD,2021,water_stress,5.723339482
+Bangladesh,BGD,2022,water_stress,5.723339482
+Bangladesh,BGD,2023,water_stress,
+Bangladesh,BGD,2024,water_stress,
+Bangladesh,BGD,2025,water_stress,
+Brazil,BRA,2010,water_stress,3.535260047
+Brazil,BRA,2011,water_stress,3.419178487
+Brazil,BRA,2012,water_stress,3.303096927
+Brazil,BRA,2013,water_stress,3.187015366
+Brazil,BRA,2014,water_stress,3.074326241
+Brazil,BRA,2015,water_stress,3.019385343
+Brazil,BRA,2016,water_stress,3.135224586
+Brazil,BRA,2017,water_stress,3.105437352
+Brazil,BRA,2018,water_stress,1.464112726
+Brazil,BRA,2019,water_stress,1.484808454
+Brazil,BRA,2020,water_stress,1.47688177
+Brazil,BRA,2021,water_stress,1.481946279
+Brazil,BRA,2022,water_stress,1.495816821
+Brazil,BRA,2023,water_stress,
+Brazil,BRA,2024,water_stress,
+Brazil,BRA,2025,water_stress,
+Canada,CAN,2010,water_stress,3.830962925
+Canada,CAN,2011,water_stress,3.666323378
+Canada,CAN,2012,water_stress,3.752832132
+Canada,CAN,2013,water_stress,3.839340886
+Canada,CAN,2014,water_stress,3.759526262
+Canada,CAN,2015,water_stress,3.679711638
+Canada,CAN,2016,water_stress,3.706642637
+Canada,CAN,2017,water_stress,3.733573635
+Canada,CAN,2018,water_stress,3.733573635
+Canada,CAN,2019,water_stress,3.733573635
+Canada,CAN,2020,water_stress,3.733573635
+Canada,CAN,2021,water_stress,3.720700309
+Canada,CAN,2022,water_stress,3.720700309
+Canada,CAN,2023,water_stress,
+Canada,CAN,2024,water_stress,
+Canada,CAN,2025,water_stress,
+China,CHN,2010,water_stress,42.85870788
+China,CHN,2011,water_stress,43.45539796
+China,CHN,2012,water_stress,43.73292824
+China,CHN,2013,water_stress,44.02506537
+China,CHN,2014,water_stress,43.33854311
+China,CHN,2015,water_stress,43.22168826
+China,CHN,2016,water_stress,44.11416719
+China,CHN,2017,water_stress,43.54449979
+China,CHN,2018,water_stress,43.30275631
+China,CHN,2019,water_stress,43.2121938
+China,CHN,2020,water_stress,41.5185288
+China,CHN,2021,water_stress,41.5185288
+China,CHN,2022,water_stress,41.5185288
+China,CHN,2023,water_stress,
+China,CHN,2024,water_stress,
+China,CHN,2025,water_stress,
+Germany,DEU,2010,water_stress,45.21792763
+Germany,DEU,2011,water_stress,49.92160362
+Germany,DEU,2012,water_stress,46.1172437
+Germany,DEU,2013,water_stress,34.71217105
+Germany,DEU,2014,water_stress,42.91131031
+Germany,DEU,2015,water_stress,40.89008361
+Germany,DEU,2016,water_stress,33.50191886
+Germany,DEU,2017,water_stress,38.03235197
+Germany,DEU,2018,water_stress,36.8984841
+Germany,DEU,2019,water_stress,35.35165707
+Germany,DEU,2020,water_stress,35.35165707
+Germany,DEU,2021,water_stress,35.35165707
+Germany,DEU,2022,water_stress,35.35165707
+Germany,DEU,2023,water_stress,
+Germany,DEU,2024,water_stress,
+Germany,DEU,2025,water_stress,
+"Egypt, Arab Rep.",EGY,2010,water_stress,134.4262295
+"Egypt, Arab Rep.",EGY,2011,water_stress,130.5100182
+"Egypt, Arab Rep.",EGY,2012,water_stress,131.6939891
+"Egypt, Arab Rep.",EGY,2013,water_stress,132.9690346
+"Egypt, Arab Rep.",EGY,2014,water_stress,110.564663
+"Egypt, Arab Rep.",EGY,2015,water_stress,110.9289617
+"Egypt, Arab Rep.",EGY,2016,water_stress,110.4735883
+"Egypt, Arab Rep.",EGY,2017,water_stress,141.1657559
+"Egypt, Arab Rep.",EGY,2018,water_stress,141.1657559
+"Egypt, Arab Rep.",EGY,2019,water_stress,141.1657559
+"Egypt, Arab Rep.",EGY,2020,water_stress,141.1657559
+"Egypt, Arab Rep.",EGY,2021,water_stress,141.1657559
+"Egypt, Arab Rep.",EGY,2022,water_stress,141.1657559
+"Egypt, Arab Rep.",EGY,2023,water_stress,
+"Egypt, Arab Rep.",EGY,2024,water_stress,
+"Egypt, Arab Rep.",EGY,2025,water_stress,
+Spain,ESP,2010,water_stress,47.73142468
+Spain,ESP,2011,water_stress,47.81186094
+Spain,ESP,2012,water_stress,49.57873211
+Spain,ESP,2013,water_stress,44.10361282
+Spain,ESP,2014,water_stress,44.79754601
+Spain,ESP,2015,water_stress,42.96387185
+Spain,ESP,2016,water_stress,42.56441718
+Spain,ESP,2017,water_stress,41.02794819
+Spain,ESP,2018,water_stress,40.09406953
+Spain,ESP,2019,water_stress,39.82890252
+Spain,ESP,2020,water_stress,43.25403923
+Spain,ESP,2021,water_stress,43.25403923
+Spain,ESP,2022,water_stress,43.25403923
+Spain,ESP,2023,water_stress,
+Spain,ESP,2024,water_stress,
+Spain,ESP,2025,water_stress,
+Ethiopia,ETH,2010,water_stress,27.77511815
+Ethiopia,ETH,2011,water_stress,28.52212955
+Ethiopia,ETH,2012,water_stress,29.26914095
+Ethiopia,ETH,2013,water_stress,30.01615235
+Ethiopia,ETH,2014,water_stress,30.76316375
+Ethiopia,ETH,2015,water_stress,31.51017515
+Ethiopia,ETH,2016,water_stress,32.26299694
+Ethiopia,ETH,2017,water_stress,32.25718654
+Ethiopia,ETH,2018,water_stress,32.25718654
+Ethiopia,ETH,2019,water_stress,32.25718654
+Ethiopia,ETH,2020,water_stress,32.25718654
+Ethiopia,ETH,2021,water_stress,32.25718654
+Ethiopia,ETH,2022,water_stress,32.25718654
+Ethiopia,ETH,2023,water_stress,
+Ethiopia,ETH,2024,water_stress,
+Ethiopia,ETH,2025,water_stress,
+France,FRA,2010,water_stress,25.01794625
+France,FRA,2011,water_stress,26.39061543
+France,FRA,2012,water_stress,24.56710146
+France,FRA,2013,water_stress,23.77396481
+France,FRA,2014,water_stress,23.89652456
+France,FRA,2015,water_stress,24.61349908
+France,FRA,2016,water_stress,23.14278211
+France,FRA,2017,water_stress,23.58924976
+France,FRA,2018,water_stress,23.56904868
+France,FRA,2019,water_stress,22.94676191
+France,FRA,2020,water_stress,21.59813707
+France,FRA,2021,water_stress,21.38462716
+France,FRA,2022,water_stress,21.38462716
+France,FRA,2023,water_stress,
+France,FRA,2024,water_stress,
+France,FRA,2025,water_stress,
+United Kingdom,GBR,2010,water_stress,14.09036658
+United Kingdom,GBR,2011,water_stress,13.10315431
+United Kingdom,GBR,2012,water_stress,13.66922421
+United Kingdom,GBR,2013,water_stress,13.04518329
+United Kingdom,GBR,2014,water_stress,12.42114237
+United Kingdom,GBR,2015,water_stress,13.91304348
+United Kingdom,GBR,2016,water_stress,14.35464621
+United Kingdom,GBR,2017,water_stress,14.35464621
+United Kingdom,GBR,2018,water_stress,14.35464621
+United Kingdom,GBR,2019,water_stress,14.35464621
+United Kingdom,GBR,2020,water_stress,14.35464621
+United Kingdom,GBR,2021,water_stress,14.35464621
+United Kingdom,GBR,2022,water_stress,14.35464621
+United Kingdom,GBR,2023,water_stress,
+United Kingdom,GBR,2024,water_stress,
+United Kingdom,GBR,2025,water_stress,
+Indonesia,IDN,2010,water_stress,24.22610711
+Indonesia,IDN,2011,water_stress,25.13784681
+Indonesia,IDN,2012,water_stress,26.0495865
+Indonesia,IDN,2013,water_stress,26.9613262
+Indonesia,IDN,2014,water_stress,27.87306589
+Indonesia,IDN,2015,water_stress,28.78480559
+Indonesia,IDN,2016,water_stress,29.69654528
+Indonesia,IDN,2017,water_stress,29.69654528
+Indonesia,IDN,2018,water_stress,29.69654528
+Indonesia,IDN,2019,water_stress,29.69654528
+Indonesia,IDN,2020,water_stress,29.69654528
+Indonesia,IDN,2021,water_stress,29.69654528
+Indonesia,IDN,2022,water_stress,29.69654528
+Indonesia,IDN,2023,water_stress,
+Indonesia,IDN,2024,water_stress,
+Indonesia,IDN,2025,water_stress,
+India,IND,2010,water_stress,66.49209283
+India,IND,2011,water_stress,66.49209283
+India,IND,2012,water_stress,66.49209283
+India,IND,2013,water_stress,66.49209283
+India,IND,2014,water_stress,66.49209283
+India,IND,2015,water_stress,66.49209283
+India,IND,2016,water_stress,66.49209283
+India,IND,2017,water_stress,66.49209283
+India,IND,2018,water_stress,66.49209283
+India,IND,2019,water_stress,66.49209283
+India,IND,2020,water_stress,66.49209283
+India,IND,2021,water_stress,66.49209283
+India,IND,2022,water_stress,66.49209283
+India,IND,2023,water_stress,
+India,IND,2024,water_stress,
+India,IND,2025,water_stress,
+"Iran, Islamic Rep.",IRN,2010,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2011,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2012,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2013,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2014,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2015,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2016,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2017,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2018,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2019,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2020,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2021,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2022,water_stress,81.28908129
+"Iran, Islamic Rep.",IRN,2023,water_stress,
+"Iran, Islamic Rep.",IRN,2024,water_stress,
+"Iran, Islamic Rep.",IRN,2025,water_stress,
+Italy,ITA,2010,water_stress,29.69508515
+Italy,ITA,2011,water_stress,29.78982937
+Italy,ITA,2012,water_stress,29.88457359
+Italy,ITA,2013,water_stress,29.94407241
+Italy,ITA,2014,water_stress,29.93375824
+Italy,ITA,2015,water_stress,29.92344406
+Italy,ITA,2016,water_stress,29.8426391
+Italy,ITA,2017,water_stress,29.76183413
+Italy,ITA,2018,water_stress,29.68102917
+Italy,ITA,2019,water_stress,29.82201075
+Italy,ITA,2020,water_stress,29.79822011
+Italy,ITA,2021,water_stress,29.73928981
+Italy,ITA,2022,water_stress,29.76738039
+Italy,ITA,2023,water_stress,
+Italy,ITA,2024,water_stress,
+Italy,ITA,2025,water_stress,
+Japan,JPN,2010,water_stress,37.24348112
+Japan,JPN,2011,water_stress,37.14351396
+Japan,JPN,2012,water_stress,37.0435468
+Japan,JPN,2013,water_stress,36.94357964
+Japan,JPN,2014,water_stress,36.84361248
+Japan,JPN,2015,water_stress,36.74364532
+Japan,JPN,2016,water_stress,36.64367816
+Japan,JPN,2017,water_stress,36.45977011
+Japan,JPN,2018,water_stress,36.36781609
+Japan,JPN,2019,water_stress,36.04597701
+Japan,JPN,2020,water_stress,36.64367816
+Japan,JPN,2021,water_stress,36.64367816
+Japan,JPN,2022,water_stress,36.64367816
+Japan,JPN,2023,water_stress,
+Japan,JPN,2024,water_stress,
+Japan,JPN,2025,water_stress,
+Kenya,KEN,2010,water_stress,26.52926628
+Kenya,KEN,2011,water_stress,26.53256389
+Kenya,KEN,2012,water_stress,26.5358615
+Kenya,KEN,2013,water_stress,26.53915911
+Kenya,KEN,2014,water_stress,26.54245672
+Kenya,KEN,2015,water_stress,26.54575433
+Kenya,KEN,2016,water_stress,33.23990107
+Kenya,KEN,2017,water_stress,33.23990107
+Kenya,KEN,2018,water_stress,33.23990107
+Kenya,KEN,2019,water_stress,33.23990107
+Kenya,KEN,2020,water_stress,33.23990107
+Kenya,KEN,2021,water_stress,33.23990107
+Kenya,KEN,2022,water_stress,33.23990107
+Kenya,KEN,2023,water_stress,
+Kenya,KEN,2024,water_stress,
+Kenya,KEN,2025,water_stress,
+Mexico,MEX,2010,water_stress,29.87006167
+Mexico,MEX,2011,water_stress,29.81379507
+Mexico,MEX,2012,water_stress,31.03290471
+Mexico,MEX,2013,water_stress,30.6277852
+Mexico,MEX,2014,water_stress,31.85814815
+Mexico,MEX,2015,water_stress,32.13197893
+Mexico,MEX,2016,water_stress,32.47595541
+Mexico,MEX,2017,water_stress,32.94972017
+Mexico,MEX,2018,water_stress,44.46268418
+Mexico,MEX,2019,water_stress,44.71842969
+Mexico,MEX,2020,water_stress,44.81702434
+Mexico,MEX,2021,water_stress,45.01521461
+Mexico,MEX,2022,water_stress,44.94514734
+Mexico,MEX,2023,water_stress,
+Mexico,MEX,2024,water_stress,
+Mexico,MEX,2025,water_stress,
+Nigeria,NGA,2010,water_stress,9.668217054
+Nigeria,NGA,2011,water_stress,9.668217054
+Nigeria,NGA,2012,water_stress,9.668217054
+Nigeria,NGA,2013,water_stress,9.668217054
+Nigeria,NGA,2014,water_stress,9.668217054
+Nigeria,NGA,2015,water_stress,9.668217054
+Nigeria,NGA,2016,water_stress,9.668217054
+Nigeria,NGA,2017,water_stress,9.668217054
+Nigeria,NGA,2018,water_stress,9.668217054
+Nigeria,NGA,2019,water_stress,9.668217054
+Nigeria,NGA,2020,water_stress,9.668217054
+Nigeria,NGA,2021,water_stress,9.668217054
+Nigeria,NGA,2022,water_stress,9.668217054
+Nigeria,NGA,2023,water_stress,
+Nigeria,NGA,2024,water_stress,
+Nigeria,NGA,2025,water_stress,
+Nepal,NPL,2010,water_stress,8.311832662
+Nepal,NPL,2011,water_stress,8.311832662
+Nepal,NPL,2012,water_stress,8.311832662
+Nepal,NPL,2013,water_stress,8.311832662
+Nepal,NPL,2014,water_stress,8.311832662
+Nepal,NPL,2015,water_stress,8.311832662
+Nepal,NPL,2016,water_stress,8.311832662
+Nepal,NPL,2017,water_stress,8.311832662
+Nepal,NPL,2018,water_stress,8.311832662
+Nepal,NPL,2019,water_stress,8.311832662
+Nepal,NPL,2020,water_stress,8.311832662
+Nepal,NPL,2021,water_stress,8.311832662
+Nepal,NPL,2022,water_stress,8.311832662
+Nepal,NPL,2023,water_stress,
+Nepal,NPL,2024,water_stress,
+Nepal,NPL,2025,water_stress,
+Pakistan,PAK,2010,water_stress,113.6617385
+Pakistan,PAK,2011,water_stress,110.1036746
+Pakistan,PAK,2012,water_stress,115.2567327
+Pakistan,PAK,2013,water_stress,112.569781
+Pakistan,PAK,2014,water_stress,119.5448132
+Pakistan,PAK,2015,water_stress,120.7962702
+Pakistan,PAK,2016,water_stress,122.5507638
+Pakistan,PAK,2017,water_stress,122.6734556
+Pakistan,PAK,2018,water_stress,118.2381449
+Pakistan,PAK,2019,water_stress,108.6497761
+Pakistan,PAK,2020,water_stress,116.3057481
+Pakistan,PAK,2021,water_stress,112.9746641
+Pakistan,PAK,2022,water_stress,109.9932519
+Pakistan,PAK,2023,water_stress,
+Pakistan,PAK,2024,water_stress,
+Pakistan,PAK,2025,water_stress,
+Philippines,PHL,2010,water_stress,25.45796393
+Philippines,PHL,2011,water_stress,25.69825741
+Philippines,PHL,2012,water_stress,25.75603791
+Philippines,PHL,2013,water_stress,25.81687557
+Philippines,PHL,2014,water_stress,25.81228982
+Philippines,PHL,2015,water_stress,26.41302354
+Philippines,PHL,2016,water_stress,26.63252828
+Philippines,PHL,2017,water_stress,28.06214613
+Philippines,PHL,2018,water_stress,28.17420079
+Philippines,PHL,2019,water_stress,26.28997676
+Philippines,PHL,2020,water_stress,26.74328009
+Philippines,PHL,2021,water_stress,27.20891578
+Philippines,PHL,2022,water_stress,27.83151711
+Philippines,PHL,2023,water_stress,
+Philippines,PHL,2024,water_stress,
+Philippines,PHL,2025,water_stress,
+Saudi Arabia,SAU,2010,water_stress,914.5138889
+Saudi Arabia,SAU,2011,water_stress,907.3090278
+Saudi Arabia,SAU,2012,water_stress,900.1041667
+Saudi Arabia,SAU,2013,water_stress,894.2395833
+Saudi Arabia,SAU,2014,water_stress,894.7083333
+Saudi Arabia,SAU,2015,water_stress,948.875
+Saudi Arabia,SAU,2016,water_stress,929.5833333
+Saudi Arabia,SAU,2017,water_stress,955.9583333
+Saudi Arabia,SAU,2018,water_stress,974.1666667
+Saudi Arabia,SAU,2019,water_stress,974.1666667
+Saudi Arabia,SAU,2020,water_stress,974.1666667
+Saudi Arabia,SAU,2021,water_stress,974.1666667
+Saudi Arabia,SAU,2022,water_stress,974.1666667
+Saudi Arabia,SAU,2023,water_stress,
+Saudi Arabia,SAU,2024,water_stress,
+Saudi Arabia,SAU,2025,water_stress,
+Thailand,THA,2010,water_stress,23.01393518
+Thailand,THA,2011,water_stress,23.01393518
+Thailand,THA,2012,water_stress,23.01393518
+Thailand,THA,2013,water_stress,23.01393518
+Thailand,THA,2014,water_stress,23.01393518
+Thailand,THA,2015,water_stress,23.01393518
+Thailand,THA,2016,water_stress,23.01393518
+Thailand,THA,2017,water_stress,23.01393518
+Thailand,THA,2018,water_stress,23.01393518
+Thailand,THA,2019,water_stress,23.01393518
+Thailand,THA,2020,water_stress,23.01393518
+Thailand,THA,2021,water_stress,23.01393518
+Thailand,THA,2022,water_stress,23.01393518
+Thailand,THA,2023,water_stress,
+Thailand,THA,2024,water_stress,
+Thailand,THA,2025,water_stress,
+Turkiye,TUR,2010,water_stress,34.88078437
+Turkiye,TUR,2011,water_stress,36.19921266
+Turkiye,TUR,2012,water_stress,37.51764094
+Turkiye,TUR,2013,water_stress,38.05986779
+Turkiye,TUR,2014,water_stress,38.60209463
+Turkiye,TUR,2015,water_stress,39.89452574
+Turkiye,TUR,2016,water_stress,44.27690708
+Turkiye,TUR,2017,water_stress,43.66707643
+Turkiye,TUR,2018,water_stress,45.37887544
+Turkiye,TUR,2019,water_stress,46.30158211
+Turkiye,TUR,2020,water_stress,46.12809923
+Turkiye,TUR,2021,water_stress,43.37814752
+Turkiye,TUR,2022,water_stress,47.88653346
+Turkiye,TUR,2023,water_stress,
+Turkiye,TUR,2024,water_stress,
+Turkiye,TUR,2025,water_stress,
+United States,USA,2010,water_stress,26.53992395
+United States,USA,2011,water_stress,26.86299113
+United States,USA,2012,water_stress,27.1860583
+United States,USA,2013,water_stress,27.50912548
+United States,USA,2014,water_stress,27.83219265
+United States,USA,2015,water_stress,28.15525982
+United States,USA,2016,water_stress,28.15525982
+United States,USA,2017,water_stress,28.15525982
+United States,USA,2018,water_stress,28.15525982
+United States,USA,2019,water_stress,28.15525982
+United States,USA,2020,water_stress,28.15525982
+United States,USA,2021,water_stress,28.15525982
+United States,USA,2022,water_stress,28.15525982
+United States,USA,2023,water_stress,
+United States,USA,2024,water_stress,
+United States,USA,2025,water_stress,
+Viet Nam,VNM,2010,water_stress,18.13031538
+Viet Nam,VNM,2011,water_stress,18.13031538
+Viet Nam,VNM,2012,water_stress,18.13031538
+Viet Nam,VNM,2013,water_stress,18.13031538
+Viet Nam,VNM,2014,water_stress,18.13031538
+Viet Nam,VNM,2015,water_stress,18.13031538
+Viet Nam,VNM,2016,water_stress,18.13031538
+Viet Nam,VNM,2017,water_stress,18.13031538
+Viet Nam,VNM,2018,water_stress,18.13031538
+Viet Nam,VNM,2019,water_stress,18.13031538
+Viet Nam,VNM,2020,water_stress,18.13031538
+Viet Nam,VNM,2021,water_stress,18.13031538
+Viet Nam,VNM,2022,water_stress,18.13031538
+Viet Nam,VNM,2023,water_stress,
+Viet Nam,VNM,2024,water_stress,
+Viet Nam,VNM,2025,water_stress,
+South Africa,ZAF,2010,water_stress,47.58713269
+South Africa,ZAF,2011,water_stress,48.26867657
+South Africa,ZAF,2012,water_stress,48.95022045
+South Africa,ZAF,2013,water_stress,45.74447646
+South Africa,ZAF,2014,water_stress,52.74735831
+South Africa,ZAF,2015,water_stress,59.75024015
+South Africa,ZAF,2016,water_stress,60.96701889
+South Africa,ZAF,2017,water_stress,62.05571566
+South Africa,ZAF,2018,water_stress,62.88824848
+South Africa,ZAF,2019,water_stress,64.04098623
+South Africa,ZAF,2020,water_stress,65.03362152
+South Africa,ZAF,2021,water_stress,66.89081012
+South Africa,ZAF,2022,water_stress,67.59526097
+South Africa,ZAF,2023,water_stress,
+South Africa,ZAF,2024,water_stress,
+South Africa,ZAF,2025,water_stress,
+United Arab Emirates,ARE,2010,average_precipitation,78.0
+United Arab Emirates,ARE,2011,average_precipitation,78.0
+United Arab Emirates,ARE,2012,average_precipitation,78.0
+United Arab Emirates,ARE,2013,average_precipitation,78.0
+United Arab Emirates,ARE,2014,average_precipitation,78.0
+United Arab Emirates,ARE,2015,average_precipitation,78.0
+United Arab Emirates,ARE,2016,average_precipitation,78.0
+United Arab Emirates,ARE,2017,average_precipitation,78.0
+United Arab Emirates,ARE,2018,average_precipitation,78.0
+United Arab Emirates,ARE,2019,average_precipitation,78.0
+United Arab Emirates,ARE,2020,average_precipitation,78.0
+United Arab Emirates,ARE,2021,average_precipitation,78.0
+United Arab Emirates,ARE,2022,average_precipitation,78.0
+United Arab Emirates,ARE,2023,average_precipitation,
+United Arab Emirates,ARE,2024,average_precipitation,
+United Arab Emirates,ARE,2025,average_precipitation,
+Argentina,ARG,2010,average_precipitation,591.0
+Argentina,ARG,2011,average_precipitation,591.0
+Argentina,ARG,2012,average_precipitation,591.0
+Argentina,ARG,2013,average_precipitation,591.0
+Argentina,ARG,2014,average_precipitation,591.0
+Argentina,ARG,2015,average_precipitation,591.0
+Argentina,ARG,2016,average_precipitation,591.0
+Argentina,ARG,2017,average_precipitation,591.0
+Argentina,ARG,2018,average_precipitation,591.0
+Argentina,ARG,2019,average_precipitation,591.0
+Argentina,ARG,2020,average_precipitation,591.0
+Argentina,ARG,2021,average_precipitation,591.0
+Argentina,ARG,2022,average_precipitation,591.0
+Argentina,ARG,2023,average_precipitation,
+Argentina,ARG,2024,average_precipitation,
+Argentina,ARG,2025,average_precipitation,
+Australia,AUS,2010,average_precipitation,534.0
+Australia,AUS,2011,average_precipitation,534.0
+Australia,AUS,2012,average_precipitation,534.0
+Australia,AUS,2013,average_precipitation,534.0
+Australia,AUS,2014,average_precipitation,534.0
+Australia,AUS,2015,average_precipitation,534.0
+Australia,AUS,2016,average_precipitation,534.0
+Australia,AUS,2017,average_precipitation,534.0
+Australia,AUS,2018,average_precipitation,534.0
+Australia,AUS,2019,average_precipitation,534.0
+Australia,AUS,2020,average_precipitation,534.0
+Australia,AUS,2021,average_precipitation,534.0
+Australia,AUS,2022,average_precipitation,534.0
+Australia,AUS,2023,average_precipitation,
+Australia,AUS,2024,average_precipitation,
+Australia,AUS,2025,average_precipitation,
+Bangladesh,BGD,2010,average_precipitation,2666.0
+Bangladesh,BGD,2011,average_precipitation,2666.0
+Bangladesh,BGD,2012,average_precipitation,2666.0
+Bangladesh,BGD,2013,average_precipitation,2666.0
+Bangladesh,BGD,2014,average_precipitation,2666.0
+Bangladesh,BGD,2015,average_precipitation,2666.0
+Bangladesh,BGD,2016,average_precipitation,2666.0
+Bangladesh,BGD,2017,average_precipitation,2666.0
+Bangladesh,BGD,2018,average_precipitation,2666.0
+Bangladesh,BGD,2019,average_precipitation,2666.0
+Bangladesh,BGD,2020,average_precipitation,2666.0
+Bangladesh,BGD,2021,average_precipitation,2666.0
+Bangladesh,BGD,2022,average_precipitation,2666.0
+Bangladesh,BGD,2023,average_precipitation,
+Bangladesh,BGD,2024,average_precipitation,
+Bangladesh,BGD,2025,average_precipitation,
+Brazil,BRA,2010,average_precipitation,1761.0
+Brazil,BRA,2011,average_precipitation,1761.0
+Brazil,BRA,2012,average_precipitation,1761.0
+Brazil,BRA,2013,average_precipitation,1761.0
+Brazil,BRA,2014,average_precipitation,1761.0
+Brazil,BRA,2015,average_precipitation,1761.0
+Brazil,BRA,2016,average_precipitation,1761.0
+Brazil,BRA,2017,average_precipitation,1761.0
+Brazil,BRA,2018,average_precipitation,1761.0
+Brazil,BRA,2019,average_precipitation,1761.0
+Brazil,BRA,2020,average_precipitation,1761.0
+Brazil,BRA,2021,average_precipitation,1761.0
+Brazil,BRA,2022,average_precipitation,1761.0
+Brazil,BRA,2023,average_precipitation,
+Brazil,BRA,2024,average_precipitation,
+Brazil,BRA,2025,average_precipitation,
+Canada,CAN,2010,average_precipitation,537.0
+Canada,CAN,2011,average_precipitation,537.0
+Canada,CAN,2012,average_precipitation,537.0
+Canada,CAN,2013,average_precipitation,537.0
+Canada,CAN,2014,average_precipitation,537.0
+Canada,CAN,2015,average_precipitation,537.0
+Canada,CAN,2016,average_precipitation,537.0
+Canada,CAN,2017,average_precipitation,537.0
+Canada,CAN,2018,average_precipitation,537.0
+Canada,CAN,2019,average_precipitation,537.0
+Canada,CAN,2020,average_precipitation,537.0
+Canada,CAN,2021,average_precipitation,537.0
+Canada,CAN,2022,average_precipitation,537.0
+Canada,CAN,2023,average_precipitation,
+Canada,CAN,2024,average_precipitation,
+Canada,CAN,2025,average_precipitation,
+China,CHN,2010,average_precipitation,645.0
+China,CHN,2011,average_precipitation,645.0
+China,CHN,2012,average_precipitation,645.0
+China,CHN,2013,average_precipitation,645.0
+China,CHN,2014,average_precipitation,645.0
+China,CHN,2015,average_precipitation,645.0
+China,CHN,2016,average_precipitation,645.0
+China,CHN,2017,average_precipitation,645.0
+China,CHN,2018,average_precipitation,645.0
+China,CHN,2019,average_precipitation,645.0
+China,CHN,2020,average_precipitation,645.0
+China,CHN,2021,average_precipitation,645.0
+China,CHN,2022,average_precipitation,645.0
+China,CHN,2023,average_precipitation,
+China,CHN,2024,average_precipitation,
+China,CHN,2025,average_precipitation,
+Germany,DEU,2010,average_precipitation,700.0
+Germany,DEU,2011,average_precipitation,700.0
+Germany,DEU,2012,average_precipitation,700.0
+Germany,DEU,2013,average_precipitation,700.0
+Germany,DEU,2014,average_precipitation,700.0
+Germany,DEU,2015,average_precipitation,700.0
+Germany,DEU,2016,average_precipitation,700.0
+Germany,DEU,2017,average_precipitation,700.0
+Germany,DEU,2018,average_precipitation,700.0
+Germany,DEU,2019,average_precipitation,700.0
+Germany,DEU,2020,average_precipitation,700.0
+Germany,DEU,2021,average_precipitation,700.0
+Germany,DEU,2022,average_precipitation,700.0
+Germany,DEU,2023,average_precipitation,
+Germany,DEU,2024,average_precipitation,
+Germany,DEU,2025,average_precipitation,
+"Egypt, Arab Rep.",EGY,2010,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2011,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2012,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2013,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2014,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2015,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2016,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2017,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2018,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2019,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2020,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2021,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2022,average_precipitation,18.1
+"Egypt, Arab Rep.",EGY,2023,average_precipitation,
+"Egypt, Arab Rep.",EGY,2024,average_precipitation,
+"Egypt, Arab Rep.",EGY,2025,average_precipitation,
+Spain,ESP,2010,average_precipitation,636.0
+Spain,ESP,2011,average_precipitation,636.0
+Spain,ESP,2012,average_precipitation,636.0
+Spain,ESP,2013,average_precipitation,636.0
+Spain,ESP,2014,average_precipitation,636.0
+Spain,ESP,2015,average_precipitation,636.0
+Spain,ESP,2016,average_precipitation,636.0
+Spain,ESP,2017,average_precipitation,636.0
+Spain,ESP,2018,average_precipitation,636.0
+Spain,ESP,2019,average_precipitation,636.0
+Spain,ESP,2020,average_precipitation,636.0
+Spain,ESP,2021,average_precipitation,636.0
+Spain,ESP,2022,average_precipitation,636.0
+Spain,ESP,2023,average_precipitation,
+Spain,ESP,2024,average_precipitation,
+Spain,ESP,2025,average_precipitation,
+Ethiopia,ETH,2010,average_precipitation,848.0
+Ethiopia,ETH,2011,average_precipitation,848.0
+Ethiopia,ETH,2012,average_precipitation,848.0
+Ethiopia,ETH,2013,average_precipitation,848.0
+Ethiopia,ETH,2014,average_precipitation,848.0
+Ethiopia,ETH,2015,average_precipitation,848.0
+Ethiopia,ETH,2016,average_precipitation,848.0
+Ethiopia,ETH,2017,average_precipitation,848.0
+Ethiopia,ETH,2018,average_precipitation,848.0
+Ethiopia,ETH,2019,average_precipitation,848.0
+Ethiopia,ETH,2020,average_precipitation,848.0
+Ethiopia,ETH,2021,average_precipitation,848.0
+Ethiopia,ETH,2022,average_precipitation,848.0
+Ethiopia,ETH,2023,average_precipitation,
+Ethiopia,ETH,2024,average_precipitation,
+Ethiopia,ETH,2025,average_precipitation,
+France,FRA,2010,average_precipitation,867.0
+France,FRA,2011,average_precipitation,867.0
+France,FRA,2012,average_precipitation,867.0
+France,FRA,2013,average_precipitation,867.0
+France,FRA,2014,average_precipitation,867.0
+France,FRA,2015,average_precipitation,867.0
+France,FRA,2016,average_precipitation,867.0
+France,FRA,2017,average_precipitation,867.0
+France,FRA,2018,average_precipitation,867.0
+France,FRA,2019,average_precipitation,867.0
+France,FRA,2020,average_precipitation,867.0
+France,FRA,2021,average_precipitation,867.0
+France,FRA,2022,average_precipitation,867.0
+France,FRA,2023,average_precipitation,
+France,FRA,2024,average_precipitation,
+France,FRA,2025,average_precipitation,
+United Kingdom,GBR,2010,average_precipitation,1220.0
+United Kingdom,GBR,2011,average_precipitation,1220.0
+United Kingdom,GBR,2012,average_precipitation,1220.0
+United Kingdom,GBR,2013,average_precipitation,1220.0
+United Kingdom,GBR,2014,average_precipitation,1220.0
+United Kingdom,GBR,2015,average_precipitation,1220.0
+United Kingdom,GBR,2016,average_precipitation,1220.0
+United Kingdom,GBR,2017,average_precipitation,1220.0
+United Kingdom,GBR,2018,average_precipitation,1220.0
+United Kingdom,GBR,2019,average_precipitation,1220.0
+United Kingdom,GBR,2020,average_precipitation,1220.0
+United Kingdom,GBR,2021,average_precipitation,1220.0
+United Kingdom,GBR,2022,average_precipitation,1220.0
+United Kingdom,GBR,2023,average_precipitation,
+United Kingdom,GBR,2024,average_precipitation,
+United Kingdom,GBR,2025,average_precipitation,
+Indonesia,IDN,2010,average_precipitation,2702.0
+Indonesia,IDN,2011,average_precipitation,2702.0
+Indonesia,IDN,2012,average_precipitation,2702.0
+Indonesia,IDN,2013,average_precipitation,2702.0
+Indonesia,IDN,2014,average_precipitation,2702.0
+Indonesia,IDN,2015,average_precipitation,2702.0
+Indonesia,IDN,2016,average_precipitation,2702.0
+Indonesia,IDN,2017,average_precipitation,2702.0
+Indonesia,IDN,2018,average_precipitation,2702.0
+Indonesia,IDN,2019,average_precipitation,2702.0
+Indonesia,IDN,2020,average_precipitation,2702.0
+Indonesia,IDN,2021,average_precipitation,2702.0
+Indonesia,IDN,2022,average_precipitation,2702.0
+Indonesia,IDN,2023,average_precipitation,
+Indonesia,IDN,2024,average_precipitation,
+Indonesia,IDN,2025,average_precipitation,
+India,IND,2010,average_precipitation,1083.0
+India,IND,2011,average_precipitation,1083.0
+India,IND,2012,average_precipitation,1083.0
+India,IND,2013,average_precipitation,1083.0
+India,IND,2014,average_precipitation,1083.0
+India,IND,2015,average_precipitation,1083.0
+India,IND,2016,average_precipitation,1083.0
+India,IND,2017,average_precipitation,1083.0
+India,IND,2018,average_precipitation,1083.0
+India,IND,2019,average_precipitation,1083.0
+India,IND,2020,average_precipitation,1083.0
+India,IND,2021,average_precipitation,1083.0
+India,IND,2022,average_precipitation,1083.0
+India,IND,2023,average_precipitation,
+India,IND,2024,average_precipitation,
+India,IND,2025,average_precipitation,
+"Iran, Islamic Rep.",IRN,2010,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2011,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2012,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2013,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2014,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2015,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2016,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2017,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2018,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2019,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2020,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2021,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2022,average_precipitation,228.0
+"Iran, Islamic Rep.",IRN,2023,average_precipitation,
+"Iran, Islamic Rep.",IRN,2024,average_precipitation,
+"Iran, Islamic Rep.",IRN,2025,average_precipitation,
+Italy,ITA,2010,average_precipitation,832.0
+Italy,ITA,2011,average_precipitation,832.0
+Italy,ITA,2012,average_precipitation,832.0
+Italy,ITA,2013,average_precipitation,832.0
+Italy,ITA,2014,average_precipitation,832.0
+Italy,ITA,2015,average_precipitation,832.0
+Italy,ITA,2016,average_precipitation,832.0
+Italy,ITA,2017,average_precipitation,832.0
+Italy,ITA,2018,average_precipitation,832.0
+Italy,ITA,2019,average_precipitation,832.0
+Italy,ITA,2020,average_precipitation,832.0
+Italy,ITA,2021,average_precipitation,832.0
+Italy,ITA,2022,average_precipitation,832.0
+Italy,ITA,2023,average_precipitation,
+Italy,ITA,2024,average_precipitation,
+Italy,ITA,2025,average_precipitation,
+Japan,JPN,2010,average_precipitation,1668.0
+Japan,JPN,2011,average_precipitation,1668.0
+Japan,JPN,2012,average_precipitation,1668.0
+Japan,JPN,2013,average_precipitation,1668.0
+Japan,JPN,2014,average_precipitation,1668.0
+Japan,JPN,2015,average_precipitation,1668.0
+Japan,JPN,2016,average_precipitation,1668.0
+Japan,JPN,2017,average_precipitation,1668.0
+Japan,JPN,2018,average_precipitation,1668.0
+Japan,JPN,2019,average_precipitation,1668.0
+Japan,JPN,2020,average_precipitation,1668.0
+Japan,JPN,2021,average_precipitation,1668.0
+Japan,JPN,2022,average_precipitation,1668.0
+Japan,JPN,2023,average_precipitation,
+Japan,JPN,2024,average_precipitation,
+Japan,JPN,2025,average_precipitation,
+Kenya,KEN,2010,average_precipitation,630.0
+Kenya,KEN,2011,average_precipitation,630.0
+Kenya,KEN,2012,average_precipitation,630.0
+Kenya,KEN,2013,average_precipitation,630.0
+Kenya,KEN,2014,average_precipitation,630.0
+Kenya,KEN,2015,average_precipitation,630.0
+Kenya,KEN,2016,average_precipitation,630.0
+Kenya,KEN,2017,average_precipitation,630.0
+Kenya,KEN,2018,average_precipitation,630.0
+Kenya,KEN,2019,average_precipitation,630.0
+Kenya,KEN,2020,average_precipitation,630.0
+Kenya,KEN,2021,average_precipitation,630.0
+Kenya,KEN,2022,average_precipitation,630.0
+Kenya,KEN,2023,average_precipitation,
+Kenya,KEN,2024,average_precipitation,
+Kenya,KEN,2025,average_precipitation,
+Mexico,MEX,2010,average_precipitation,758.0
+Mexico,MEX,2011,average_precipitation,758.0
+Mexico,MEX,2012,average_precipitation,758.0
+Mexico,MEX,2013,average_precipitation,758.0
+Mexico,MEX,2014,average_precipitation,758.0
+Mexico,MEX,2015,average_precipitation,758.0
+Mexico,MEX,2016,average_precipitation,758.0
+Mexico,MEX,2017,average_precipitation,758.0
+Mexico,MEX,2018,average_precipitation,758.0
+Mexico,MEX,2019,average_precipitation,758.0
+Mexico,MEX,2020,average_precipitation,758.0
+Mexico,MEX,2021,average_precipitation,758.0
+Mexico,MEX,2022,average_precipitation,758.0
+Mexico,MEX,2023,average_precipitation,
+Mexico,MEX,2024,average_precipitation,
+Mexico,MEX,2025,average_precipitation,
+Nigeria,NGA,2010,average_precipitation,1150.0
+Nigeria,NGA,2011,average_precipitation,1150.0
+Nigeria,NGA,2012,average_precipitation,1150.0
+Nigeria,NGA,2013,average_precipitation,1150.0
+Nigeria,NGA,2014,average_precipitation,1150.0
+Nigeria,NGA,2015,average_precipitation,1150.0
+Nigeria,NGA,2016,average_precipitation,1150.0
+Nigeria,NGA,2017,average_precipitation,1150.0
+Nigeria,NGA,2018,average_precipitation,1150.0
+Nigeria,NGA,2019,average_precipitation,1150.0
+Nigeria,NGA,2020,average_precipitation,1150.0
+Nigeria,NGA,2021,average_precipitation,1150.0
+Nigeria,NGA,2022,average_precipitation,1150.0
+Nigeria,NGA,2023,average_precipitation,
+Nigeria,NGA,2024,average_precipitation,
+Nigeria,NGA,2025,average_precipitation,
+Nepal,NPL,2010,average_precipitation,1500.0
+Nepal,NPL,2011,average_precipitation,1500.0
+Nepal,NPL,2012,average_precipitation,1500.0
+Nepal,NPL,2013,average_precipitation,1500.0
+Nepal,NPL,2014,average_precipitation,1500.0
+Nepal,NPL,2015,average_precipitation,1500.0
+Nepal,NPL,2016,average_precipitation,1500.0
+Nepal,NPL,2017,average_precipitation,1500.0
+Nepal,NPL,2018,average_precipitation,1500.0
+Nepal,NPL,2019,average_precipitation,1500.0
+Nepal,NPL,2020,average_precipitation,1500.0
+Nepal,NPL,2021,average_precipitation,1500.0
+Nepal,NPL,2022,average_precipitation,1500.0
+Nepal,NPL,2023,average_precipitation,
+Nepal,NPL,2024,average_precipitation,
+Nepal,NPL,2025,average_precipitation,
+Pakistan,PAK,2010,average_precipitation,494.0
+Pakistan,PAK,2011,average_precipitation,494.0
+Pakistan,PAK,2012,average_precipitation,494.0
+Pakistan,PAK,2013,average_precipitation,494.0
+Pakistan,PAK,2014,average_precipitation,494.0
+Pakistan,PAK,2015,average_precipitation,494.0
+Pakistan,PAK,2016,average_precipitation,494.0
+Pakistan,PAK,2017,average_precipitation,494.0
+Pakistan,PAK,2018,average_precipitation,494.0
+Pakistan,PAK,2019,average_precipitation,494.0
+Pakistan,PAK,2020,average_precipitation,494.0
+Pakistan,PAK,2021,average_precipitation,494.0
+Pakistan,PAK,2022,average_precipitation,494.0
+Pakistan,PAK,2023,average_precipitation,
+Pakistan,PAK,2024,average_precipitation,
+Pakistan,PAK,2025,average_precipitation,
+Philippines,PHL,2010,average_precipitation,2348.0
+Philippines,PHL,2011,average_precipitation,2348.0
+Philippines,PHL,2012,average_precipitation,2348.0
+Philippines,PHL,2013,average_precipitation,2348.0
+Philippines,PHL,2014,average_precipitation,2348.0
+Philippines,PHL,2015,average_precipitation,2348.0
+Philippines,PHL,2016,average_precipitation,2348.0
+Philippines,PHL,2017,average_precipitation,2348.0
+Philippines,PHL,2018,average_precipitation,2348.0
+Philippines,PHL,2019,average_precipitation,2348.0
+Philippines,PHL,2020,average_precipitation,2348.0
+Philippines,PHL,2021,average_precipitation,2348.0
+Philippines,PHL,2022,average_precipitation,2348.0
+Philippines,PHL,2023,average_precipitation,
+Philippines,PHL,2024,average_precipitation,
+Philippines,PHL,2025,average_precipitation,
+Saudi Arabia,SAU,2010,average_precipitation,59.0
+Saudi Arabia,SAU,2011,average_precipitation,59.0
+Saudi Arabia,SAU,2012,average_precipitation,59.0
+Saudi Arabia,SAU,2013,average_precipitation,59.0
+Saudi Arabia,SAU,2014,average_precipitation,59.0
+Saudi Arabia,SAU,2015,average_precipitation,59.0
+Saudi Arabia,SAU,2016,average_precipitation,59.0
+Saudi Arabia,SAU,2017,average_precipitation,59.0
+Saudi Arabia,SAU,2018,average_precipitation,59.0
+Saudi Arabia,SAU,2019,average_precipitation,59.0
+Saudi Arabia,SAU,2020,average_precipitation,59.0
+Saudi Arabia,SAU,2021,average_precipitation,59.0
+Saudi Arabia,SAU,2022,average_precipitation,59.0
+Saudi Arabia,SAU,2023,average_precipitation,
+Saudi Arabia,SAU,2024,average_precipitation,
+Saudi Arabia,SAU,2025,average_precipitation,
+Thailand,THA,2010,average_precipitation,1622.0
+Thailand,THA,2011,average_precipitation,1622.0
+Thailand,THA,2012,average_precipitation,1622.0
+Thailand,THA,2013,average_precipitation,1622.0
+Thailand,THA,2014,average_precipitation,1622.0
+Thailand,THA,2015,average_precipitation,1622.0
+Thailand,THA,2016,average_precipitation,1622.0
+Thailand,THA,2017,average_precipitation,1622.0
+Thailand,THA,2018,average_precipitation,1622.0
+Thailand,THA,2019,average_precipitation,1622.0
+Thailand,THA,2020,average_precipitation,1622.0
+Thailand,THA,2021,average_precipitation,1622.0
+Thailand,THA,2022,average_precipitation,1622.0
+Thailand,THA,2023,average_precipitation,
+Thailand,THA,2024,average_precipitation,
+Thailand,THA,2025,average_precipitation,
+Turkiye,TUR,2010,average_precipitation,593.0
+Turkiye,TUR,2011,average_precipitation,593.0
+Turkiye,TUR,2012,average_precipitation,593.0
+Turkiye,TUR,2013,average_precipitation,593.0
+Turkiye,TUR,2014,average_precipitation,593.0
+Turkiye,TUR,2015,average_precipitation,593.0
+Turkiye,TUR,2016,average_precipitation,593.0
+Turkiye,TUR,2017,average_precipitation,593.0
+Turkiye,TUR,2018,average_precipitation,593.0
+Turkiye,TUR,2019,average_precipitation,593.0
+Turkiye,TUR,2020,average_precipitation,593.0
+Turkiye,TUR,2021,average_precipitation,593.0
+Turkiye,TUR,2022,average_precipitation,593.0
+Turkiye,TUR,2023,average_precipitation,
+Turkiye,TUR,2024,average_precipitation,
+Turkiye,TUR,2025,average_precipitation,
+United States,USA,2010,average_precipitation,715.0
+United States,USA,2011,average_precipitation,715.0
+United States,USA,2012,average_precipitation,715.0
+United States,USA,2013,average_precipitation,715.0
+United States,USA,2014,average_precipitation,715.0
+United States,USA,2015,average_precipitation,715.0
+United States,USA,2016,average_precipitation,715.0
+United States,USA,2017,average_precipitation,715.0
+United States,USA,2018,average_precipitation,715.0
+United States,USA,2019,average_precipitation,715.0
+United States,USA,2020,average_precipitation,715.0
+United States,USA,2021,average_precipitation,715.0
+United States,USA,2022,average_precipitation,715.0
+United States,USA,2023,average_precipitation,
+United States,USA,2024,average_precipitation,
+United States,USA,2025,average_precipitation,
+Viet Nam,VNM,2010,average_precipitation,1821.0
+Viet Nam,VNM,2011,average_precipitation,1821.0
+Viet Nam,VNM,2012,average_precipitation,1821.0
+Viet Nam,VNM,2013,average_precipitation,1821.0
+Viet Nam,VNM,2014,average_precipitation,1821.0
+Viet Nam,VNM,2015,average_precipitation,1821.0
+Viet Nam,VNM,2016,average_precipitation,1821.0
+Viet Nam,VNM,2017,average_precipitation,1821.0
+Viet Nam,VNM,2018,average_precipitation,1821.0
+Viet Nam,VNM,2019,average_precipitation,1821.0
+Viet Nam,VNM,2020,average_precipitation,1821.0
+Viet Nam,VNM,2021,average_precipitation,1821.0
+Viet Nam,VNM,2022,average_precipitation,1821.0
+Viet Nam,VNM,2023,average_precipitation,
+Viet Nam,VNM,2024,average_precipitation,
+Viet Nam,VNM,2025,average_precipitation,
+South Africa,ZAF,2010,average_precipitation,495.0
+South Africa,ZAF,2011,average_precipitation,495.0
+South Africa,ZAF,2012,average_precipitation,495.0
+South Africa,ZAF,2013,average_precipitation,495.0
+South Africa,ZAF,2014,average_precipitation,495.0
+South Africa,ZAF,2015,average_precipitation,495.0
+South Africa,ZAF,2016,average_precipitation,495.0
+South Africa,ZAF,2017,average_precipitation,495.0
+South Africa,ZAF,2018,average_precipitation,495.0
+South Africa,ZAF,2019,average_precipitation,495.0
+South Africa,ZAF,2020,average_precipitation,495.0
+South Africa,ZAF,2021,average_precipitation,495.0
+South Africa,ZAF,2022,average_precipitation,495.0
+South Africa,ZAF,2023,average_precipitation,
+South Africa,ZAF,2024,average_precipitation,
+South Africa,ZAF,2025,average_precipitation,
+United Arab Emirates,ARE,2010,gdp_current_usd,307736348527.33
+United Arab Emirates,ARE,2011,gdp_current_usd,368881033962.57
+United Arab Emirates,ARE,2012,gdp_current_usd,392793559050.783
+United Arab Emirates,ARE,2013,gdp_current_usd,409632574702.715
+United Arab Emirates,ARE,2014,gdp_current_usd,424935834104.193
+United Arab Emirates,ARE,2015,gdp_current_usd,381973135513.065
+United Arab Emirates,ARE,2016,gdp_current_usd,381717208620.964
+United Arab Emirates,ARE,2017,gdp_current_usd,403365056078.846
+United Arab Emirates,ARE,2018,gdp_current_usd,440560003161.236
+United Arab Emirates,ARE,2019,gdp_current_usd,433926218686.108
+United Arab Emirates,ARE,2020,gdp_current_usd,357161776271.328
+United Arab Emirates,ARE,2021,gdp_current_usd,422441282436.237
+United Arab Emirates,ARE,2022,gdp_current_usd,511403404642.173
+United Arab Emirates,ARE,2023,gdp_current_usd,522622268401.125
+United Arab Emirates,ARE,2024,gdp_current_usd,552324919095.872
+United Arab Emirates,ARE,2025,gdp_current_usd,
+Argentina,ARG,2010,gdp_current_usd,423627422092.49
+Argentina,ARG,2011,gdp_current_usd,530158122010.442
+Argentina,ARG,2012,gdp_current_usd,545982375701.128
+Argentina,ARG,2013,gdp_current_usd,552025140252.246
+Argentina,ARG,2014,gdp_current_usd,526319673731.638
+Argentina,ARG,2015,gdp_current_usd,594749285413.212
+Argentina,ARG,2016,gdp_current_usd,557532320662.955
+Argentina,ARG,2017,gdp_current_usd,643628393281.364
+Argentina,ARG,2018,gdp_current_usd,524819892360.176
+Argentina,ARG,2019,gdp_current_usd,447754683615.225
+Argentina,ARG,2020,gdp_current_usd,385740508436.965
+Argentina,ARG,2021,gdp_current_usd,486564085480.036
+Argentina,ARG,2022,gdp_current_usd,633993756301.08
+Argentina,ARG,2023,gdp_current_usd,649461687959.174
+Argentina,ARG,2024,gdp_current_usd,638365455340.04
+Argentina,ARG,2025,gdp_current_usd,683097891618.597
+Australia,AUS,2010,gdp_current_usd,1152566632022.13
+Australia,AUS,2011,gdp_current_usd,1402939868653.4
+Australia,AUS,2012,gdp_current_usd,1552728401401.58
+Australia,AUS,2013,gdp_current_usd,1583737461925.39
+Australia,AUS,2014,gdp_current_usd,1474677007565.64
+Australia,AUS,2015,gdp_current_usd,1356805839935.9
+Australia,AUS,2016,gdp_current_usd,1211588128417.61
+Australia,AUS,2017,gdp_current_usd,1330890554614.09
+Australia,AUS,2018,gdp_current_usd,1433144978761.67
+Australia,AUS,2019,gdp_current_usd,1398349602956.35
+Australia,AUS,2020,gdp_current_usd,1333336461648.09
+Australia,AUS,2021,gdp_current_usd,1560617493202.69
+Australia,AUS,2022,gdp_current_usd,1695627535475.8
+Australia,AUS,2023,gdp_current_usd,1734451264655.6
+Australia,AUS,2024,gdp_current_usd,1757022451652.83
+Australia,AUS,2025,gdp_current_usd,1798518933689.21
+Bangladesh,BGD,2010,gdp_current_usd,115275540051.262
+Bangladesh,BGD,2011,gdp_current_usd,128607482310.357
+Bangladesh,BGD,2012,gdp_current_usd,133310747603.483
+Bangladesh,BGD,2013,gdp_current_usd,149998957434.186
+Bangladesh,BGD,2014,gdp_current_usd,172886611653.786
+Bangladesh,BGD,2015,gdp_current_usd,195146608978.131
+Bangladesh,BGD,2016,gdp_current_usd,265224515675.034
+Bangladesh,BGD,2017,gdp_current_usd,293732446624.596
+Bangladesh,BGD,2018,gdp_current_usd,321362752441.78
+Bangladesh,BGD,2019,gdp_current_usd,351231654603.692
+Bangladesh,BGD,2020,gdp_current_usd,373979442362.193
+Bangladesh,BGD,2021,gdp_current_usd,416271647911.014
+Bangladesh,BGD,2022,gdp_current_usd,460131689083.083
+Bangladesh,BGD,2023,gdp_current_usd,437415333018.291
+Bangladesh,BGD,2024,gdp_current_usd,450119432068.852
+Bangladesh,BGD,2025,gdp_current_usd,456319229255.578
+Brazil,BRA,2010,gdp_current_usd,2208837745100.55
+Brazil,BRA,2011,gdp_current_usd,2616156223917.69
+Brazil,BRA,2012,gdp_current_usd,2465227802806.76
+Brazil,BRA,2013,gdp_current_usd,2472819535557.21
+Brazil,BRA,2014,gdp_current_usd,2456043727198.85
+Brazil,BRA,2015,gdp_current_usd,1802212206814.5
+Brazil,BRA,2016,gdp_current_usd,1795693482853.01
+Brazil,BRA,2017,gdp_current_usd,2063514977365.65
+Brazil,BRA,2018,gdp_current_usd,1916933898010.99
+Brazil,BRA,2019,gdp_current_usd,1873288205059.69
+Brazil,BRA,2020,gdp_current_usd,1476107231310.49
+Brazil,BRA,2021,gdp_current_usd,1670647398904.9
+Brazil,BRA,2022,gdp_current_usd,1951923942083.32
+Brazil,BRA,2023,gdp_current_usd,2191131765684.63
+Brazil,BRA,2024,gdp_current_usd,2185821610689.31
+Brazil,BRA,2025,gdp_current_usd,2279920092492.13
+Canada,CAN,2010,gdp_current_usd,1617349192091.46
+Canada,CAN,2011,gdp_current_usd,1793335727900.85
+Canada,CAN,2012,gdp_current_usd,1828359477071.97
+Canada,CAN,2013,gdp_current_usd,1846583831414.43
+Canada,CAN,2014,gdp_current_usd,1805751688808.98
+Canada,CAN,2015,gdp_current_usd,1556510380200.23
+Canada,CAN,2016,gdp_current_usd,1527996250640.92
+Canada,CAN,2017,gdp_current_usd,1649269496514.62
+Canada,CAN,2018,gdp_current_usd,1725330736237.69
+Canada,CAN,2019,gdp_current_usd,1743728952156.85
+Canada,CAN,2020,gdp_current_usd,1655686966881.99
+Canada,CAN,2021,gdp_current_usd,2022377950896.78
+Canada,CAN,2022,gdp_current_usd,2200562785046.32
+Canada,CAN,2023,gdp_current_usd,2196593836347.42
+Canada,CAN,2024,gdp_current_usd,2270076189683.46
+Canada,CAN,2025,gdp_current_usd,2319899772425.92
+China,CHN,2010,gdp_current_usd,6192564874453.29
+China,CHN,2011,gdp_current_usd,7671757207851.29
+China,CHN,2012,gdp_current_usd,8673664713189.24
+China,CHN,2013,gdp_current_usd,9743124247267.24
+China,CHN,2014,gdp_current_usd,10674533168257.4
+China,CHN,2015,gdp_current_usd,11280814787468.9
+China,CHN,2016,gdp_current_usd,11456024084962.0
+China,CHN,2017,gdp_current_usd,12537559062282.9
+China,CHN,2018,gdp_current_usd,14147765772963.8
+China,CHN,2019,gdp_current_usd,14560167101283.4
+China,CHN,2020,gdp_current_usd,14996414166715.1
+China,CHN,2021,gdp_current_usd,18201698719564.0
+China,CHN,2022,gdp_current_usd,18316765021690.2
+China,CHN,2023,gdp_current_usd,18270356654533.2
+China,CHN,2024,gdp_current_usd,18729668435848.0
+China,CHN,2025,gdp_current_usd,19498039388042.6
+Germany,DEU,2010,gdp_current_usd,3467093769666.67
+Germany,DEU,2011,gdp_current_usd,3823575803793.78
+Germany,DEU,2012,gdp_current_usd,3596483233406.25
+Germany,DEU,2013,gdp_current_usd,3807023797050.99
+Germany,DEU,2014,gdp_current_usd,3964870735760.77
+Germany,DEU,2015,gdp_current_usd,3425099578746.09
+Germany,DEU,2016,gdp_current_usd,3536787895179.0
+Germany,DEU,2017,gdp_current_usd,3765351626105.89
+Germany,DEU,2018,gdp_current_usd,4055433215301.96
+Germany,DEU,2019,gdp_current_usd,3959894794039.21
+Germany,DEU,2020,gdp_current_usd,3941398957073.94
+Germany,DEU,2021,gdp_current_usd,4355251953410.78
+Germany,DEU,2022,gdp_current_usd,4201021706478.62
+Germany,DEU,2023,gdp_current_usd,4562207532490.28
+Germany,DEU,2024,gdp_current_usd,4685592577804.69
+Germany,DEU,2025,gdp_current_usd,5050922925047.05
+"Egypt, Arab Rep.",EGY,2010,gdp_current_usd,218983666061.706
+"Egypt, Arab Rep.",EGY,2011,gdp_current_usd,235989672977.625
+"Egypt, Arab Rep.",EGY,2012,gdp_current_usd,279116666666.667
+"Egypt, Arab Rep.",EGY,2013,gdp_current_usd,288434108527.132
+"Egypt, Arab Rep.",EGY,2014,gdp_current_usd,305595408895.265
+"Egypt, Arab Rep.",EGY,2015,gdp_current_usd,329366576819.407
+"Egypt, Arab Rep.",EGY,2016,gdp_current_usd,332441717791.411
+"Egypt, Arab Rep.",EGY,2017,gdp_current_usd,248362771739.13
+"Egypt, Arab Rep.",EGY,2018,gdp_current_usd,262588632526.73
+"Egypt, Arab Rep.",EGY,2019,gdp_current_usd,318678815489.749
+"Egypt, Arab Rep.",EGY,2020,gdp_current_usd,383817841547.099
+"Egypt, Arab Rep.",EGY,2021,gdp_current_usd,424671765455.704
+"Egypt, Arab Rep.",EGY,2022,gdp_current_usd,476747720364.742
+"Egypt, Arab Rep.",EGY,2023,gdp_current_usd,395926071447.591
+"Egypt, Arab Rep.",EGY,2024,gdp_current_usd,389059910593.1
+"Egypt, Arab Rep.",EGY,2025,gdp_current_usd,365254630179.737
+Spain,ESP,2010,gdp_current_usd,1427989078916.67
+Spain,ESP,2011,gdp_current_usd,1487568659241.25
+Spain,ESP,2012,gdp_current_usd,1330994811670.31
+Spain,ESP,2013,gdp_current_usd,1362186923157.65
+Spain,ESP,2014,gdp_current_usd,1380244561361.96
+Spain,ESP,2015,gdp_current_usd,1206164777553.12
+Spain,ESP,2016,gdp_current_usd,1243015667917.12
+Spain,ESP,2017,gdp_current_usd,1321754088818.83
+Spain,ESP,2018,gdp_current_usd,1431642809327.06
+Spain,ESP,2019,gdp_current_usd,1403496387686.27
+Spain,ESP,2020,gdp_current_usd,1289783836971.21
+Spain,ESP,2021,gdp_current_usd,1461244901852.69
+Spain,ESP,2022,gdp_current_usd,1448850658406.62
+Spain,ESP,2023,gdp_current_usd,1619481980719.64
+Spain,ESP,2024,gdp_current_usd,1725671652742.19
+Spain,ESP,2025,gdp_current_usd,1906453309985.88
+Ethiopia,ETH,2010,gdp_current_usd,29933790334.3418
+Ethiopia,ETH,2011,gdp_current_usd,31952763089.33
+Ethiopia,ETH,2012,gdp_current_usd,43310721414.0829
+Ethiopia,ETH,2013,gdp_current_usd,47648276605.0123
+Ethiopia,ETH,2014,gdp_current_usd,55612228233.5179
+Ethiopia,ETH,2015,gdp_current_usd,62103418181.8182
+Ethiopia,ETH,2016,gdp_current_usd,68475871209.607
+Ethiopia,ETH,2017,gdp_current_usd,76366081766.6667
+Ethiopia,ETH,2018,gdp_current_usd,83337901071.9697
+Ethiopia,ETH,2019,gdp_current_usd,91834517113.6386
+Ethiopia,ETH,2020,gdp_current_usd,98676811061.9985
+Ethiopia,ETH,2021,gdp_current_usd,109070960370.972
+Ethiopia,ETH,2022,gdp_current_usd,123140304665.399
+Ethiopia,ETH,2023,gdp_current_usd,135874093203.18
+Ethiopia,ETH,2024,gdp_current_usd,149740297952.375
+Ethiopia,ETH,2025,gdp_current_usd,126358758448.356
+France,FRA,2010,gdp_current_usd,2646230027988.34
+France,FRA,2011,gdp_current_usd,2870408553990.28
+France,FRA,2012,gdp_current_usd,2683007095787.23
+France,FRA,2013,gdp_current_usd,2816077607875.26
+France,FRA,2014,gdp_current_usd,2861236112552.42
+France,FRA,2015,gdp_current_usd,2442483452642.5
+France,FRA,2016,gdp_current_usd,2470407619777.13
+France,FRA,2017,gdp_current_usd,2588868323334.71
+France,FRA,2018,gdp_current_usd,2781576320884.39
+France,FRA,2019,gdp_current_usd,2722793515171.76
+France,FRA,2020,gdp_current_usd,2647926055110.05
+France,FRA,2021,gdp_current_usd,2966433692008.09
+France,FRA,2022,gdp_current_usd,2794788137066.94
+France,FRA,2023,gdp_current_usd,3056250648138.29
+France,FRA,2024,gdp_current_usd,3160442622465.08
+France,FRA,2025,gdp_current_usd,3366315927447.33
+United Kingdom,GBR,2010,gdp_current_usd,2496740681057.14
+United Kingdom,GBR,2011,gdp_current_usd,2675590034128.66
+United Kingdom,GBR,2012,gdp_current_usd,2719715961539.83
+United Kingdom,GBR,2013,gdp_current_usd,2796908333283.39
+United Kingdom,GBR,2014,gdp_current_usd,3085362169410.29
+United Kingdom,GBR,2015,gdp_current_usd,2945579890258.46
+United Kingdom,GBR,2016,gdp_current_usd,2706807606538.73
+United Kingdom,GBR,2017,gdp_current_usd,2699118387873.1
+United Kingdom,GBR,2018,gdp_current_usd,2897028009916.05
+United Kingdom,GBR,2019,gdp_current_usd,2875710080015.3
+United Kingdom,GBR,2020,gdp_current_usd,2724001478304.59
+United Kingdom,GBR,2021,gdp_current_usd,3194559188925.93
+United Kingdom,GBR,2022,gdp_current_usd,3181244350465.41
+United Kingdom,GBR,2023,gdp_current_usd,3420796653789.08
+United Kingdom,GBR,2024,gdp_current_usd,3695539513534.15
+United Kingdom,GBR,2025,gdp_current_usd,4002587541846.01
+Indonesia,IDN,2010,gdp_current_usd,755094157621.936
+Indonesia,IDN,2011,gdp_current_usd,892969104563.171
+Indonesia,IDN,2012,gdp_current_usd,917869913332.649
+Indonesia,IDN,2013,gdp_current_usd,912524136718.018
+Indonesia,IDN,2014,gdp_current_usd,890814755533.537
+Indonesia,IDN,2015,gdp_current_usd,860854232686.214
+Indonesia,IDN,2016,gdp_current_usd,931877364037.698
+Indonesia,IDN,2017,gdp_current_usd,1015618744159.73
+Indonesia,IDN,2018,gdp_current_usd,1042271532988.63
+Indonesia,IDN,2019,gdp_current_usd,1119099871350.2
+Indonesia,IDN,2020,gdp_current_usd,1059054842698.48
+Indonesia,IDN,2021,gdp_current_usd,1186509691086.73
+Indonesia,IDN,2022,gdp_current_usd,1319101183380.15
+Indonesia,IDN,2023,gdp_current_usd,1371166925749.88
+Indonesia,IDN,2024,gdp_current_usd,1396301788461.69
+Indonesia,IDN,2025,gdp_current_usd,1445642584163.81
+India,IND,2010,gdp_current_usd,1675615519484.96
+India,IND,2011,gdp_current_usd,1823051829894.55
+India,IND,2012,gdp_current_usd,1827637590410.41
+India,IND,2013,gdp_current_usd,1856721507621.58
+India,IND,2014,gdp_current_usd,2039126479154.52
+India,IND,2015,gdp_current_usd,2103588360044.94
+India,IND,2016,gdp_current_usd,2294796885663.16
+India,IND,2017,gdp_current_usd,2651474262755.45
+India,IND,2018,gdp_current_usd,2702929641648.74
+India,IND,2019,gdp_current_usd,2835606256558.19
+India,IND,2020,gdp_current_usd,2674851578587.27
+India,IND,2021,gdp_current_usd,3167270623260.47
+India,IND,2022,gdp_current_usd,3249938492013.47
+India,IND,2023,gdp_current_usd,3500906030644.76
+India,IND,2024,gdp_current_usd,3760813470500.86
+India,IND,2025,gdp_current_usd,3956067115771.63
+"Iran, Islamic Rep.",IRN,2010,gdp_current_usd,487069570463.768
+"Iran, Islamic Rep.",IRN,2011,gdp_current_usd,629082257472.368
+"Iran, Islamic Rep.",IRN,2012,gdp_current_usd,644019315003.54
+"Iran, Islamic Rep.",IRN,2013,gdp_current_usd,500399839839.877
+"Iran, Islamic Rep.",IRN,2014,gdp_current_usd,462284793280.825
+"Iran, Islamic Rep.",IRN,2015,gdp_current_usd,409191686496.677
+"Iran, Islamic Rep.",IRN,2016,gdp_current_usd,478618064870.999
+"Iran, Islamic Rep.",IRN,2017,gdp_current_usd,510239893417.645
+"Iran, Islamic Rep.",IRN,2018,gdp_current_usd,411903303606.044
+"Iran, Islamic Rep.",IRN,2019,gdp_current_usd,347988400957.999
+"Iran, Islamic Rep.",IRN,2020,gdp_current_usd,280934329279.723
+"Iran, Islamic Rep.",IRN,2021,gdp_current_usd,407350685583.335
+"Iran, Islamic Rep.",IRN,2022,gdp_current_usd,422662261525.665
+"Iran, Islamic Rep.",IRN,2023,gdp_current_usd,457510482317.483
+"Iran, Islamic Rep.",IRN,2024,gdp_current_usd,475252089215.416
+"Iran, Islamic Rep.",IRN,2025,gdp_current_usd,362682115433.364
+Italy,ITA,2010,gdp_current_usd,2144936254535.0
+Italy,ITA,2011,gdp_current_usd,2306974020278.21
+Italy,ITA,2012,gdp_current_usd,2097929495121.68
+Italy,ITA,2013,gdp_current_usd,2153225581941.46
+Italy,ITA,2014,gdp_current_usd,2173255507985.84
+Italy,ITA,2015,gdp_current_usd,1845428048839.1
+Italy,ITA,2016,gdp_current_usd,1887111188176.93
+Italy,ITA,2017,gdp_current_usd,1970720904584.71
+Italy,ITA,2018,gdp_current_usd,2099435266458.67
+Italy,ITA,2019,gdp_current_usd,2019606796583.53
+Italy,ITA,2020,gdp_current_usd,1907481094079.23
+Italy,ITA,2021,gdp_current_usd,2179207773596.09
+Italy,ITA,2022,gdp_current_usd,2104067630319.46
+Italy,ITA,2023,gdp_current_usd,2316882296366.32
+Italy,ITA,2024,gdp_current_usd,2383435562458.12
+Italy,ITA,2025,gdp_current_usd,2551556954100.35
+Japan,JPN,2010,gdp_current_usd,5811578109447.07
+Japan,JPN,2011,gdp_current_usd,6279422550218.7
+Japan,JPN,2012,gdp_current_usd,6333803928787.76
+Japan,JPN,2013,gdp_current_usd,5272297037396.96
+Japan,JPN,2014,gdp_current_usd,4985763289560.81
+Japan,JPN,2015,gdp_current_usd,4534438580494.94
+Japan,JPN,2016,gdp_current_usd,5110357383254.44
+Japan,JPN,2017,gdp_current_usd,5038231631660.71
+Japan,JPN,2018,gdp_current_usd,5154293721629.56
+Japan,JPN,2019,gdp_current_usd,5245755000479.03
+Japan,JPN,2020,gdp_current_usd,5189197543645.38
+Japan,JPN,2021,gdp_current_usd,5225933520753.1
+Japan,JPN,2022,gdp_current_usd,4447976207314.78
+Japan,JPN,2023,gdp_current_usd,4384854269961.93
+Japan,JPN,2024,gdp_current_usd,4190008188358.57
+Japan,JPN,2025,gdp_current_usd,4435162999976.94
+Kenya,KEN,2010,gdp_current_usd,45405615063.7551
+Kenya,KEN,2011,gdp_current_usd,46869473150.61
+Kenya,KEN,2012,gdp_current_usd,56396704671.5777
+Kenya,KEN,2013,gdp_current_usd,61671440407.8387
+Kenya,KEN,2014,gdp_current_usd,68285796514.2896
+Kenya,KEN,2015,gdp_current_usd,70120446896.8359
+Kenya,KEN,2016,gdp_current_usd,74815144163.8931
+Kenya,KEN,2017,gdp_current_usd,82036510877.2599
+Kenya,KEN,2018,gdp_current_usd,92202979985.2863
+Kenya,KEN,2019,gdp_current_usd,100378436207.371
+Kenya,KEN,2020,gdp_current_usd,100657505750.545
+Kenya,KEN,2021,gdp_current_usd,109703658904.994
+Kenya,KEN,2022,gdp_current_usd,114448978152.637
+Kenya,KEN,2023,gdp_current_usd,107500884685.013
+Kenya,KEN,2024,gdp_current_usd,120397537849.826
+Kenya,KEN,2025,gdp_current_usd,135941278878.815
+Mexico,MEX,2010,gdp_current_usd,1105424238651.95
+Mexico,MEX,2011,gdp_current_usd,1229013703416.76
+Mexico,MEX,2012,gdp_current_usd,1255110424741.85
+Mexico,MEX,2013,gdp_current_usd,1327436290439.27
+Mexico,MEX,2014,gdp_current_usd,1364507717689.36
+Mexico,MEX,2015,gdp_current_usd,1213294467653.78
+Mexico,MEX,2016,gdp_current_usd,1112233497452.7
+Mexico,MEX,2017,gdp_current_usd,1190721475853.16
+Mexico,MEX,2018,gdp_current_usd,1256300182983.65
+Mexico,MEX,2019,gdp_current_usd,1304106204006.27
+Mexico,MEX,2020,gdp_current_usd,1121064767168.8
+Mexico,MEX,2021,gdp_current_usd,1316569466833.94
+Mexico,MEX,2022,gdp_current_usd,1466934724243.38
+Mexico,MEX,2023,gdp_current_usd,1794410347718.25
+Mexico,MEX,2024,gdp_current_usd,1830489311088.89
+Mexico,MEX,2025,gdp_current_usd,1832641364775.52
+Nigeria,NGA,2010,gdp_current_usd,366990417129.04
+Nigeria,NGA,2011,gdp_current_usd,414466676831.16
+Nigeria,NGA,2012,gdp_current_usd,463971018239.281
+Nigeria,NGA,2013,gdp_current_usd,520117180313.906
+Nigeria,NGA,2014,gdp_current_usd,574183763411.508
+Nigeria,NGA,2015,gdp_current_usd,493026682800.63
+Nigeria,NGA,2016,gdp_current_usd,404649125252.16
+Nigeria,NGA,2017,gdp_current_usd,375745731053.427
+Nigeria,NGA,2018,gdp_current_usd,421739251509.08
+Nigeria,NGA,2019,gdp_current_usd,668219992686.575
+Nigeria,NGA,2020,gdp_current_usd,598586817817.392
+Nigeria,NGA,2021,gdp_current_usd,609147716965.348
+Nigeria,NGA,2022,gdp_current_usd,646950257575.455
+Nigeria,NGA,2023,gdp_current_usd,487387801877.803
+Nigeria,NGA,2024,gdp_current_usd,252261880140.271
+Nigeria,NGA,2025,gdp_current_usd,290794361542.112
+Nepal,NPL,2010,gdp_current_usd,16002656434.4746
+Nepal,NPL,2011,gdp_current_usd,21573872420.7008
+Nepal,NPL,2012,gdp_current_usd,21703100877.1309
+Nepal,NPL,2013,gdp_current_usd,22162204924.5726
+Nepal,NPL,2014,gdp_current_usd,22731612922.1906
+Nepal,NPL,2015,gdp_current_usd,24360801286.7638
+Nepal,NPL,2016,gdp_current_usd,24524109483.5293
+Nepal,NPL,2017,gdp_current_usd,28971588940.364
+Nepal,NPL,2018,gdp_current_usd,33111525237.149
+Nepal,NPL,2019,gdp_current_usd,34186180699.0255
+Nepal,NPL,2020,gdp_current_usd,33433659301.2466
+Nepal,NPL,2021,gdp_current_usd,36924841394.2605
+Nepal,NPL,2022,gdp_current_usd,41182939519.8161
+Nepal,NPL,2023,gdp_current_usd,41049329851.0546
+Nepal,NPL,2024,gdp_current_usd,43298911699.9284
+Nepal,NPL,2025,gdp_current_usd,45489810283.1132
+Pakistan,PAK,2010,gdp_current_usd,196709621849.586
+Pakistan,PAK,2011,gdp_current_usd,230586581059.665
+Pakistan,PAK,2012,gdp_current_usd,250106966104.704
+Pakistan,PAK,2013,gdp_current_usd,258657231672.412
+Pakistan,PAK,2014,gdp_current_usd,271390474857.632
+Pakistan,PAK,2015,gdp_current_usd,299963590534.773
+Pakistan,PAK,2016,gdp_current_usd,313630000130.435
+Pakistan,PAK,2017,gdp_current_usd,339205534861.1
+Pakistan,PAK,2018,gdp_current_usd,356128166704.921
+Pakistan,PAK,2019,gdp_current_usd,320909472770.669
+Pakistan,PAK,2020,gdp_current_usd,300425609817.981
+Pakistan,PAK,2021,gdp_current_usd,348516647445.148
+Pakistan,PAK,2022,gdp_current_usd,374890295666.694
+Pakistan,PAK,2023,gdp_current_usd,336686348609.266
+Pakistan,PAK,2024,gdp_current_usd,371747087751.306
+Pakistan,PAK,2025,gdp_current_usd,407307214476.222
+Philippines,PHL,2010,gdp_current_usd,208368893151.144
+Philippines,PHL,2011,gdp_current_usd,234216730291.32
+Philippines,PHL,2012,gdp_current_usd,261920540962.63
+Philippines,PHL,2013,gdp_current_usd,283902828588.718
+Philippines,PHL,2014,gdp_current_usd,297483555338.044
+Philippines,PHL,2015,gdp_current_usd,306445871242.322
+Philippines,PHL,2016,gdp_current_usd,318627003016.731
+Philippines,PHL,2017,gdp_current_usd,328480736802.76
+Philippines,PHL,2018,gdp_current_usd,346841896587.313
+Philippines,PHL,2019,gdp_current_usd,376823402239.136
+Philippines,PHL,2020,gdp_current_usd,361751145451.597
+Philippines,PHL,2021,gdp_current_usd,394087359848.11
+Philippines,PHL,2022,gdp_current_usd,404353369604.631
+Philippines,PHL,2023,gdp_current_usd,437055627245.138
+Philippines,PHL,2024,gdp_current_usd,461671157904.74
+Philippines,PHL,2025,gdp_current_usd,487086123720.417
+Saudi Arabia,SAU,2010,gdp_current_usd,528207466666.667
+Saudi Arabia,SAU,2011,gdp_current_usd,680660800000.0
+Saudi Arabia,SAU,2012,gdp_current_usd,751921333333.333
+Saudi Arabia,SAU,2013,gdp_current_usd,769755733333.333
+Saudi Arabia,SAU,2014,gdp_current_usd,787153066666.667
+Saudi Arabia,SAU,2015,gdp_current_usd,693414400000.0
+Saudi Arabia,SAU,2016,gdp_current_usd,689279466666.667
+Saudi Arabia,SAU,2017,gdp_current_usd,741266133333.333
+Saudi Arabia,SAU,2018,gdp_current_usd,886564800000.0
+Saudi Arabia,SAU,2019,gdp_current_usd,888890133333.333
+Saudi Arabia,SAU,2020,gdp_current_usd,767951200000.0
+Saudi Arabia,SAU,2021,gdp_current_usd,982661066666.667
+Saudi Arabia,SAU,2022,gdp_current_usd,1239075200000.0
+Saudi Arabia,SAU,2023,gdp_current_usd,1218584800000.0
+Saudi Arabia,SAU,2024,gdp_current_usd,1254140800000.0
+Saudi Arabia,SAU,2025,gdp_current_usd,1276942933333.33
+Thailand,THA,2010,gdp_current_usd,341104766329.17
+Thailand,THA,2011,gdp_current_usd,370818739623.622
+Thailand,THA,2012,gdp_current_usd,397558325278.579
+Thailand,THA,2013,gdp_current_usd,420333654592.547
+Thailand,THA,2014,gdp_current_usd,407339040197.651
+Thailand,THA,2015,gdp_current_usd,401296238228.084
+Thailand,THA,2016,gdp_current_usd,413366349747.508
+Thailand,THA,2017,gdp_current_usd,456356813536.764
+Thailand,THA,2018,gdp_current_usd,506754208404.485
+Thailand,THA,2019,gdp_current_usd,543976691793.886
+Thailand,THA,2020,gdp_current_usd,500274927778.532
+Thailand,THA,2021,gdp_current_usd,506049783824.94
+Thailand,THA,2022,gdp_current_usd,495691837308.033
+Thailand,THA,2023,gdp_current_usd,517013369475.121
+Thailand,THA,2024,gdp_current_usd,529385520941.539
+Thailand,THA,2025,gdp_current_usd,577009981112.015
+Turkiye,TUR,2010,gdp_current_usd,782545664268.333
+Turkiye,TUR,2011,gdp_current_usd,844192507380.795
+Turkiye,TUR,2012,gdp_current_usd,885327622479.052
+Turkiye,TUR,2013,gdp_current_usd,962167643588.925
+Turkiye,TUR,2014,gdp_current_usd,942343431928.654
+Turkiye,TUR,2015,gdp_current_usd,865460050683.656
+Turkiye,TUR,2016,gdp_current_usd,870818016909.84
+Turkiye,TUR,2017,gdp_current_usd,863874522365.276
+Turkiye,TUR,2018,gdp_current_usd,788356985773.667
+Turkiye,TUR,2019,gdp_current_usd,775853144222.613
+Turkiye,TUR,2020,gdp_current_usd,733628247119.077
+Turkiye,TUR,2021,gdp_current_usd,839938668172.134
+Turkiye,TUR,2022,gdp_current_usd,926097476913.818
+Turkiye,TUR,2023,gdp_current_usd,1141242864657.45
+Turkiye,TUR,2024,gdp_current_usd,1359123768774.12
+Turkiye,TUR,2025,gdp_current_usd,1597293229287.0
+United States,USA,2010,gdp_current_usd,15048971000000.0
+United States,USA,2011,gdp_current_usd,15599732000000.0
+United States,USA,2012,gdp_current_usd,16253970000000.0
+United States,USA,2013,gdp_current_usd,16880683000000.0
+United States,USA,2014,gdp_current_usd,17608138000000.0
+United States,USA,2015,gdp_current_usd,18295019000000.0
+United States,USA,2016,gdp_current_usd,18804913000000.0
+United States,USA,2017,gdp_current_usd,19612102000000.0
+United States,USA,2018,gdp_current_usd,20656516000000.0
+United States,USA,2019,gdp_current_usd,21539982000000.0
+United States,USA,2020,gdp_current_usd,21375281000000.0
+United States,USA,2021,gdp_current_usd,23725645000000.0
+United States,USA,2022,gdp_current_usd,26054614000000.0
+United States,USA,2023,gdp_current_usd,27811517000000.0
+United States,USA,2024,gdp_current_usd,29298013000000.0
+United States,USA,2025,gdp_current_usd,30769700000000.0
+Viet Nam,VNM,2010,gdp_current_usd,147201173196.979
+Viet Nam,VNM,2011,gdp_current_usd,172595049183.925
+Viet Nam,VNM,2012,gdp_current_usd,195590661129.249
+Viet Nam,VNM,2013,gdp_current_usd,213708811665.34
+Viet Nam,VNM,2014,gdp_current_usd,233451469642.519
+Viet Nam,VNM,2015,gdp_current_usd,239258328381.741
+Viet Nam,VNM,2016,gdp_current_usd,257096001177.982
+Viet Nam,VNM,2017,gdp_current_usd,281353605986.903
+Viet Nam,VNM,2018,gdp_current_usd,310106478394.659
+Viet Nam,VNM,2019,gdp_current_usd,334365270496.667
+Viet Nam,VNM,2020,gdp_current_usd,346615738537.796
+Viet Nam,VNM,2021,gdp_current_usd,366474752771.009
+Viet Nam,VNM,2022,gdp_current_usd,413445230668.578
+Viet Nam,VNM,2023,gdp_current_usd,433805036898.465
+Viet Nam,VNM,2024,gdp_current_usd,476324572783.807
+Viet Nam,VNM,2025,gdp_current_usd,514697215165.065
+South Africa,ZAF,2010,gdp_current_usd,417363822801.713
+South Africa,ZAF,2011,gdp_current_usd,458199494830.834
+South Africa,ZAF,2012,gdp_current_usd,434400545085.811
+South Africa,ZAF,2013,gdp_current_usd,400886013595.573
+South Africa,ZAF,2014,gdp_current_usd,381198869776.106
+South Africa,ZAF,2015,gdp_current_usd,346709790458.563
+South Africa,ZAF,2016,gdp_current_usd,323585509674.481
+South Africa,ZAF,2017,gdp_current_usd,381448814653.456
+South Africa,ZAF,2018,gdp_current_usd,405260723892.517
+South Africa,ZAF,2019,gdp_current_usd,389330032224.269
+South Africa,ZAF,2020,gdp_current_usd,337974655408.055
+South Africa,ZAF,2021,gdp_current_usd,419986284375.368
+South Africa,ZAF,2022,gdp_current_usd,407596043067.885
+South Africa,ZAF,2023,gdp_current_usd,381440724491.232
+South Africa,ZAF,2024,gdp_current_usd,401144998373.585
+South Africa,ZAF,2025,gdp_current_usd,427184325997.307
+United Arab Emirates,ARE,2010,inflation,0.877983288285867
+United Arab Emirates,ARE,2011,inflation,0.87734659568512
+United Arab Emirates,ARE,2012,inflation,0.662268900269008
+United Arab Emirates,ARE,2013,inflation,1.1011183637571
+United Arab Emirates,ARE,2014,inflation,2.34626865671642
+United Arab Emirates,ARE,2015,inflation,4.06996608361593
+United Arab Emirates,ARE,2016,inflation,1.61748808904197
+United Arab Emirates,ARE,2017,inflation,1.96682557818842
+United Arab Emirates,ARE,2018,inflation,3.06863379251996
+United Arab Emirates,ARE,2019,inflation,-1.93108114782172
+United Arab Emirates,ARE,2020,inflation,-2.07940317940943
+United Arab Emirates,ARE,2021,inflation,0.179935336174431
+United Arab Emirates,ARE,2022,inflation,5.29122604376849
+United Arab Emirates,ARE,2023,inflation,1.62670837213248
+United Arab Emirates,ARE,2024,inflation,1.66336510224894
+United Arab Emirates,ARE,2025,inflation,1.250865245598
+Argentina,ARG,2010,inflation,
+Argentina,ARG,2011,inflation,
+Argentina,ARG,2012,inflation,
+Argentina,ARG,2013,inflation,
+Argentina,ARG,2014,inflation,
+Argentina,ARG,2015,inflation,
+Argentina,ARG,2016,inflation,
+Argentina,ARG,2017,inflation,
+Argentina,ARG,2018,inflation,34.2772237131003
+Argentina,ARG,2019,inflation,53.5483043492339
+Argentina,ARG,2020,inflation,42.0150947376509
+Argentina,ARG,2021,inflation,48.4093786255199
+Argentina,ARG,2022,inflation,72.430757531824
+Argentina,ARG,2023,inflation,133.488935594175
+Argentina,ARG,2024,inflation,219.883929014578
+Argentina,ARG,2025,inflation,
+Australia,AUS,2010,inflation,2.9183370211222
+Australia,AUS,2011,inflation,3.30384784681081
+Australia,AUS,2012,inflation,1.76278299052228
+Australia,AUS,2013,inflation,2.44988248109259
+Australia,AUS,2014,inflation,2.48792932080492
+Australia,AUS,2015,inflation,1.50836803138463
+Australia,AUS,2016,inflation,1.27699365720306
+Australia,AUS,2017,inflation,1.94864309065653
+Australia,AUS,2018,inflation,1.91140002818579
+Australia,AUS,2019,inflation,1.610770929127
+Australia,AUS,2020,inflation,0.846900734607273
+Australia,AUS,2021,inflation,2.86391284709318
+Australia,AUS,2022,inflation,6.59409658717841
+Australia,AUS,2023,inflation,5.59701792296707
+Australia,AUS,2024,inflation,3.16656665428797
+Australia,AUS,2025,inflation,2.87403791660173
+Bangladesh,BGD,2010,inflation,8.12667639169917
+Bangladesh,BGD,2011,inflation,11.3951651552399
+Bangladesh,BGD,2012,inflation,6.21750422069283
+Bangladesh,BGD,2013,inflation,7.53040640913172
+Bangladesh,BGD,2014,inflation,6.99163889220848
+Bangladesh,BGD,2015,inflation,6.19428022984983
+Bangladesh,BGD,2016,inflation,5.51352572692995
+Bangladesh,BGD,2017,inflation,5.70207015717238
+Bangladesh,BGD,2018,inflation,5.54362139486476
+Bangladesh,BGD,2019,inflation,5.59199639930629
+Bangladesh,BGD,2020,inflation,5.69107474746211
+Bangladesh,BGD,2021,inflation,5.54565430773473
+Bangladesh,BGD,2022,inflation,7.69695437176898
+Bangladesh,BGD,2023,inflation,9.8835030377921
+Bangladesh,BGD,2024,inflation,10.4657482763412
+Bangladesh,BGD,2025,inflation,8.7687628116114
+Brazil,BRA,2010,inflation,5.03872690108074
+Brazil,BRA,2011,inflation,6.6364496221309
+Brazil,BRA,2012,inflation,5.40349914036997
+Brazil,BRA,2013,inflation,6.204310666401
+Brazil,BRA,2014,inflation,6.32904015516138
+Brazil,BRA,2015,inflation,9.02990102416136
+Brazil,BRA,2016,inflation,8.73914352329393
+Brazil,BRA,2017,inflation,3.44637335032669
+Brazil,BRA,2018,inflation,3.66485028376728
+Brazil,BRA,2019,inflation,3.73297621216893
+Brazil,BRA,2020,inflation,3.21176803803376
+Brazil,BRA,2021,inflation,8.30165975585673
+Brazil,BRA,2022,inflation,9.28010608956872
+Brazil,BRA,2023,inflation,4.59356282283203
+Brazil,BRA,2024,inflation,4.36746407652336
+Brazil,BRA,2025,inflation,5.01675279604836
+Canada,CAN,2010,inflation,1.77687154092627
+Canada,CAN,2011,inflation,2.91213508872351
+Canada,CAN,2012,inflation,1.51567823124516
+Canada,CAN,2013,inflation,0.938291897815316
+Canada,CAN,2014,inflation,1.90663590717861
+Canada,CAN,2015,inflation,1.12524136094277
+Canada,CAN,2016,inflation,1.42875954701085
+Canada,CAN,2017,inflation,1.59688412852976
+Canada,CAN,2018,inflation,2.26822567248103
+Canada,CAN,2019,inflation,1.94926902411592
+Canada,CAN,2020,inflation,0.716999632307827
+Canada,CAN,2021,inflation,3.39519318527527
+Canada,CAN,2022,inflation,6.80280115341612
+Canada,CAN,2023,inflation,3.87900159788425
+Canada,CAN,2024,inflation,2.38158383281173
+Canada,CAN,2025,inflation,2.07232411149103
+China,CHN,2010,inflation,3.17532475269199
+China,CHN,2011,inflation,5.55389892257493
+China,CHN,2012,inflation,2.6195243264554
+China,CHN,2013,inflation,2.62105001748114
+China,CHN,2014,inflation,1.9216416278852
+China,CHN,2015,inflation,1.43702380935654
+China,CHN,2016,inflation,2.00000182191943
+China,CHN,2017,inflation,1.59313600071435
+China,CHN,2018,inflation,2.07479039965576
+China,CHN,2019,inflation,2.89923416358226
+China,CHN,2020,inflation,2.41942189457782
+China,CHN,2021,inflation,0.981015135544881
+China,CHN,2022,inflation,1.9735755573905
+China,CHN,2023,inflation,0.23483682889305
+China,CHN,2024,inflation,0.218128938439177
+China,CHN,2025,inflation,0.0595646916565402
+Germany,DEU,2010,inflation,1.1038103778926
+Germany,DEU,2011,inflation,2.07517283735874
+Germany,DEU,2012,inflation,2.00848884782956
+Germany,DEU,2013,inflation,1.50472330251876
+Germany,DEU,2014,inflation,0.906794000434245
+Germany,DEU,2015,inflation,0.514426137125456
+Germany,DEU,2016,inflation,0.491747008445174
+Germany,DEU,2017,inflation,1.50949485109628
+Germany,DEU,2018,inflation,1.73216879766941
+Germany,DEU,2019,inflation,1.44565976888253
+Germany,DEU,2020,inflation,0.144877925813981
+Germany,DEU,2021,inflation,3.06666666666673
+Germany,DEU,2022,inflation,6.87257438551096
+Germany,DEU,2023,inflation,5.94643667725823
+Germany,DEU,2024,inflation,2.2564981433876
+Germany,DEU,2025,inflation,2.17178770949721
+"Egypt, Arab Rep.",EGY,2010,inflation,11.2651882653185
+"Egypt, Arab Rep.",EGY,2011,inflation,10.0649259874818
+"Egypt, Arab Rep.",EGY,2012,inflation,7.11172943343082
+"Egypt, Arab Rep.",EGY,2013,inflation,9.4697198106492
+"Egypt, Arab Rep.",EGY,2014,inflation,10.0702154687481
+"Egypt, Arab Rep.",EGY,2015,inflation,10.370490343517
+"Egypt, Arab Rep.",EGY,2016,inflation,13.8136062148289
+"Egypt, Arab Rep.",EGY,2017,inflation,29.5066083940038
+"Egypt, Arab Rep.",EGY,2018,inflation,14.4014657807421
+"Egypt, Arab Rep.",EGY,2019,inflation,9.15279959324803
+"Egypt, Arab Rep.",EGY,2020,inflation,5.04493288977538
+"Egypt, Arab Rep.",EGY,2021,inflation,5.21404940513042
+"Egypt, Arab Rep.",EGY,2022,inflation,13.8956609775177
+"Egypt, Arab Rep.",EGY,2023,inflation,33.8847763115546
+"Egypt, Arab Rep.",EGY,2024,inflation,28.2705899322082
+"Egypt, Arab Rep.",EGY,2025,inflation,14.0735136645933
+Spain,ESP,2010,inflation,1.79982772602942
+Spain,ESP,2011,inflation,3.19609425018081
+Spain,ESP,2012,inflation,2.44595735030202
+Spain,ESP,2013,inflation,1.40871603132886
+Spain,ESP,2014,inflation,-0.150921217655048
+Spain,ESP,2015,inflation,-0.500327420149904
+Spain,ESP,2016,inflation,-0.202721903367454
+Spain,ESP,2017,inflation,1.95575728963107
+Spain,ESP,2018,inflation,1.67539821465287
+Spain,ESP,2019,inflation,0.699267137814226
+Spain,ESP,2020,inflation,-0.322564616861942
+Spain,ESP,2021,inflation,3.09304989531805
+Spain,ESP,2022,inflation,8.39041940748896
+Spain,ESP,2023,inflation,3.53247287667898
+Spain,ESP,2024,inflation,2.77406987275873
+Spain,ESP,2025,inflation,2.67326741144651
+Ethiopia,ETH,2010,inflation,8.14926402965082
+Ethiopia,ETH,2011,inflation,33.2499598823344
+Ethiopia,ETH,2012,inflation,23.600417677317
+Ethiopia,ETH,2013,inflation,7.46402192944517
+Ethiopia,ETH,2014,inflation,6.89001951597191
+Ethiopia,ETH,2015,inflation,9.56889955968623
+Ethiopia,ETH,2016,inflation,6.62813337230924
+Ethiopia,ETH,2017,inflation,10.6871150284238
+Ethiopia,ETH,2018,inflation,13.8330356586661
+Ethiopia,ETH,2019,inflation,15.8096321719344
+Ethiopia,ETH,2020,inflation,20.3563468559061
+Ethiopia,ETH,2021,inflation,26.8395221557722
+Ethiopia,ETH,2022,inflation,33.8898797100898
+Ethiopia,ETH,2023,inflation,30.2188278135278
+Ethiopia,ETH,2024,inflation,21.037746057771
+Ethiopia,ETH,2025,inflation,13.2296432836808
+France,FRA,2010,inflation,1.5331755858805
+France,FRA,2011,inflation,2.1080747456689
+France,FRA,2012,inflation,1.95512386272455
+France,FRA,2013,inflation,0.862729865377273
+France,FRA,2014,inflation,0.50773767900035
+France,FRA,2015,inflation,0.0403331518341644
+France,FRA,2016,inflation,0.184449775233288
+France,FRA,2017,inflation,1.02920611286052
+France,FRA,2018,inflation,1.85222067317272
+France,FRA,2019,inflation,1.1067657411029
+France,FRA,2020,inflation,0.477700847097022
+France,FRA,2021,inflation,1.64090620368408
+France,FRA,2022,inflation,5.22294079215231
+France,FRA,2023,inflation,4.88000215969119
+France,FRA,2024,inflation,1.99742599742599
+France,FRA,2025,inflation,0.943824761520197
+United Kingdom,GBR,2010,inflation,2.49265472467065
+United Kingdom,GBR,2011,inflation,3.8561124468282
+United Kingdom,GBR,2012,inflation,2.5732347965453
+United Kingdom,GBR,2013,inflation,2.29166666666659
+United Kingdom,GBR,2014,inflation,1.45112016293279
+United Kingdom,GBR,2015,inflation,0.36804684232536
+United Kingdom,GBR,2016,inflation,1.00841736811409
+United Kingdom,GBR,2017,inflation,2.55775577557747
+United Kingdom,GBR,2018,inflation,2.29283990345937
+United Kingdom,GBR,2019,inflation,1.73810460086512
+United Kingdom,GBR,2020,inflation,0.989486703772491
+United Kingdom,GBR,2021,inflation,2.51837109614213
+United Kingdom,GBR,2022,inflation,7.92204883147902
+United Kingdom,GBR,2023,inflation,6.79396706793962
+United Kingdom,GBR,2024,inflation,3.2715729463592
+United Kingdom,GBR,2025,inflation,3.88306881625999
+Indonesia,IDN,2010,inflation,5.13420639015885
+Indonesia,IDN,2011,inflation,5.35604849112582
+Indonesia,IDN,2012,inflation,4.2795142691943
+Indonesia,IDN,2013,inflation,6.41249457900391
+Indonesia,IDN,2014,inflation,6.39492882396559
+Indonesia,IDN,2015,inflation,6.36312061196646
+Indonesia,IDN,2016,inflation,3.52580452815451
+Indonesia,IDN,2017,inflation,3.80879857691948
+Indonesia,IDN,2018,inflation,3.19834755924996
+Indonesia,IDN,2019,inflation,3.0305846094166
+Indonesia,IDN,2020,inflation,1.91983527270792
+Indonesia,IDN,2021,inflation,1.56007882983334
+Indonesia,IDN,2022,inflation,4.20946463714784
+Indonesia,IDN,2023,inflation,3.66938654859761
+Indonesia,IDN,2024,inflation,2.18151273615188
+Indonesia,IDN,2025,inflation,1.91333443295079
+India,IND,2010,inflation,11.9893899204244
+India,IND,2011,inflation,8.9117933648336
+India,IND,2012,inflation,9.47899691419792
+India,IND,2013,inflation,10.0178784746104
+India,IND,2014,inflation,6.66565671867899
+India,IND,2015,inflation,4.90697344127249
+India,IND,2016,inflation,4.94821634062134
+India,IND,2017,inflation,3.32817337461304
+India,IND,2018,inflation,3.93882646691642
+India,IND,2019,inflation,3.72950573539123
+India,IND,2020,inflation,6.62343677628529
+India,IND,2021,inflation,5.13140747176363
+India,IND,2022,inflation,6.69903414079857
+India,IND,2023,inflation,5.64914318907925
+India,IND,2024,inflation,4.9530355097366
+India,IND,2025,inflation,2.39884954182294
+"Iran, Islamic Rep.",IRN,2010,inflation,10.0893629287979
+"Iran, Islamic Rep.",IRN,2011,inflation,26.2933856738608
+"Iran, Islamic Rep.",IRN,2012,inflation,27.2568127242908
+"Iran, Islamic Rep.",IRN,2013,inflation,36.6030355191029
+"Iran, Islamic Rep.",IRN,2014,inflation,16.6065532357448
+"Iran, Islamic Rep.",IRN,2015,inflation,12.4846815611533
+"Iran, Islamic Rep.",IRN,2016,inflation,7.24542548952978
+"Iran, Islamic Rep.",IRN,2017,inflation,8.04492437660277
+"Iran, Islamic Rep.",IRN,2018,inflation,18.0141183371874
+"Iran, Islamic Rep.",IRN,2019,inflation,39.9073455697783
+"Iran, Islamic Rep.",IRN,2020,inflation,30.5941390387295
+"Iran, Islamic Rep.",IRN,2021,inflation,43.3890162681514
+"Iran, Islamic Rep.",IRN,2022,inflation,43.4884641742178
+"Iran, Islamic Rep.",IRN,2023,inflation,44.5791857572797
+"Iran, Islamic Rep.",IRN,2024,inflation,32.4558714029169
+"Iran, Islamic Rep.",IRN,2025,inflation,42.1712244965444
+Italy,ITA,2010,inflation,1.52551524837656
+Italy,ITA,2011,inflation,2.7805745844426
+Italy,ITA,2012,inflation,3.04136112082258
+Italy,ITA,2013,inflation,1.21999478919838
+Italy,ITA,2014,inflation,0.241056627262265
+Italy,ITA,2015,inflation,0.0387880546123783
+Italy,ITA,2016,inflation,-0.0940663867932015
+Italy,ITA,2017,inflation,1.22652881401135
+Italy,ITA,2018,inflation,1.13748587578675
+Italy,ITA,2019,inflation,0.611249440506398
+Italy,ITA,2020,inflation,-0.137707259048216
+Italy,ITA,2021,inflation,1.87378306224529
+Italy,ITA,2022,inflation,8.20128981173605
+Italy,ITA,2023,inflation,5.62219292216457
+Italy,ITA,2024,inflation,0.982375111637719
+Italy,ITA,2025,inflation,1.5316735709312
+Japan,JPN,2010,inflation,-0.728243207517778
+Japan,JPN,2011,inflation,-0.27245561610124
+Japan,JPN,2012,inflation,-0.0440645104432601
+Japan,JPN,2013,inflation,0.335037912184741
+Japan,JPN,2014,inflation,2.75922671353253
+Japan,JPN,2015,inflation,0.795279630579839
+Japan,JPN,2016,inflation,-0.127258844489753
+Japan,JPN,2017,inflation,0.484199796126385
+Japan,JPN,2018,inflation,0.989094598021848
+Japan,JPN,2019,inflation,0.468776159383949
+Japan,JPN,2020,inflation,-0.024995834027731
+Japan,JPN,2021,inflation,-0.233352779398263
+Japan,JPN,2022,inflation,2.49770278172254
+Japan,JPN,2023,inflation,3.26813365933163
+Japan,JPN,2024,inflation,2.7385368163524
+Japan,JPN,2025,inflation,3.17253034260247
+Kenya,KEN,2010,inflation,3.96138889115385
+Kenya,KEN,2011,inflation,14.0224913014704
+Kenya,KEN,2012,inflation,9.37777003547598
+Kenya,KEN,2013,inflation,5.71749357037732
+Kenya,KEN,2014,inflation,6.87815499275948
+Kenya,KEN,2015,inflation,6.58215429284778
+Kenya,KEN,2016,inflation,6.29724953814624
+Kenya,KEN,2017,inflation,8.00564967709944
+Kenya,KEN,2018,inflation,4.68980646776329
+Kenya,KEN,2019,inflation,5.23963795764792
+Kenya,KEN,2020,inflation,5.40516207933392
+Kenya,KEN,2021,inflation,6.10793603659176
+Kenya,KEN,2022,inflation,7.65986268272223
+Kenya,KEN,2023,inflation,7.67139634029402
+Kenya,KEN,2024,inflation,4.48978854243447
+Kenya,KEN,2025,inflation,4.0693076061457
+Mexico,MEX,2010,inflation,4.15672722680173
+Mexico,MEX,2011,inflation,3.40737824605742
+Mexico,MEX,2012,inflation,4.11150981070289
+Mexico,MEX,2013,inflation,3.80639069747204
+Mexico,MEX,2014,inflation,4.01861608078678
+Mexico,MEX,2015,inflation,2.72064064964022
+Mexico,MEX,2016,inflation,2.8217078474766
+Mexico,MEX,2017,inflation,6.04145724018985
+Mexico,MEX,2018,inflation,4.8993501535655
+Mexico,MEX,2019,inflation,3.63596142127046
+Mexico,MEX,2020,inflation,3.39683415570006
+Mexico,MEX,2021,inflation,5.68920847683753
+Mexico,MEX,2022,inflation,7.89627619168549
+Mexico,MEX,2023,inflation,5.52796087314388
+Mexico,MEX,2024,inflation,4.72225588452931
+Mexico,MEX,2025,inflation,3.80957950037393
+Nigeria,NGA,2010,inflation,13.7400521363694
+Nigeria,NGA,2011,inflation,10.8261371880018
+Nigeria,NGA,2012,inflation,12.2242413020582
+Nigeria,NGA,2013,inflation,8.49551838265678
+Nigeria,NGA,2014,inflation,8.04741087967907
+Nigeria,NGA,2015,inflation,9.00943498007706
+Nigeria,NGA,2016,inflation,15.6968126387972
+Nigeria,NGA,2017,inflation,16.5022662139641
+Nigeria,NGA,2018,inflation,12.0951065173431
+Nigeria,NGA,2019,inflation,11.3964223378114
+Nigeria,NGA,2020,inflation,13.2460234276598
+Nigeria,NGA,2021,inflation,16.9528457221607
+Nigeria,NGA,2022,inflation,18.8471877843274
+Nigeria,NGA,2023,inflation,24.6595502031139
+Nigeria,NGA,2024,inflation,33.2416590552748
+Nigeria,NGA,2025,inflation,23.0101235833333
+Nepal,NPL,2010,inflation,9.32650410745395
+Nepal,NPL,2011,inflation,9.2270754612596
+Nepal,NPL,2012,inflation,9.45980980357124
+Nepal,NPL,2013,inflation,9.04016311917644
+Nepal,NPL,2014,inflation,8.36415469659562
+Nepal,NPL,2015,inflation,7.86890895590891
+Nepal,NPL,2016,inflation,8.7903433200464
+Nepal,NPL,2017,inflation,2.7770399830021
+Nepal,NPL,2018,inflation,4.40659410175714
+Nepal,NPL,2019,inflation,5.56616035243722
+Nepal,NPL,2020,inflation,5.05635826238499
+Nepal,NPL,2021,inflation,4.12676744440695
+Nepal,NPL,2022,inflation,7.6702057938028
+Nepal,NPL,2023,inflation,7.11587261530826
+Nepal,NPL,2024,inflation,4.68509654265769
+Nepal,NPL,2025,inflation,2.65334269811436
+Pakistan,PAK,2010,inflation,12.9388705634889
+Pakistan,PAK,2011,inflation,11.9160927116277
+Pakistan,PAK,2012,inflation,9.68235186055683
+Pakistan,PAK,2013,inflation,7.69215611899564
+Pakistan,PAK,2014,inflation,7.18938402847027
+Pakistan,PAK,2015,inflation,2.52932817254228
+Pakistan,PAK,2016,inflation,3.7651191635658
+Pakistan,PAK,2017,inflation,4.08537368032608
+Pakistan,PAK,2018,inflation,5.07805725868916
+Pakistan,PAK,2019,inflation,10.5780305672024
+Pakistan,PAK,2020,inflation,9.74011619320125
+Pakistan,PAK,2021,inflation,9.49641577285205
+Pakistan,PAK,2022,inflation,19.8738599646655
+Pakistan,PAK,2023,inflation,30.7681280657005
+Pakistan,PAK,2024,inflation,12.6325318530451
+Pakistan,PAK,2025,inflation,3.54555214890892
+Philippines,PHL,2010,inflation,3.7898363479759
+Philippines,PHL,2011,inflation,4.7184170471842
+Philippines,PHL,2012,inflation,3.02696391124796
+Philippines,PHL,2013,inflation,2.58268766141794
+Philippines,PHL,2014,inflation,3.59782343864211
+Philippines,PHL,2015,inflation,0.674192536845408
+Philippines,PHL,2016,inflation,1.25369880080981
+Philippines,PHL,2017,inflation,2.85318772590947
+Philippines,PHL,2018,inflation,5.30934661627706
+Philippines,PHL,2019,inflation,2.39206534422404
+Philippines,PHL,2020,inflation,2.3931623931624
+Philippines,PHL,2021,inflation,3.92718022100332
+Philippines,PHL,2022,inflation,5.82115811213954
+Philippines,PHL,2023,inflation,5.97802515541409
+Philippines,PHL,2024,inflation,3.21260487006347
+Philippines,PHL,2025,inflation,1.6587364525509
+Saudi Arabia,SAU,2010,inflation,5.33942009743968
+Saudi Arabia,SAU,2011,inflation,5.82621631903492
+Saudi Arabia,SAU,2012,inflation,2.86627149191122
+Saudi Arabia,SAU,2013,inflation,3.12180604247056
+Saudi Arabia,SAU,2014,inflation,1.83519833975362
+Saudi Arabia,SAU,2015,inflation,1.18395043440954
+Saudi Arabia,SAU,2016,inflation,2.91657616797142
+Saudi Arabia,SAU,2017,inflation,-0.859586773607416
+Saudi Arabia,SAU,2018,inflation,2.4733093049351
+Saudi Arabia,SAU,2019,inflation,-2.03668661515358
+Saudi Arabia,SAU,2020,inflation,3.18677098411784
+Saudi Arabia,SAU,2021,inflation,3.12995508227416
+Saudi Arabia,SAU,2022,inflation,2.5441644569453
+Saudi Arabia,SAU,2023,inflation,2.47391224946225
+Saudi Arabia,SAU,2024,inflation,1.50098521057891
+Saudi Arabia,SAU,2025,inflation,2.03559944812264
+Thailand,THA,2010,inflation,3.24758842443725
+Thailand,THA,2011,inflation,3.81191694558332
+Thailand,THA,2012,inflation,3.00948610403357
+Thailand,THA,2013,inflation,2.18617704418966
+Thailand,THA,2014,inflation,1.89455652481545
+Thailand,THA,2015,inflation,-0.898143410569433
+Thailand,THA,2016,inflation,0.186235191075453
+Thailand,THA,2017,inflation,0.664415139830892
+Thailand,THA,2018,inflation,1.06683487370757
+Thailand,THA,2019,inflation,0.705524801910316
+Thailand,THA,2020,inflation,-0.846087518861798
+Thailand,THA,2021,inflation,1.23104516549814
+Thailand,THA,2022,inflation,6.07589952842432
+Thailand,THA,2023,inflation,1.22908986612448
+Thailand,THA,2024,inflation,0.398333333333422
+Thailand,THA,2025,inflation,-0.133634356480206
+Turkiye,TUR,2010,inflation,8.56644062481412
+Turkiye,TUR,2011,inflation,6.4718820256722
+Turkiye,TUR,2012,inflation,8.89156955351783
+Turkiye,TUR,2013,inflation,7.49308913314732
+Turkiye,TUR,2014,inflation,8.8545718967802
+Turkiye,TUR,2015,inflation,7.67085521554052
+Turkiye,TUR,2016,inflation,7.7751335303658
+Turkiye,TUR,2017,inflation,11.1443085201022
+Turkiye,TUR,2018,inflation,16.3324781477783
+Turkiye,TUR,2019,inflation,15.176809642769
+Turkiye,TUR,2020,inflation,12.2789597724893
+Turkiye,TUR,2021,inflation,19.5964927532842
+Turkiye,TUR,2022,inflation,72.3088300496956
+Turkiye,TUR,2023,inflation,53.8594084019764
+Turkiye,TUR,2024,inflation,58.5064492168435
+Turkiye,TUR,2025,inflation,34.8811700293777
+United States,USA,2010,inflation,1.6400434423899
+United States,USA,2011,inflation,3.156841568622
+United States,USA,2012,inflation,2.06933726526066
+United States,USA,2013,inflation,1.46483265562716
+United States,USA,2014,inflation,1.62222297740817
+United States,USA,2015,inflation,0.11862713555245
+United States,USA,2016,inflation,1.26158320570535
+United States,USA,2017,inflation,2.13011000365961
+United States,USA,2018,inflation,2.44258329692816
+United States,USA,2019,inflation,1.8122100752602
+United States,USA,2020,inflation,1.23358439630629
+United States,USA,2021,inflation,4.69785886363742
+United States,USA,2022,inflation,8.00279982052121
+United States,USA,2023,inflation,4.11633838374487
+United States,USA,2024,inflation,2.94952520485207
+United States,USA,2025,inflation,
+Viet Nam,VNM,2010,inflation,9.20746648778412
+Viet Nam,VNM,2011,inflation,18.6777322770706
+Viet Nam,VNM,2012,inflation,9.09470339557192
+Viet Nam,VNM,2013,inflation,6.59267475899192
+Viet Nam,VNM,2014,inflation,4.08455446637624
+Viet Nam,VNM,2015,inflation,0.631200905175684
+Viet Nam,VNM,2016,inflation,2.66824816969082
+Viet Nam,VNM,2017,inflation,3.52025688811617
+Viet Nam,VNM,2018,inflation,3.53962805942641
+Viet Nam,VNM,2019,inflation,2.79582367452243
+Viet Nam,VNM,2020,inflation,3.22093436652514
+Viet Nam,VNM,2021,inflation,1.83471554810461
+Viet Nam,VNM,2022,inflation,3.15650749963111
+Viet Nam,VNM,2023,inflation,3.25289282667662
+Viet Nam,VNM,2024,inflation,3.62109273885843
+Viet Nam,VNM,2025,inflation,3.30999314219739
+South Africa,ZAF,2010,inflation,4.06749555950263
+South Africa,ZAF,2011,inflation,5.0008533879502
+South Africa,ZAF,2012,inflation,5.73797139141739
+South Africa,ZAF,2013,inflation,5.78016910069175
+South Africa,ZAF,2014,inflation,6.13282953059149
+South Africa,ZAF,2015,inflation,4.51869094892506
+South Africa,ZAF,2016,inflation,6.60290842394871
+South Africa,ZAF,2017,inflation,5.18618655524149
+South Africa,ZAF,2018,inflation,4.50987264867387
+South Africa,ZAF,2019,inflation,4.10285075461155
+South Africa,ZAF,2020,inflation,3.23238831615113
+South Africa,ZAF,2021,inflation,4.61874544887136
+South Africa,ZAF,2022,inflation,7.03987272546481
+South Africa,ZAF,2023,inflation,6.07524384579659
+South Africa,ZAF,2024,inflation,4.36115246518962
+South Africa,ZAF,2025,inflation,3.20550474112603
+United Arab Emirates,ARE,2010,population,6869838.0
+United Arab Emirates,ARE,2011,population,7104538.0
+United Arab Emirates,ARE,2012,population,7391448.0
+United Arab Emirates,ARE,2013,population,7693031.0
+United Arab Emirates,ARE,2014,population,8059440.0
+United Arab Emirates,ARE,2015,population,8505237.0
+United Arab Emirates,ARE,2016,population,8935095.0
+United Arab Emirates,ARE,2017,population,9223225.0
+United Arab Emirates,ARE,2018,population,9346701.0
+United Arab Emirates,ARE,2019,population,9445785.0
+United Arab Emirates,ARE,2020,population,9401038.0
+United Arab Emirates,ARE,2021,population,9575152.0
+United Arab Emirates,ARE,2022,population,10074977.0
+United Arab Emirates,ARE,2023,population,10483751.0
+United Arab Emirates,ARE,2024,population,10986400.0
+United Arab Emirates,ARE,2025,population,11513149.0
+Argentina,ARG,2010,population,41288694.0
+Argentina,ARG,2011,population,41730660.0
+Argentina,ARG,2012,population,42161721.0
+Argentina,ARG,2013,population,42582455.0
+Argentina,ARG,2014,population,43024071.0
+Argentina,ARG,2015,population,43477012.0
+Argentina,ARG,2016,population,43900313.0
+Argentina,ARG,2017,population,44288894.0
+Argentina,ARG,2018,population,44654882.0
+Argentina,ARG,2019,population,44973465.0
+Argentina,ARG,2020,population,45191965.0
+Argentina,ARG,2021,population,45312281.0
+Argentina,ARG,2022,population,45407904.0
+Argentina,ARG,2023,population,45538401.0
+Argentina,ARG,2024,population,45696159.0
+Argentina,ARG,2025,population,45851378.0
+Australia,AUS,2010,population,22031750.0
+Australia,AUS,2011,population,22340024.0
+Australia,AUS,2012,population,22733465.0
+Australia,AUS,2013,population,23128129.0
+Australia,AUS,2014,population,23475686.0
+Australia,AUS,2015,population,23815995.0
+Australia,AUS,2016,population,24190907.0
+Australia,AUS,2017,population,24592588.0
+Australia,AUS,2018,population,24963258.0
+Australia,AUS,2019,population,25334826.0
+Australia,AUS,2020,population,25649248.0
+Australia,AUS,2021,population,25685412.0
+Australia,AUS,2022,population,26018721.0
+Australia,AUS,2023,population,26659922.0
+Australia,AUS,2024,population,27194286.0
+Australia,AUS,2025,population,27614411.0
+Bangladesh,BGD,2010,population,152201981.0
+Bangladesh,BGD,2011,population,153591076.0
+Bangladesh,BGD,2012,population,155070101.0
+Bangladesh,BGD,2013,population,156532141.0
+Bangladesh,BGD,2014,population,157964929.0
+Bangladesh,BGD,2015,population,159383179.0
+Bangladesh,BGD,2016,population,160811932.0
+Bangladesh,BGD,2017,population,162186147.0
+Bangladesh,BGD,2018,population,163523103.0
+Bangladesh,BGD,2019,population,164913055.0
+Bangladesh,BGD,2020,population,166298024.0
+Bangladesh,BGD,2021,population,167658854.0
+Bangladesh,BGD,2022,population,169384897.0
+Bangladesh,BGD,2023,population,171466990.0
+Bangladesh,BGD,2024,population,173562364.0
+Bangladesh,BGD,2025,population,175686899.0
+Brazil,BRA,2010,population,193701929.0
+Brazil,BRA,2011,population,195284734.0
+Brazil,BRA,2012,population,196876111.0
+Brazil,BRA,2013,population,198478299.0
+Brazil,BRA,2014,population,200085127.0
+Brazil,BRA,2015,population,201675532.0
+Brazil,BRA,2016,population,203218114.0
+Brazil,BRA,2017,population,204703445.0
+Brazil,BRA,2018,population,206107261.0
+Brazil,BRA,2019,population,207455459.0
+Brazil,BRA,2020,population,208660842.0
+Brazil,BRA,2021,population,209550294.0
+Brazil,BRA,2022,population,210306415.0
+Brazil,BRA,2023,population,211140729.0
+Brazil,BRA,2024,population,211998573.0
+Brazil,BRA,2025,population,212812405.0
+Canada,CAN,2010,population,34005902.0
+Canada,CAN,2011,population,34339221.0
+Canada,CAN,2012,population,34713395.0
+Canada,CAN,2013,population,35080992.0
+Canada,CAN,2014,population,35434066.0
+Canada,CAN,2015,population,35704498.0
+Canada,CAN,2016,population,36110803.0
+Canada,CAN,2017,population,36545075.0
+Canada,CAN,2018,population,37072620.0
+Canada,CAN,2019,population,37618495.0
+Canada,CAN,2020,population,38028638.0
+Canada,CAN,2021,population,38239864.0
+Canada,CAN,2022,population,38950132.0
+Canada,CAN,2023,population,40049088.0
+Canada,CAN,2024,population,41262329.0
+Canada,CAN,2025,population,41651653.0
+China,CHN,2010,population,1337705000.0
+China,CHN,2011,population,1345035000.0
+China,CHN,2012,population,1354190000.0
+China,CHN,2013,population,1363240000.0
+China,CHN,2014,population,1371860000.0
+China,CHN,2015,population,1379860000.0
+China,CHN,2016,population,1387790000.0
+China,CHN,2017,population,1396215000.0
+China,CHN,2018,population,1402760000.0
+China,CHN,2019,population,1407745000.0
+China,CHN,2020,population,1411100000.0
+China,CHN,2021,population,1412360000.0
+China,CHN,2022,population,1412175000.0
+China,CHN,2023,population,1410710000.0
+China,CHN,2024,population,1408975000.0
+China,CHN,2025,population,1406585000.0
+Germany,DEU,2010,population,81776930.0
+Germany,DEU,2011,population,80274983.0
+Germany,DEU,2012,population,80425823.0
+Germany,DEU,2013,population,80645605.0
+Germany,DEU,2014,population,80982500.0
+Germany,DEU,2015,population,81686611.0
+Germany,DEU,2016,population,82348669.0
+Germany,DEU,2017,population,82657002.0
+Germany,DEU,2018,population,82905782.0
+Germany,DEU,2019,population,83092962.0
+Germany,DEU,2020,population,83160871.0
+Germany,DEU,2021,population,83196078.0
+Germany,DEU,2022,population,83177813.0
+Germany,DEU,2023,population,83287273.0
+Germany,DEU,2024,population,83516593.0
+Germany,DEU,2025,population,83491249.0
+"Egypt, Arab Rep.",EGY,2010,population,89196072.0
+"Egypt, Arab Rep.",EGY,2011,population,91093059.0
+"Egypt, Arab Rep.",EGY,2012,population,93161001.0
+"Egypt, Arab Rep.",EGY,2013,population,95333553.0
+"Egypt, Arab Rep.",EGY,2014,population,97528654.0
+"Egypt, Arab Rep.",EGY,2015,population,99597342.0
+"Egypt, Arab Rep.",EGY,2016,population,101644589.0
+"Egypt, Arab Rep.",EGY,2017,population,103696057.0
+"Egypt, Arab Rep.",EGY,2018,population,105682094.0
+"Egypt, Arab Rep.",EGY,2019,population,107553158.0
+"Egypt, Arab Rep.",EGY,2020,population,109315124.0
+"Egypt, Arab Rep.",EGY,2021,population,110957008.0
+"Egypt, Arab Rep.",EGY,2022,population,112618250.0
+"Egypt, Arab Rep.",EGY,2023,population,114535772.0
+"Egypt, Arab Rep.",EGY,2024,population,116538258.0
+"Egypt, Arab Rep.",EGY,2025,population,118365995.0
+Spain,ESP,2010,population,46576897.0
+Spain,ESP,2011,population,46742697.0
+Spain,ESP,2012,population,46773055.0
+Spain,ESP,2013,population,46604197.0
+Spain,ESP,2014,population,46460733.0
+Spain,ESP,2015,population,46422303.0
+Spain,ESP,2016,population,46458139.0
+Spain,ESP,2017,population,46571232.0
+Spain,ESP,2018,population,46782011.0
+Spain,ESP,2019,population,47118501.0
+Spain,ESP,2020,population,47359424.0
+Spain,ESP,2021,population,47443821.0
+Spain,ESP,2022,population,47786102.0
+Spain,ESP,2023,population,48352528.0
+Spain,ESP,2024,population,48848840.0
+Spain,ESP,2025,population,49355143.0
+Ethiopia,ETH,2010,population,90538514.0
+Ethiopia,ETH,2011,population,93149970.0
+Ethiopia,ETH,2012,population,95798767.0
+Ethiopia,ETH,2013,population,98438751.0
+Ethiopia,ETH,2014,population,101115610.0
+Ethiopia,ETH,2015,population,103867135.0
+Ethiopia,ETH,2016,population,106718162.0
+Ethiopia,ETH,2017,population,109666481.0
+Ethiopia,ETH,2018,population,112664152.0
+Ethiopia,ETH,2019,population,115737383.0
+Ethiopia,ETH,2020,population,118917671.0
+Ethiopia,ETH,2021,population,122138588.0
+Ethiopia,ETH,2022,population,125384287.0
+Ethiopia,ETH,2023,population,128691692.0
+Ethiopia,ETH,2024,population,132059767.0
+Ethiopia,ETH,2025,population,135472051.0
+France,FRA,2010,population,65026211.0
+France,FRA,2011,population,65340830.0
+France,FRA,2012,population,65657659.0
+France,FRA,2013,population,65997932.0
+France,FRA,2014,population,66312067.0
+France,FRA,2015,population,66548272.0
+France,FRA,2016,population,66724104.0
+France,FRA,2017,population,66918020.0
+France,FRA,2018,population,67158348.0
+France,FRA,2019,population,67382061.0
+France,FRA,2020,population,67601110.0
+France,FRA,2021,population,67842811.0
+France,FRA,2022,population,68184457.0
+France,FRA,2023,population,68372286.0
+France,FRA,2024,population,68551653.0
+France,FRA,2025,population,68720337.0
+United Kingdom,GBR,2010,population,62766365.0
+United Kingdom,GBR,2011,population,63258810.0
+United Kingdom,GBR,2012,population,63711000.0
+United Kingdom,GBR,2013,population,64138000.0
+United Kingdom,GBR,2014,population,64619000.0
+United Kingdom,GBR,2015,population,65087000.0
+United Kingdom,GBR,2016,population,65606000.0
+United Kingdom,GBR,2017,population,65964000.0
+United Kingdom,GBR,2018,population,66287000.0
+United Kingdom,GBR,2019,population,66628000.0
+United Kingdom,GBR,2020,population,66740000.0
+United Kingdom,GBR,2021,population,66978000.0
+United Kingdom,GBR,2022,population,67636000.0
+United Kingdom,GBR,2023,population,68526000.0
+United Kingdom,GBR,2024,population,69281000.0
+United Kingdom,GBR,2025,population,69487000.0
+Indonesia,IDN,2010,population,246305322.0
+Indonesia,IDN,2011,population,249470032.0
+Indonesia,IDN,2012,population,252698525.0
+Indonesia,IDN,2013,population,255852467.0
+Indonesia,IDN,2014,population,258877399.0
+Indonesia,IDN,2015,population,261799249.0
+Indonesia,IDN,2016,population,264627418.0
+Indonesia,IDN,2017,population,267346658.0
+Indonesia,IDN,2018,population,269951846.0
+Indonesia,IDN,2019,population,272489381.0
+Indonesia,IDN,2020,population,274814866.0
+Indonesia,IDN,2021,population,276758053.0
+Indonesia,IDN,2022,population,278830529.0
+Indonesia,IDN,2023,population,281190067.0
+Indonesia,IDN,2024,population,283487931.0
+Indonesia,IDN,2025,population,285721236.0
+India,IND,2010,population,1243481564.0
+India,IND,2011,population,1261224954.0
+India,IND,2012,population,1278674502.0
+India,IND,2013,population,1295829511.0
+India,IND,2014,population,1312277191.0
+India,IND,2015,population,1328024498.0
+India,IND,2016,population,1343944296.0
+India,IND,2017,population,1359657400.0
+India,IND,2018,population,1374659064.0
+India,IND,2019,population,1389030312.0
+India,IND,2020,population,1402617695.0
+India,IND,2021,population,1414203896.0
+India,IND,2022,population,1425423212.0
+India,IND,2023,population,1438069596.0
+India,IND,2024,population,1450935791.0
+India,IND,2025,population,1463865525.0
+"Iran, Islamic Rep.",IRN,2010,population,77420842.0
+"Iran, Islamic Rep.",IRN,2011,population,78383598.0
+"Iran, Islamic Rep.",IRN,2012,population,79370580.0
+"Iran, Islamic Rep.",IRN,2013,population,80414686.0
+"Iran, Islamic Rep.",IRN,2014,population,81502045.0
+"Iran, Islamic Rep.",IRN,2015,population,82619362.0
+"Iran, Islamic Rep.",IRN,2016,population,83812228.0
+"Iran, Islamic Rep.",IRN,2017,population,85026754.0
+"Iran, Islamic Rep.",IRN,2018,population,86117998.0
+"Iran, Islamic Rep.",IRN,2019,population,87051648.0
+"Iran, Islamic Rep.",IRN,2020,population,87723443.0
+"Iran, Islamic Rep.",IRN,2021,population,88455488.0
+"Iran, Islamic Rep.",IRN,2022,population,89524246.0
+"Iran, Islamic Rep.",IRN,2023,population,90608707.0
+"Iran, Islamic Rep.",IRN,2024,population,91567738.0
+"Iran, Islamic Rep.",IRN,2025,population,92417681.0
+Italy,ITA,2010,population,59819407.0
+Italy,ITA,2011,population,60026841.0
+Italy,ITA,2012,population,60191247.0
+Italy,ITA,2013,population,60311613.0
+Italy,ITA,2014,population,60320707.0
+Italy,ITA,2015,population,60229605.0
+Italy,ITA,2016,population,60115223.0
+Italy,ITA,2017,population,60002252.0
+Italy,ITA,2018,population,59877221.0
+Italy,ITA,2019,population,59729081.0
+Italy,ITA,2020,population,59438851.0
+Italy,ITA,2021,population,59133173.0
+Italy,ITA,2022,population,59013667.0
+Italy,ITA,2023,population,58984216.0
+Italy,ITA,2024,population,58952704.0
+Italy,ITA,2025,population,58915656.0
+Japan,JPN,2010,population,128070000.0
+Japan,JPN,2011,population,127833000.0
+Japan,JPN,2012,population,127629000.0
+Japan,JPN,2013,population,127445000.0
+Japan,JPN,2014,population,127276000.0
+Japan,JPN,2015,population,127141000.0
+Japan,JPN,2016,population,127076000.0
+Japan,JPN,2017,population,126972000.0
+Japan,JPN,2018,population,126811000.0
+Japan,JPN,2019,population,126633000.0
+Japan,JPN,2020,population,126261000.0
+Japan,JPN,2021,population,125681593.0
+Japan,JPN,2022,population,125124989.0
+Japan,JPN,2023,population,124516650.0
+Japan,JPN,2024,population,123975371.0
+Japan,JPN,2025,population,123366734.0
+Kenya,KEN,2010,population,41598567.0
+Kenya,KEN,2011,population,42758461.0
+Kenya,KEN,2012,population,43888303.0
+Kenya,KEN,2013,population,44986791.0
+Kenya,KEN,2014,population,46051440.0
+Kenya,KEN,2015,population,47088526.0
+Kenya,KEN,2016,population,48139687.0
+Kenya,KEN,2017,population,49197766.0
+Kenya,KEN,2018,population,50207107.0
+Kenya,KEN,2019,population,51202827.0
+Kenya,KEN,2020,population,52217334.0
+Kenya,KEN,2021,population,53219166.0
+Kenya,KEN,2022,population,54252461.0
+Kenya,KEN,2023,population,55339003.0
+Kenya,KEN,2024,population,56432944.0
+Kenya,KEN,2025,population,57532493.0
+Mexico,MEX,2010,population,113623895.0
+Mexico,MEX,2011,population,115243504.0
+Mexico,MEX,2012,population,116818208.0
+Mexico,MEX,2013,population,118343573.0
+Mexico,MEX,2014,population,119784261.0
+Mexico,MEX,2015,population,121072306.0
+Mexico,MEX,2016,population,122251351.0
+Mexico,MEX,2017,population,123400057.0
+Mexico,MEX,2018,population,124573711.0
+Mexico,MEX,2019,population,125762982.0
+Mexico,MEX,2020,population,126799054.0
+Mexico,MEX,2021,population,127648148.0
+Mexico,MEX,2022,population,128613117.0
+Mexico,MEX,2023,population,129739759.0
+Mexico,MEX,2024,population,130861007.0
+Mexico,MEX,2025,population,131946900.0
+Nigeria,NGA,2010,population,166642886.0
+Nigeria,NGA,2011,population,171379598.0
+Nigeria,NGA,2012,population,176200625.0
+Nigeria,NGA,2013,population,181049443.0
+Nigeria,NGA,2014,population,185896915.0
+Nigeria,NGA,2015,population,190671878.0
+Nigeria,NGA,2016,population,195443700.0
+Nigeria,NGA,2017,population,200254579.0
+Nigeria,NGA,2018,population,204938755.0
+Nigeria,NGA,2019,population,209485641.0
+Nigeria,NGA,2020,population,213996181.0
+Nigeria,NGA,2021,population,218529286.0
+Nigeria,NGA,2022,population,223150896.0
+Nigeria,NGA,2023,population,227882945.0
+Nigeria,NGA,2024,population,232679478.0
+Nigeria,NGA,2025,population,237527782.0
+Nepal,NPL,2010,population,27341952.0
+Nepal,NPL,2011,population,27464494.0
+Nepal,NPL,2012,population,27534915.0
+Nepal,NPL,2013,population,27589996.0
+Nepal,NPL,2014,population,27672370.0
+Nepal,NPL,2015,population,27823629.0
+Nepal,NPL,2016,population,27955462.0
+Nepal,NPL,2017,population,28011258.0
+Nepal,NPL,2018,population,28079689.0
+Nepal,NPL,2019,population,28414064.0
+Nepal,NPL,2020,population,28966574.0
+Nepal,NPL,2021,population,29475010.0
+Nepal,NPL,2022,population,29715436.0
+Nepal,NPL,2023,population,29694614.0
+Nepal,NPL,2024,population,29651054.0
+Nepal,NPL,2025,population,29618118.0
+Pakistan,PAK,2010,population,199239047.0
+Pakistan,PAK,2011,population,203746065.0
+Pakistan,PAK,2012,population,207667125.0
+Pakistan,PAK,2013,population,211073978.0
+Pakistan,PAK,2014,population,214264647.0
+Pakistan,PAK,2015,population,217290883.0
+Pakistan,PAK,2016,population,220138869.0
+Pakistan,PAK,2017,population,223273967.0
+Pakistan,PAK,2018,population,226928892.0
+Pakistan,PAK,2019,population,230800899.0
+Pakistan,PAK,2020,population,235001746.0
+Pakistan,PAK,2021,population,239477801.0
+Pakistan,PAK,2022,population,243700667.0
+Pakistan,PAK,2023,population,247504495.0
+Pakistan,PAK,2024,population,251269164.0
+Pakistan,PAK,2025,population,255219554.0
+Philippines,PHL,2010,population,96337125.0
+Philippines,PHL,2011,population,98248614.0
+Philippines,PHL,2012,population,100175512.0
+Philippines,PHL,2013,population,102076336.0
+Philippines,PHL,2014,population,103767130.0
+Philippines,PHL,2015,population,105312992.0
+Philippines,PHL,2016,population,106735719.0
+Philippines,PHL,2017,population,108119693.0
+Philippines,PHL,2018,population,109465287.0
+Philippines,PHL,2019,population,110804683.0
+Philippines,PHL,2020,population,112081264.0
+Philippines,PHL,2021,population,113100950.0
+Philippines,PHL,2022,population,113964338.0
+Philippines,PHL,2023,population,114891199.0
+Philippines,PHL,2024,population,115843670.0
+Philippines,PHL,2025,population,116786962.0
+Saudi Arabia,SAU,2010,population,23978487.0
+Saudi Arabia,SAU,2011,population,25091867.0
+Saudi Arabia,SAU,2012,population,26168861.0
+Saudi Arabia,SAU,2013,population,27624004.0
+Saudi Arabia,SAU,2014,population,28309273.0
+Saudi Arabia,SAU,2015,population,29816382.0
+Saudi Arabia,SAU,2016,population,30954198.0
+Saudi Arabia,SAU,2017,population,30977355.0
+Saudi Arabia,SAU,2018,population,30196281.0
+Saudi Arabia,SAU,2019,population,30063799.0
+Saudi Arabia,SAU,2020,population,31552510.0
+Saudi Arabia,SAU,2021,population,30784383.0
+Saudi Arabia,SAU,2022,population,32175224.0
+Saudi Arabia,SAU,2023,population,33702731.0
+Saudi Arabia,SAU,2024,population,35300280.0
+Saudi Arabia,SAU,2025,population,36973555.0
+Thailand,THA,2010,population,68579447.0
+Thailand,THA,2011,population,69007208.0
+Thailand,THA,2012,population,69436098.0
+Thailand,THA,2013,population,69845114.0
+Thailand,THA,2014,population,70216367.0
+Thailand,THA,2015,population,70540795.0
+Thailand,THA,2016,population,70859841.0
+Thailand,THA,2017,population,71160187.0
+Thailand,THA,2018,population,71376079.0
+Thailand,THA,2019,population,71522271.0
+Thailand,THA,2020,population,71641484.0
+Thailand,THA,2021,population,71727332.0
+Thailand,THA,2022,population,71735329.0
+Thailand,THA,2023,population,71702435.0
+Thailand,THA,2024,population,71668011.0
+Thailand,THA,2025,population,71619863.0
+Turkiye,TUR,2010,population,73142150.0
+Turkiye,TUR,2011,population,74223629.0
+Turkiye,TUR,2012,population,75175827.0
+Turkiye,TUR,2013,population,76147624.0
+Turkiye,TUR,2014,population,77181884.0
+Turkiye,TUR,2015,population,78218479.0
+Turkiye,TUR,2016,population,79277962.0
+Turkiye,TUR,2017,population,80312698.0
+Turkiye,TUR,2018,population,81407204.0
+Turkiye,TUR,2019,population,82579440.0
+Turkiye,TUR,2020,population,83384680.0
+Turkiye,TUR,2021,population,84147318.0
+Turkiye,TUR,2022,population,84979913.0
+Turkiye,TUR,2023,population,85325965.0
+Turkiye,TUR,2024,population,85518661.0
+Turkiye,TUR,2025,population,85878556.0
+United States,USA,2010,population,309378227.0
+United States,USA,2011,population,311839461.0
+United States,USA,2012,population,314339099.0
+United States,USA,2013,population,316726282.0
+United States,USA,2014,population,319257560.0
+United States,USA,2015,population,321815121.0
+United States,USA,2016,population,324353340.0
+United States,USA,2017,population,326608609.0
+United States,USA,2018,population,328529577.0
+United States,USA,2019,population,330226227.0
+United States,USA,2020,population,331578104.0
+United States,USA,2021,population,332100166.0
+United States,USA,2022,population,333996304.0
+United States,USA,2023,population,336755052.0
+United States,USA,2024,population,340003797.0
+United States,USA,2025,population,341784857.0
+Viet Nam,VNM,2010,population,87455152.0
+Viet Nam,VNM,2011,population,88468314.0
+Viet Nam,VNM,2012,population,89510356.0
+Viet Nam,VNM,2013,population,90573104.0
+Viet Nam,VNM,2014,population,91679578.0
+Viet Nam,VNM,2015,population,92823254.0
+Viet Nam,VNM,2016,population,94000117.0
+Viet Nam,VNM,2017,population,95176977.0
+Viet Nam,VNM,2018,population,96237319.0
+Viet Nam,VNM,2019,population,97173776.0
+Viet Nam,VNM,2020,population,98079191.0
+Viet Nam,VNM,2021,population,98935098.0
+Viet Nam,VNM,2022,population,99680655.0
+Viet Nam,VNM,2023,population,100352192.0
+Viet Nam,VNM,2024,population,100987686.0
+Viet Nam,VNM,2025,population,101598527.0
+South Africa,ZAF,2010,population,52344051.0
+South Africa,ZAF,2011,population,52995205.0
+South Africa,ZAF,2012,population,53782567.0
+South Africa,ZAF,2013,population,54678791.0
+South Africa,ZAF,2014,population,55594838.0
+South Africa,ZAF,2015,population,56723537.0
+South Africa,ZAF,2016,population,57259551.0
+South Africa,ZAF,2017,population,57635162.0
+South Africa,ZAF,2018,population,58613001.0
+South Africa,ZAF,2019,population,59587885.0
+South Africa,ZAF,2020,population,60562381.0
+South Africa,ZAF,2021,population,61502603.0
+South Africa,ZAF,2022,population,62378410.0
+South Africa,ZAF,2023,population,63212384.0
+South Africa,ZAF,2024,population,64007187.0
+South Africa,ZAF,2025,population,64747319.0

@@ -1,0 +1,95 @@
+File,Rows,Columns,Column,Data_Type,Missing_Values
+food/faostat_crop_production_2010_2024.csv,6300,16,Country,string,0
+food/faostat_crop_production_2010_2024.csv,6300,16,Country_M49,Int64,0
+food/faostat_crop_production_2010_2024.csv,6300,16,Year,Int64,0
+food/faostat_crop_production_2010_2024.csv,6300,16,Crop,string,0
+food/faostat_crop_production_2010_2024.csv,6300,16,Original_Crop_Name,string,0
+food/faostat_crop_production_2010_2024.csv,6300,16,Crop_Code,Int64,0
+food/faostat_crop_production_2010_2024.csv,6300,16,Indicator,string,0
+food/faostat_crop_production_2010_2024.csv,6300,16,Indicator_Code,Int64,0
+food/faostat_crop_production_2010_2024.csv,6300,16,Value,Float64,931
+food/faostat_crop_production_2010_2024.csv,6300,16,Unit,string,885
+food/faostat_crop_production_2010_2024.csv,6300,16,Flag,string,885
+food/faostat_crop_production_2010_2024.csv,6300,16,Flag_Description,string,885
+food/faostat_crop_production_2010_2024.csv,6300,16,Domain Code,string,0
+food/faostat_crop_production_2010_2024.csv,6300,16,Domain,string,0
+food/faostat_crop_production_2010_2024.csv,6300,16,Year Code,Int64,0
+food/faostat_crop_production_2010_2024.csv,6300,16,Note,Int64,6300
+energy/ember_electricity_2010_2025.csv,7492,24,Country,string,0
+energy/ember_electricity_2010_2025.csv,7492,24,Country_ISO3,string,0
+energy/ember_electricity_2010_2025.csv,7492,24,Year,Int64,0
+energy/ember_electricity_2010_2025.csv,7492,24,Area_Type,string,0
+energy/ember_electricity_2010_2025.csv,7492,24,Electricity_Source,string,0
+energy/ember_electricity_2010_2025.csv,7492,24,Is_Aggregated_Source,boolean,0
+energy/ember_electricity_2010_2025.csv,7492,24,Generation_TWh,Float64,0
+energy/ember_electricity_2010_2025.csv,7492,24,Generation_YoY_TWh,Float64,1
+energy/ember_electricity_2010_2025.csv,7492,24,Generation_YoY_Percent,Float64,675
+energy/ember_electricity_2010_2025.csv,7492,24,Generation_Share_Percent,Float64,0
+energy/ember_electricity_2010_2025.csv,7492,24,Generation_Share_YoY_Points,Float64,1
+energy/ember_electricity_2010_2025.csv,7492,24,Capacity_GW,Float64,1182
+energy/ember_electricity_2010_2025.csv,7492,24,Emissions_MtCO2e,Float64,463
+energy/ember_electricity_2010_2025.csv,7492,24,Emissions_YoY_MtCO2e,Float64,464
+energy/ember_electricity_2010_2025.csv,7492,24,Emissions_YoY_Percent,Float64,1665
+energy/ember_electricity_2010_2025.csv,7492,24,Emissions_Share_Percent,Float64,463
+energy/ember_electricity_2010_2025.csv,7492,24,Emissions_Intensity_gCO2e_kWh,Float64,1115
+energy/ember_electricity_2010_2025.csv,7492,24,Continent,string,0
+energy/ember_electricity_2010_2025.csv,7492,24,Ember region,string,0
+energy/ember_electricity_2010_2025.csv,7492,24,EU member,boolean,0
+energy/ember_electricity_2010_2025.csv,7492,24,OECD member,boolean,0
+energy/ember_electricity_2010_2025.csv,7492,24,G20 member,boolean,0
+energy/ember_electricity_2010_2025.csv,7492,24,G7 member,boolean,0
+energy/ember_electricity_2010_2025.csv,7492,24,ASEAN member,boolean,0
+water/water_stress_2010_2025.csv,480,4,country_name,string,0
+water/water_stress_2010_2025.csv,480,4,iso3,string,0
+water/water_stress_2010_2025.csv,480,4,year,Int64,0
+water/water_stress_2010_2025.csv,480,4,water_stress,Float64,90
+climate/average_precipitation_2010_2025.csv,480,4,country_name,string,0
+climate/average_precipitation_2010_2025.csv,480,4,iso3,string,0
+climate/average_precipitation_2010_2025.csv,480,4,year,Int64,0
+climate/average_precipitation_2010_2025.csv,480,4,average_precipitation,Float64,90
+economy/gdp_current_usd_2010_2025.csv,480,4,country_name,string,0
+economy/gdp_current_usd_2010_2025.csv,480,4,iso3,string,0
+economy/gdp_current_usd_2010_2025.csv,480,4,year,Int64,0
+economy/gdp_current_usd_2010_2025.csv,480,4,gdp_current_usd,Float64,1
+economy/inflation_2010_2025.csv,480,4,country_name,string,0
+economy/inflation_2010_2025.csv,480,4,iso3,string,0
+economy/inflation_2010_2025.csv,480,4,year,Int64,0
+economy/inflation_2010_2025.csv,480,4,inflation,Float64,10
+economy/population_2010_2025.csv,480,4,country_name,string,0
+economy/population_2010_2025.csv,480,4,iso3,string,0
+economy/population_2010_2025.csv,480,4,year,Int64,0
+economy/population_2010_2025.csv,480,4,population,Int64,0
+world_bank_country_year_2010_2025.csv,480,8,Country,string,0
+world_bank_country_year_2010_2025.csv,480,8,ISO3,string,0
+world_bank_country_year_2010_2025.csv,480,8,Year,Int64,0
+world_bank_country_year_2010_2025.csv,480,8,water_stress,Float64,90
+world_bank_country_year_2010_2025.csv,480,8,average_precipitation,Float64,90
+world_bank_country_year_2010_2025.csv,480,8,gdp_current_usd,Float64,1
+world_bank_country_year_2010_2025.csv,480,8,inflation,Float64,10
+world_bank_country_year_2010_2025.csv,480,8,population,Int64,0
+world_bank_long_2010_2025.csv,2400,5,Country,string,0
+world_bank_long_2010_2025.csv,2400,5,ISO3,string,0
+world_bank_long_2010_2025.csv,2400,5,Year,Int64,0
+world_bank_long_2010_2025.csv,2400,5,Indicator,string,0
+world_bank_long_2010_2025.csv,2400,5,Value,Float64,191
+trade/Fact_Trade.csv,6075,21,Country_ISO3,string,0
+trade/Fact_Trade.csv,6075,21,Year,Int64,0
+trade/Fact_Trade.csv,6075,21,Commodity_Code,Int64,0
+trade/Fact_Trade.csv,6075,21,Commodity,string,0
+trade/Fact_Trade.csv,6075,21,Flow_Code,string,0
+trade/Fact_Trade.csv,6075,21,Flow,string,0
+trade/Fact_Trade.csv,6075,21,Classification_Code,string,0
+trade/Fact_Trade.csv,6075,21,Trade_Value_USD,Float64,0
+trade/Fact_Trade.csv,6075,21,FOB_Value_USD,Float64,1984
+trade/Fact_Trade.csv,6075,21,CIF_Value_USD,Float64,2853
+trade/Fact_Trade.csv,6075,21,Quantity,Float64,168
+trade/Fact_Trade.csv,6075,21,Quantity_Unit_Code,Int64,0
+trade/Fact_Trade.csv,6075,21,Quantity_Unit,Int64,6075
+trade/Fact_Trade.csv,6075,21,Net_Weight_KG,Float64,811
+trade/Fact_Trade.csv,6075,21,Gross_Weight_KG,Float64,2297
+trade/Fact_Trade.csv,6075,21,Is_Original_Classification,boolean,0
+trade/Fact_Trade.csv,6075,21,Is_Reported,boolean,0
+trade/Fact_Trade.csv,6075,21,Is_Aggregate,boolean,0
+trade/Fact_Trade.csv,6075,21,Is_Quantity_Estimated,boolean,0
+trade/Fact_Trade.csv,6075,21,Is_Net_Weight_Estimated,boolean,0
+trade/Fact_Trade.csv,6075,21,Is_Gross_Weight_Estimated,boolean,0

@@ -1,0 +1,6 @@
+metric,n_high_critical_countries,median_high_critical,n_lower_stress_countries,median_lower_stress,mann_whitney_u,p_value,caveat
+Food_Wheat_Yield,6,3359.653846153846,17,3011.623076923077,60.0,0.5617006944238065,Observational cross-country comparison (2010-2022 means); non-causal.
+Food_Rice_Yield,6,3747.334615384615,17,5166.707692307692,32.0,0.20109562443658552,Observational cross-country comparison (2010-2022 means); non-causal.
+Energy_Total_Intensity_gCO2e_kWh,7,657.3570769230769,22,462.0321923076923,129.0,0.006410897115544792,Observational cross-country comparison (2010-2022 means); non-causal.
+Energy_Renewable_Share_Percent,7,5.531538461538461,22,25.22623076923077,19.0,0.001892643421878804,Observational cross-country comparison (2010-2022 means); non-causal.
+GDP_Per_Capita_USD,7,5561.491728747118,23,10271.500942587581,64.0,0.4414333431574811,Observational cross-country comparison (2010-2022 means); non-causal.

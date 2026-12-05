@@ -1,0 +1,4 @@
+split,year_to_predict_min,year_to_predict_max,rows,countries
+train,2012,2018,203,29
+validation,2019,2021,87,29
+test,2022,2025,115,29

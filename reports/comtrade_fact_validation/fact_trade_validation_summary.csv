@@ -1,0 +1,2 @@
+Input_Records,Fact_Trade_Records,Countries,First_Year,Last_Year,Commodities,Trade_Flows,HS_Classifications,Unique_Grain_Keys,Duplicate_Records,Expected_Combinations,Available_Combinations,Missing_Combinations,Missing_Primary_Values,Fact_Table_Saved
+6075,6075,30,2010,2025,7,2,5,6075,0,6720,6075,645,0,True

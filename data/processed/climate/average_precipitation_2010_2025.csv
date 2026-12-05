@@ -1,0 +1,481 @@
+country_name,iso3,year,average_precipitation
+United Arab Emirates,ARE,2010,78.0
+United Arab Emirates,ARE,2011,78.0
+United Arab Emirates,ARE,2012,78.0
+United Arab Emirates,ARE,2013,78.0
+United Arab Emirates,ARE,2014,78.0
+United Arab Emirates,ARE,2015,78.0
+United Arab Emirates,ARE,2016,78.0
+United Arab Emirates,ARE,2017,78.0
+United Arab Emirates,ARE,2018,78.0
+United Arab Emirates,ARE,2019,78.0
+United Arab Emirates,ARE,2020,78.0
+United Arab Emirates,ARE,2021,78.0
+United Arab Emirates,ARE,2022,78.0
+United Arab Emirates,ARE,2023,
+United Arab Emirates,ARE,2024,
+United Arab Emirates,ARE,2025,
+Argentina,ARG,2010,591.0
+Argentina,ARG,2011,591.0
+Argentina,ARG,2012,591.0
+Argentina,ARG,2013,591.0
+Argentina,ARG,2014,591.0
+Argentina,ARG,2015,591.0
+Argentina,ARG,2016,591.0
+Argentina,ARG,2017,591.0
+Argentina,ARG,2018,591.0
+Argentina,ARG,2019,591.0
+Argentina,ARG,2020,591.0
+Argentina,ARG,2021,591.0
+Argentina,ARG,2022,591.0
+Argentina,ARG,2023,
+Argentina,ARG,2024,
+Argentina,ARG,2025,
+Australia,AUS,2010,534.0
+Australia,AUS,2011,534.0
+Australia,AUS,2012,534.0
+Australia,AUS,2013,534.0
+Australia,AUS,2014,534.0
+Australia,AUS,2015,534.0
+Australia,AUS,2016,534.0
+Australia,AUS,2017,534.0
+Australia,AUS,2018,534.0
+Australia,AUS,2019,534.0
+Australia,AUS,2020,534.0
+Australia,AUS,2021,534.0
+Australia,AUS,2022,534.0
+Australia,AUS,2023,
+Australia,AUS,2024,
+Australia,AUS,2025,
+Bangladesh,BGD,2010,2666.0
+Bangladesh,BGD,2011,2666.0
+Bangladesh,BGD,2012,2666.0
+Bangladesh,BGD,2013,2666.0
+Bangladesh,BGD,2014,2666.0
+Bangladesh,BGD,2015,2666.0
+Bangladesh,BGD,2016,2666.0
+Bangladesh,BGD,2017,2666.0
+Bangladesh,BGD,2018,2666.0
+Bangladesh,BGD,2019,2666.0
+Bangladesh,BGD,2020,2666.0
+Bangladesh,BGD,2021,2666.0
+Bangladesh,BGD,2022,2666.0
+Bangladesh,BGD,2023,
+Bangladesh,BGD,2024,
+Bangladesh,BGD,2025,
+Brazil,BRA,2010,1761.0
+Brazil,BRA,2011,1761.0
+Brazil,BRA,2012,1761.0
+Brazil,BRA,2013,1761.0
+Brazil,BRA,2014,1761.0
+Brazil,BRA,2015,1761.0
+Brazil,BRA,2016,1761.0
+Brazil,BRA,2017,1761.0
+Brazil,BRA,2018,1761.0
+Brazil,BRA,2019,1761.0
+Brazil,BRA,2020,1761.0
+Brazil,BRA,2021,1761.0
+Brazil,BRA,2022,1761.0
+Brazil,BRA,2023,
+Brazil,BRA,2024,
+Brazil,BRA,2025,
+Canada,CAN,2010,537.0
+Canada,CAN,2011,537.0
+Canada,CAN,2012,537.0
+Canada,CAN,2013,537.0
+Canada,CAN,2014,537.0
+Canada,CAN,2015,537.0
+Canada,CAN,2016,537.0
+Canada,CAN,2017,537.0
+Canada,CAN,2018,537.0
+Canada,CAN,2019,537.0
+Canada,CAN,2020,537.0
+Canada,CAN,2021,537.0
+Canada,CAN,2022,537.0
+Canada,CAN,2023,
+Canada,CAN,2024,
+Canada,CAN,2025,
+China,CHN,2010,645.0
+China,CHN,2011,645.0
+China,CHN,2012,645.0
+China,CHN,2013,645.0
+China,CHN,2014,645.0
+China,CHN,2015,645.0
+China,CHN,2016,645.0
+China,CHN,2017,645.0
+China,CHN,2018,645.0
+China,CHN,2019,645.0
+China,CHN,2020,645.0
+China,CHN,2021,645.0
+China,CHN,2022,645.0
+China,CHN,2023,
+China,CHN,2024,
+China,CHN,2025,
+Germany,DEU,2010,700.0
+Germany,DEU,2011,700.0
+Germany,DEU,2012,700.0
+Germany,DEU,2013,700.0
+Germany,DEU,2014,700.0
+Germany,DEU,2015,700.0
+Germany,DEU,2016,700.0
+Germany,DEU,2017,700.0
+Germany,DEU,2018,700.0
+Germany,DEU,2019,700.0
+Germany,DEU,2020,700.0
+Germany,DEU,2021,700.0
+Germany,DEU,2022,700.0
+Germany,DEU,2023,
+Germany,DEU,2024,
+Germany,DEU,2025,
+"Egypt, Arab Rep.",EGY,2010,18.1
+"Egypt, Arab Rep.",EGY,2011,18.1
+"Egypt, Arab Rep.",EGY,2012,18.1
+"Egypt, Arab Rep.",EGY,2013,18.1
+"Egypt, Arab Rep.",EGY,2014,18.1
+"Egypt, Arab Rep.",EGY,2015,18.1
+"Egypt, Arab Rep.",EGY,2016,18.1
+"Egypt, Arab Rep.",EGY,2017,18.1
+"Egypt, Arab Rep.",EGY,2018,18.1
+"Egypt, Arab Rep.",EGY,2019,18.1
+"Egypt, Arab Rep.",EGY,2020,18.1
+"Egypt, Arab Rep.",EGY,2021,18.1
+"Egypt, Arab Rep.",EGY,2022,18.1
+"Egypt, Arab Rep.",EGY,2023,
+"Egypt, Arab Rep.",EGY,2024,
+"Egypt, Arab Rep.",EGY,2025,
+Spain,ESP,2010,636.0
+Spain,ESP,2011,636.0
+Spain,ESP,2012,636.0
+Spain,ESP,2013,636.0
+Spain,ESP,2014,636.0
+Spain,ESP,2015,636.0
+Spain,ESP,2016,636.0
+Spain,ESP,2017,636.0
+Spain,ESP,2018,636.0
+Spain,ESP,2019,636.0
+Spain,ESP,2020,636.0
+Spain,ESP,2021,636.0
+Spain,ESP,2022,636.0
+Spain,ESP,2023,
+Spain,ESP,2024,
+Spain,ESP,2025,
+Ethiopia,ETH,2010,848.0
+Ethiopia,ETH,2011,848.0
+Ethiopia,ETH,2012,848.0
+Ethiopia,ETH,2013,848.0
+Ethiopia,ETH,2014,848.0
+Ethiopia,ETH,2015,848.0
+Ethiopia,ETH,2016,848.0
+Ethiopia,ETH,2017,848.0
+Ethiopia,ETH,2018,848.0
+Ethiopia,ETH,2019,848.0
+Ethiopia,ETH,2020,848.0
+Ethiopia,ETH,2021,848.0
+Ethiopia,ETH,2022,848.0
+Ethiopia,ETH,2023,
+Ethiopia,ETH,2024,
+Ethiopia,ETH,2025,
+France,FRA,2010,867.0
+France,FRA,2011,867.0
+France,FRA,2012,867.0
+France,FRA,2013,867.0
+France,FRA,2014,867.0
+France,FRA,2015,867.0
+France,FRA,2016,867.0
+France,FRA,2017,867.0
+France,FRA,2018,867.0
+France,FRA,2019,867.0
+France,FRA,2020,867.0
+France,FRA,2021,867.0
+France,FRA,2022,867.0
+France,FRA,2023,
+France,FRA,2024,
+France,FRA,2025,
+United Kingdom,GBR,2010,1220.0
+United Kingdom,GBR,2011,1220.0
+United Kingdom,GBR,2012,1220.0
+United Kingdom,GBR,2013,1220.0
+United Kingdom,GBR,2014,1220.0
+United Kingdom,GBR,2015,1220.0
+United Kingdom,GBR,2016,1220.0
+United Kingdom,GBR,2017,1220.0
+United Kingdom,GBR,2018,1220.0
+United Kingdom,GBR,2019,1220.0
+United Kingdom,GBR,2020,1220.0
+United Kingdom,GBR,2021,1220.0
+United Kingdom,GBR,2022,1220.0
+United Kingdom,GBR,2023,
+United Kingdom,GBR,2024,
+United Kingdom,GBR,2025,
+Indonesia,IDN,2010,2702.0
+Indonesia,IDN,2011,2702.0
+Indonesia,IDN,2012,2702.0
+Indonesia,IDN,2013,2702.0
+Indonesia,IDN,2014,2702.0
+Indonesia,IDN,2015,2702.0
+Indonesia,IDN,2016,2702.0
+Indonesia,IDN,2017,2702.0
+Indonesia,IDN,2018,2702.0
+Indonesia,IDN,2019,2702.0
+Indonesia,IDN,2020,2702.0
+Indonesia,IDN,2021,2702.0
+Indonesia,IDN,2022,2702.0
+Indonesia,IDN,2023,
+Indonesia,IDN,2024,
+Indonesia,IDN,2025,
+India,IND,2010,1083.0
+India,IND,2011,1083.0
+India,IND,2012,1083.0
+India,IND,2013,1083.0
+India,IND,2014,1083.0
+India,IND,2015,1083.0
+India,IND,2016,1083.0
+India,IND,2017,1083.0
+India,IND,2018,1083.0
+India,IND,2019,1083.0
+India,IND,2020,1083.0
+India,IND,2021,1083.0
+India,IND,2022,1083.0
+India,IND,2023,
+India,IND,2024,
+India,IND,2025,
+"Iran, Islamic Rep.",IRN,2010,228.0
+"Iran, Islamic Rep.",IRN,2011,228.0
+"Iran, Islamic Rep.",IRN,2012,228.0
+"Iran, Islamic Rep.",IRN,2013,228.0
+"Iran, Islamic Rep.",IRN,2014,228.0
+"Iran, Islamic Rep.",IRN,2015,228.0
+"Iran, Islamic Rep.",IRN,2016,228.0
+"Iran, Islamic Rep.",IRN,2017,228.0
+"Iran, Islamic Rep.",IRN,2018,228.0
+"Iran, Islamic Rep.",IRN,2019,228.0
+"Iran, Islamic Rep.",IRN,2020,228.0
+"Iran, Islamic Rep.",IRN,2021,228.0
+"Iran, Islamic Rep.",IRN,2022,228.0
+"Iran, Islamic Rep.",IRN,2023,
+"Iran, Islamic Rep.",IRN,2024,
+"Iran, Islamic Rep.",IRN,2025,
+Italy,ITA,2010,832.0
+Italy,ITA,2011,832.0
+Italy,ITA,2012,832.0
+Italy,ITA,2013,832.0
+Italy,ITA,2014,832.0
+Italy,ITA,2015,832.0
+Italy,ITA,2016,832.0
+Italy,ITA,2017,832.0
+Italy,ITA,2018,832.0
+Italy,ITA,2019,832.0
+Italy,ITA,2020,832.0
+Italy,ITA,2021,832.0
+Italy,ITA,2022,832.0
+Italy,ITA,2023,
+Italy,ITA,2024,
+Italy,ITA,2025,
+Japan,JPN,2010,1668.0
+Japan,JPN,2011,1668.0
+Japan,JPN,2012,1668.0
+Japan,JPN,2013,1668.0
+Japan,JPN,2014,1668.0
+Japan,JPN,2015,1668.0
+Japan,JPN,2016,1668.0
+Japan,JPN,2017,1668.0
+Japan,JPN,2018,1668.0
+Japan,JPN,2019,1668.0
+Japan,JPN,2020,1668.0
+Japan,JPN,2021,1668.0
+Japan,JPN,2022,1668.0
+Japan,JPN,2023,
+Japan,JPN,2024,
+Japan,JPN,2025,
+Kenya,KEN,2010,630.0
+Kenya,KEN,2011,630.0
+Kenya,KEN,2012,630.0
+Kenya,KEN,2013,630.0
+Kenya,KEN,2014,630.0
+Kenya,KEN,2015,630.0
+Kenya,KEN,2016,630.0
+Kenya,KEN,2017,630.0
+Kenya,KEN,2018,630.0
+Kenya,KEN,2019,630.0
+Kenya,KEN,2020,630.0
+Kenya,KEN,2021,630.0
+Kenya,KEN,2022,630.0
+Kenya,KEN,2023,
+Kenya,KEN,2024,
+Kenya,KEN,2025,
+Mexico,MEX,2010,758.0
+Mexico,MEX,2011,758.0
+Mexico,MEX,2012,758.0
+Mexico,MEX,2013,758.0
+Mexico,MEX,2014,758.0
+Mexico,MEX,2015,758.0
+Mexico,MEX,2016,758.0
+Mexico,MEX,2017,758.0
+Mexico,MEX,2018,758.0
+Mexico,MEX,2019,758.0
+Mexico,MEX,2020,758.0
+Mexico,MEX,2021,758.0
+Mexico,MEX,2022,758.0
+Mexico,MEX,2023,
+Mexico,MEX,2024,
+Mexico,MEX,2025,
+Nigeria,NGA,2010,1150.0
+Nigeria,NGA,2011,1150.0
+Nigeria,NGA,2012,1150.0
+Nigeria,NGA,2013,1150.0
+Nigeria,NGA,2014,1150.0
+Nigeria,NGA,2015,1150.0
+Nigeria,NGA,2016,1150.0
+Nigeria,NGA,2017,1150.0
+Nigeria,NGA,2018,1150.0
+Nigeria,NGA,2019,1150.0
+Nigeria,NGA,2020,1150.0
+Nigeria,NGA,2021,1150.0
+Nigeria,NGA,2022,1150.0
+Nigeria,NGA,2023,
+Nigeria,NGA,2024,
+Nigeria,NGA,2025,
+Nepal,NPL,2010,1500.0
+Nepal,NPL,2011,1500.0
+Nepal,NPL,2012,1500.0
+Nepal,NPL,2013,1500.0
+Nepal,NPL,2014,1500.0
+Nepal,NPL,2015,1500.0
+Nepal,NPL,2016,1500.0
+Nepal,NPL,2017,1500.0
+Nepal,NPL,2018,1500.0
+Nepal,NPL,2019,1500.0
+Nepal,NPL,2020,1500.0
+Nepal,NPL,2021,1500.0
+Nepal,NPL,2022,1500.0
+Nepal,NPL,2023,
+Nepal,NPL,2024,
+Nepal,NPL,2025,
+Pakistan,PAK,2010,494.0
+Pakistan,PAK,2011,494.0
+Pakistan,PAK,2012,494.0
+Pakistan,PAK,2013,494.0
+Pakistan,PAK,2014,494.0
+Pakistan,PAK,2015,494.0
+Pakistan,PAK,2016,494.0
+Pakistan,PAK,2017,494.0
+Pakistan,PAK,2018,494.0
+Pakistan,PAK,2019,494.0
+Pakistan,PAK,2020,494.0
+Pakistan,PAK,2021,494.0
+Pakistan,PAK,2022,494.0
+Pakistan,PAK,2023,
+Pakistan,PAK,2024,
+Pakistan,PAK,2025,
+Philippines,PHL,2010,2348.0
+Philippines,PHL,2011,2348.0
+Philippines,PHL,2012,2348.0
+Philippines,PHL,2013,2348.0
+Philippines,PHL,2014,2348.0
+Philippines,PHL,2015,2348.0
+Philippines,PHL,2016,2348.0
+Philippines,PHL,2017,2348.0
+Philippines,PHL,2018,2348.0
+Philippines,PHL,2019,2348.0
+Philippines,PHL,2020,2348.0
+Philippines,PHL,2021,2348.0
+Philippines,PHL,2022,2348.0
+Philippines,PHL,2023,
+Philippines,PHL,2024,
+Philippines,PHL,2025,
+Saudi Arabia,SAU,2010,59.0
+Saudi Arabia,SAU,2011,59.0
+Saudi Arabia,SAU,2012,59.0
+Saudi Arabia,SAU,2013,59.0
+Saudi Arabia,SAU,2014,59.0
+Saudi Arabia,SAU,2015,59.0
+Saudi Arabia,SAU,2016,59.0
+Saudi Arabia,SAU,2017,59.0
+Saudi Arabia,SAU,2018,59.0
+Saudi Arabia,SAU,2019,59.0
+Saudi Arabia,SAU,2020,59.0
+Saudi Arabia,SAU,2021,59.0
+Saudi Arabia,SAU,2022,59.0
+Saudi Arabia,SAU,2023,
+Saudi Arabia,SAU,2024,
+Saudi Arabia,SAU,2025,
+Thailand,THA,2010,1622.0
+Thailand,THA,2011,1622.0
+Thailand,THA,2012,1622.0
+Thailand,THA,2013,1622.0
+Thailand,THA,2014,1622.0
+Thailand,THA,2015,1622.0
+Thailand,THA,2016,1622.0
+Thailand,THA,2017,1622.0
+Thailand,THA,2018,1622.0
+Thailand,THA,2019,1622.0
+Thailand,THA,2020,1622.0
+Thailand,THA,2021,1622.0
+Thailand,THA,2022,1622.0
+Thailand,THA,2023,
+Thailand,THA,2024,
+Thailand,THA,2025,
+Turkiye,TUR,2010,593.0
+Turkiye,TUR,2011,593.0
+Turkiye,TUR,2012,593.0
+Turkiye,TUR,2013,593.0
+Turkiye,TUR,2014,593.0
+Turkiye,TUR,2015,593.0
+Turkiye,TUR,2016,593.0
+Turkiye,TUR,2017,593.0
+Turkiye,TUR,2018,593.0
+Turkiye,TUR,2019,593.0
+Turkiye,TUR,2020,593.0
+Turkiye,TUR,2021,593.0
+Turkiye,TUR,2022,593.0
+Turkiye,TUR,2023,
+Turkiye,TUR,2024,
+Turkiye,TUR,2025,
+United States,USA,2010,715.0
+United States,USA,2011,715.0
+United States,USA,2012,715.0
+United States,USA,2013,715.0
+United States,USA,2014,715.0
+United States,USA,2015,715.0
+United States,USA,2016,715.0
+United States,USA,2017,715.0
+United States,USA,2018,715.0
+United States,USA,2019,715.0
+United States,USA,2020,715.0
+United States,USA,2021,715.0
+United States,USA,2022,715.0
+United States,USA,2023,
+United States,USA,2024,
+United States,USA,2025,
+Viet Nam,VNM,2010,1821.0
+Viet Nam,VNM,2011,1821.0
+Viet Nam,VNM,2012,1821.0
+Viet Nam,VNM,2013,1821.0
+Viet Nam,VNM,2014,1821.0
+Viet Nam,VNM,2015,1821.0
+Viet Nam,VNM,2016,1821.0
+Viet Nam,VNM,2017,1821.0
+Viet Nam,VNM,2018,1821.0
+Viet Nam,VNM,2019,1821.0
+Viet Nam,VNM,2020,1821.0
+Viet Nam,VNM,2021,1821.0
+Viet Nam,VNM,2022,1821.0
+Viet Nam,VNM,2023,
+Viet Nam,VNM,2024,
+Viet Nam,VNM,2025,
+South Africa,ZAF,2010,495.0
+South Africa,ZAF,2011,495.0
+South Africa,ZAF,2012,495.0
+South Africa,ZAF,2013,495.0
+South Africa,ZAF,2014,495.0
+South Africa,ZAF,2015,495.0
+South Africa,ZAF,2016,495.0
+South Africa,ZAF,2017,495.0
+South Africa,ZAF,2018,495.0
+South Africa,ZAF,2019,495.0
+South Africa,ZAF,2020,495.0
+South Africa,ZAF,2021,495.0
+South Africa,ZAF,2022,495.0
+South Africa,ZAF,2023,
+South Africa,ZAF,2024,
+South Africa,ZAF,2025,

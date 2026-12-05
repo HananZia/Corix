@@ -1,0 +1,2 @@
+Integrated_Records,Integrated_Columns,Countries,First_Year,Last_Year,Expected_Rows,Duplicate_Country_Year_Keys,Food_Records,Energy_Records,Trade_Records,Fact_Country_Year_Saved
+480,52,30,2010,2025,480,0,6300,7492,6075,True
