@@ -1,0 +1,140 @@
+table Trade
+	lineageTag: f2f4a9ef-6fd8-4f74-8be2-aaadff7f0714
+
+	column Country_ISO3
+		dataType: string
+		lineageTag: eb2b2455-a1fa-4a69-b6fd-b743a18f25f0
+		summarizeBy: none
+		sourceColumn: Country_ISO3
+
+	column Year
+		dataType: int64
+		lineageTag: e1c91525-3861-4a43-802d-714c484d3802
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Commodity_Code
+		dataType: int64
+		lineageTag: e4640199-2569-4e13-83c0-eb1319effd3f
+		summarizeBy: none
+		sourceColumn: Commodity_Code
+
+	column Commodity
+		dataType: string
+		lineageTag: 3f5c2876-2944-4494-9404-0dc80694e1f9
+		summarizeBy: none
+		sourceColumn: Commodity
+
+	column Flow_Code
+		dataType: string
+		lineageTag: 48058ae7-cacc-4cae-86e8-e640f6f209a6
+		summarizeBy: none
+		sourceColumn: Flow_Code
+
+	column Flow
+		dataType: string
+		lineageTag: df0b4fa6-9559-4d09-a5f7-63d9b6602478
+		summarizeBy: none
+		sourceColumn: Flow
+
+	column Classification_Code
+		dataType: string
+		lineageTag: 60426e0a-8ee6-4f18-80c6-4c88604c5c70
+		summarizeBy: none
+		sourceColumn: Classification_Code
+
+	column Trade_Value_USD
+		dataType: double
+		lineageTag: f6d0b100-ba6f-4617-8271-9923a5c14526
+		summarizeBy: none
+		sourceColumn: Trade_Value_USD
+
+	column FOB_Value_USD
+		dataType: double
+		lineageTag: a6c7a212-d6ae-417d-b614-856566c86f6a
+		summarizeBy: none
+		sourceColumn: FOB_Value_USD
+
+	column CIF_Value_USD
+		dataType: double
+		lineageTag: 1bf4cd45-abb4-42a0-b640-710e02e210e8
+		summarizeBy: none
+		sourceColumn: CIF_Value_USD
+
+	column Quantity
+		dataType: double
+		lineageTag: b6a49002-6c7c-42c1-95a4-9c22e1b87479
+		summarizeBy: none
+		sourceColumn: Quantity
+
+	column Quantity_Unit_Code
+		dataType: double
+		lineageTag: 99672ae3-4eec-4899-a5a7-3ca72c57e24b
+		summarizeBy: none
+		sourceColumn: Quantity_Unit_Code
+
+	column Quantity_Unit
+		dataType: double
+		lineageTag: 6d77c243-014e-464f-8cf8-c595cffb3adb
+		summarizeBy: none
+		sourceColumn: Quantity_Unit
+
+	column Net_Weight_KG
+		dataType: double
+		lineageTag: 3f13d7a4-e714-48ba-a70f-2e1014478087
+		summarizeBy: none
+		sourceColumn: Net_Weight_KG
+
+	column Gross_Weight_KG
+		dataType: double
+		lineageTag: 6330e7cd-51dd-439d-bcf6-26f24fd53346
+		summarizeBy: none
+		sourceColumn: Gross_Weight_KG
+
+	column Is_Original_Classification
+		dataType: boolean
+		lineageTag: 718e7852-2560-41a5-bb19-ddda1be6bdb9
+		summarizeBy: none
+		sourceColumn: Is_Original_Classification
+
+	column Is_Reported
+		dataType: boolean
+		lineageTag: 8234344c-c347-424a-a7d9-7cc3b4e3291f
+		summarizeBy: none
+		sourceColumn: Is_Reported
+
+	column Is_Aggregate
+		dataType: boolean
+		lineageTag: 725eabd3-f1cd-4e2f-9c28-83446c292a47
+		summarizeBy: none
+		sourceColumn: Is_Aggregate
+
+	column Is_Quantity_Estimated
+		dataType: boolean
+		lineageTag: 959b51f6-5c4d-4832-9780-85f41a9fd06e
+		summarizeBy: none
+		sourceColumn: Is_Quantity_Estimated
+
+	column Is_Net_Weight_Estimated
+		dataType: boolean
+		lineageTag: 30831e01-53d1-4d5c-abdf-56cc3491ddcf
+		summarizeBy: none
+		sourceColumn: Is_Net_Weight_Estimated
+
+	column Is_Gross_Weight_Estimated
+		dataType: boolean
+		lineageTag: 8f82122c-5bf5-43f5-891b-8ff5e9ac1317
+		summarizeBy: none
+		sourceColumn: Is_Gross_Weight_Estimated
+
+	partition Trade = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Fact_Trade_PowerBI.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed blanks to null" = Table.ReplaceValue(#"Promoted headers", "", null, Replacer.ReplaceValue, Table.ColumnNames(#"Promoted headers")),
+				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"Country_ISO3", type text}, {"Year", Int64.Type}, {"Commodity_Code", Int64.Type}, {"Commodity", type text}, {"Flow_Code", type text}, {"Flow", type text}, {"Classification_Code", type text}, {"Trade_Value_USD", type number}, {"FOB_Value_USD", type number}, {"CIF_Value_USD", type number}, {"Quantity", type number}, {"Quantity_Unit_Code", type number}, {"Quantity_Unit", type number}, {"Net_Weight_KG", type number}, {"Gross_Weight_KG", type number}, {"Is_Original_Classification", type logical}, {"Is_Reported", type logical}, {"Is_Aggregate", type logical}, {"Is_Quantity_Estimated", type logical}, {"Is_Net_Weight_Estimated", type logical}, {"Is_Gross_Weight_Estimated", type logical}}, "en-US")
+				in
+				    #"Set data types"
+

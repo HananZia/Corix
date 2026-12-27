@@ -1,0 +1,32 @@
+relationship Country_Year_Dim_Country
+	fromColumn: Country_Year.Country_ISO3
+	toColumn: Dim_Country.Country_ISO3
+
+relationship Energy_Dim_Country
+	fromColumn: Energy.Country_ISO3
+	toColumn: Dim_Country.Country_ISO3
+
+relationship Food_Dim_Country
+	fromColumn: Food.Country_ISO3
+	toColumn: Dim_Country.Country_ISO3
+
+relationship Trade_Dim_Country
+	fromColumn: Trade.Country_ISO3
+	toColumn: Dim_Country.Country_ISO3
+
+relationship Country_Year_Dim_Year
+	fromColumn: Country_Year.Year
+	toColumn: Dim_Year.Year
+
+relationship Energy_Dim_Year
+	fromColumn: Energy.Year
+	toColumn: Dim_Year.Year
+
+relationship Food_Dim_Year
+	fromColumn: Food.Year
+	toColumn: Dim_Year.Year
+
+relationship Trade_Dim_Year
+	fromColumn: Trade.Year
+	toColumn: Dim_Year.Year
+

@@ -1,0 +1,50 @@
+table Dim_Year
+	lineageTag: 53b6bfd0-24f4-4710-bd94-54cd25d934c1
+
+	column Year
+		dataType: int64
+		lineageTag: f218e58f-5091-43f7-a54f-58e2f01de77b
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Decade
+		dataType: int64
+		lineageTag: e0aa5307-2cf5-4f70-83cd-de8ed128f56d
+		summarizeBy: none
+		sourceColumn: Decade
+
+	column Year_Label
+		dataType: int64
+		lineageTag: 40a9e234-4be9-4e63-a148-479638af21c9
+		summarizeBy: none
+		sourceColumn: Year_Label
+
+	column Has_Water_Climate_Data
+		dataType: boolean
+		lineageTag: 49f7ff29-ccfa-4019-9362-c8d9e6df7b99
+		summarizeBy: none
+		sourceColumn: Has_Water_Climate_Data
+
+	column Has_FAOSTAT_Data
+		dataType: boolean
+		lineageTag: c741c44e-489a-4e76-8646-bde5c30f48e0
+		summarizeBy: none
+		sourceColumn: Has_FAOSTAT_Data
+
+	column ML_Forecast_Split
+		dataType: string
+		lineageTag: a4dc0232-d59a-40ee-8761-0c908b61927b
+		summarizeBy: none
+		sourceColumn: ML_Forecast_Split
+
+	partition Dim_Year = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Dim_Year.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed blanks to null" = Table.ReplaceValue(#"Promoted headers", "", null, Replacer.ReplaceValue, Table.ColumnNames(#"Promoted headers")),
+				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"Year", Int64.Type}, {"Decade", Int64.Type}, {"Year_Label", Int64.Type}, {"Has_Water_Climate_Data", type logical}, {"Has_FAOSTAT_Data", type logical}, {"ML_Forecast_Split", type text}}, "en-US")
+				in
+				    #"Set data types"
+
