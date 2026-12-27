@@ -2,12 +2,11 @@ from pathlib import Path
 import subprocess
 import sys
 
-# ============================================================
-# Corix — FULL REPRODUCIBLE PIPELINE RUNNER (PHASES 0-6)
-# ============================================================
+# Full reproducible pipeline runner for Corix phases 0-8
 
 ROOT = Path(__file__).resolve().parents[1]
 
+# Ordered list of pipeline steps executed sequentially
 STEPS = [
     ("Phase 0: Build Integrated Data Model", "scripts/processing/build_integrated_data_model.py"),
     ("Phase 1: Freeze Snapshot & Profile Data", "scripts/analysis/profile_integrated_data.py"),
@@ -24,6 +23,7 @@ STEPS = [
 
 
 def main():
+    # Run each phase as a subprocess and stop immediately on any failure
     for label, rel_path in STEPS:
         script_path = ROOT / rel_path
         print("\n" + "=" * 70)

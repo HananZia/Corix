@@ -1,4 +1,5 @@
 
+# Inspect failed or empty Comtrade batch CSVs and their raw JSON responses
 from pathlib import Path
 import json
 
@@ -13,6 +14,7 @@ print("=" * 65)
 print("NEXUS360 - FAILED COMTRADE BATCH INSPECTION")
 print("=" * 65)
 
+# Check each batch CSV and matching JSON response for target countries
 for country in COUNTRIES:
 
     print(f"\n{'=' * 65}")

@@ -1,4 +1,5 @@
 
+# Inspect raw FAOSTAT crop production CSV structure, unique values, and missingness
 from pathlib import Path
 import pandas as pd
 
@@ -25,6 +26,7 @@ for column in df.columns:
 print("\n--- FIRST 5 RECORDS ---")
 print(df.head().to_string(index=False))
 
+# Print unique values for key categorical dimensions
 for column in ["Area", "Item", "Element", "Year", "Unit", "Flag"]:
     if column in df.columns:
         print(f"\n--- UNIQUE VALUES: {column} ---")

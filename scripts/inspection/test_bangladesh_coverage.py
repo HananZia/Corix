@@ -1,4 +1,5 @@
 
+# Quick probe of UN Comtrade API for Bangladesh (reporter 50) 2023 total imports
 from pathlib import Path
 import os
 import requests
@@ -24,6 +25,7 @@ headers = {
     "Ocp-Apim-Subscription-Key": API_KEY
 }
 
+# Query Comtrade API and print status, count, and sample record
 response = requests.get(
     URL,
     headers=headers,

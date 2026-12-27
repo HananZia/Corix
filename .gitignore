@@ -16,6 +16,8 @@ logs/
 # IDE & OS artifacts
 .vscode/
 .idea/
+.audit/
+.pytest_cache/
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -30,3 +32,4 @@ data/processed/trade/comtrade_world_totals_2010_2025.csv
 # Power BI
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
+**/.pbi/unappliedChanges.json

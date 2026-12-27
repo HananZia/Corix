@@ -15,9 +15,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-# ============================================================
-# Corix — V2 ML: LOG-GROWTH GENERATION + MULTI-TARGET FORECASTING
-# ============================================================
+# Phase 6c: train and evaluate v2 log-growth and multi-target forecast models
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "analysis" / "country_year_engineered.csv"
@@ -30,6 +28,7 @@ MODELS_DIR.mkdir(parents=True, exist_ok=True)
 SEED = 42
 
 
+# Compute symmetric mean absolute percentage error (sMAPE) in percent
 def smape(actual: np.ndarray, predicted: np.ndarray) -> float:
     denom = np.abs(actual) + np.abs(predicted)
     mask = denom > 0
@@ -38,6 +37,7 @@ def smape(actual: np.ndarray, predicted: np.ndarray) -> float:
     return float(np.mean(200.0 * np.abs(predicted[mask] - actual[mask]) / denom[mask]))
 
 
+# Compute MAE, RMSE, sMAPE, and bias for one target/model/split evaluation
 def eval_row(target_name: str, unit: str, model_name: str, split_name: str, part: pd.DataFrame, pred: np.ndarray) -> dict:
     actual = part["target_next_year"].to_numpy(dtype=float)
     pred_arr = np.asarray(pred, dtype=float)
@@ -56,6 +56,7 @@ def eval_row(target_name: str, unit: str, model_name: str, split_name: str, part
     }
 
 
+# Build leakage-free t+1 target and strictly contemporaneous/lagged predictors
 def build_common_lagged_frame(df: pd.DataFrame, target_col: str) -> pd.DataFrame:
     work = df.sort_values(["Country_ISO3", "Year"]).reset_index(drop=True).copy()
     work[target_col] = pd.to_numeric(work[target_col], errors="coerce")
@@ -119,6 +120,7 @@ def build_common_lagged_frame(df: pd.DataFrame, target_col: str) -> pd.DataFrame
     return work.dropna(subset=["target_next_year", "target_lag_1", "target_lag_2"]).copy()
 
 
+# Train and compare v2 log-growth models against v1 delta and persistence on electricity generation
 def run_generation_v2(df: pd.DataFrame) -> tuple[list[dict], pd.DataFrame, pd.DataFrame, dict]:
     target_col = "Energy_Total_Generation_TWh"
     fc = build_common_lagged_frame(df, target_col)
@@ -279,6 +281,7 @@ def run_generation_v2(df: pd.DataFrame) -> tuple[list[dict], pd.DataFrame, pd.Da
     return rows, country_summary, pred_out, meta
 
 
+# Train and evaluate delta-based models for a secondary forecast target
 def run_secondary_target(
     df: pd.DataFrame,
     target_col: str,

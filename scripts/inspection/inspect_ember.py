@@ -1,4 +1,5 @@
 
+# Inspect raw Ember yearly electricity CSV schema, types, and value ranges
 from pathlib import Path
 import pandas as pd
 
@@ -19,6 +20,7 @@ print(f"Rows: {len(df):,}")
 print(f"Columns: {len(df.columns)}")
 
 print("\n--- COLUMN NAMES ---")
+# Profile categorical columns with low cardinality
 for col in df.columns:
     print(f"  {col}")
 
@@ -68,6 +70,7 @@ else:
     print("No Entity/Country/Area column identified.")
 
 print("\n--- UNIQUE CATEGORY VALUES ---")
+# Profile categorical columns with low cardinality
 for col in df.columns:
     if df[col].dtype == "object":
         values = df[col].dropna().unique()

@@ -2,9 +2,7 @@
 from pathlib import Path
 import pandas as pd
 
-# ============================================================
-# Corix — BUILD CLEAN COMTRADE WORLD-TOTAL DATASET
-# ============================================================
+# Build clean UN Comtrade world-total dataset at country-year-commodity-flow grain
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -45,6 +43,7 @@ GRAIN = [
 ]
 
 
+# Strip whitespace and trailing .0 from stringified numeric codes
 def normalize_code(series):
     result = series.astype("string").str.strip()
     result = result.str.replace(r"\.0$", "", regex=True)
@@ -113,9 +112,7 @@ def main():
 
     print(f"Filtered records: {len(clean):,}")
 
-    # --------------------------------------------------------
     # 1. Validate intended grain
-    # --------------------------------------------------------
 
     duplicate_mask = clean.duplicated(GRAIN, keep=False)
 
@@ -133,9 +130,7 @@ def main():
             "Duplicate grain keys found. Clean dataset not approved."
         )
 
-    # --------------------------------------------------------
     # 2. Check expected combinations
-    # --------------------------------------------------------
 
     expected = pd.MultiIndex.from_product(
         [COUNTRIES, YEARS, COMMODITIES, FLOWS],
@@ -159,9 +154,7 @@ def main():
     print(f"Available combinations: {len(actual):,}")
     print(f"Missing combinations: {len(missing_combinations):,}")
 
-    # --------------------------------------------------------
     # 3. Country coverage and exact missing years
-    # --------------------------------------------------------
 
     country_rows = []
 
@@ -189,9 +182,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 4. Commodity and flow coverage
-    # --------------------------------------------------------
 
     commodity_flow = (
         clean.groupby(["cmdCode", "flowCode"])
@@ -210,9 +201,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 5. Classification version distribution
-    # --------------------------------------------------------
 
     classification = (
         clean.groupby("classificationCode")
@@ -229,9 +218,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 6. Missingness in important analytical fields
-    # --------------------------------------------------------
 
     important_fields = [
         "primaryValue",
@@ -262,9 +249,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 7. Save clean dataset
-    # --------------------------------------------------------
 
     clean.to_csv(OUTPUT, index=False)
 

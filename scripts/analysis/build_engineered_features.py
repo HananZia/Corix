@@ -2,9 +2,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-# ============================================================
-# Corix — PHASE 3: FEATURE ENGINEERING
-# ============================================================
+# Phase 3: build engineered features and feature dictionary from frozen snapshot
 
 ROOT = Path(__file__).resolve().parents[2]
 INPUT = ROOT / "data" / "analysis" / "Fact_Country_Year_snapshot.csv"
@@ -12,8 +10,8 @@ OUT = ROOT / "data" / "analysis"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
+# Map numeric water stress percentage to UN SDG 6.4.2 / FAO AQUASTAT brackets
 def classify_water_stress_sdg642(val: float) -> str | float:
-    """UN SDG 6.4.2 / FAO AQUASTAT physical water-stress brackets (not health/safety)."""
     if pd.isna(val):
         return np.nan
     if val < 25.0:
@@ -28,6 +26,7 @@ def classify_water_stress_sdg642(val: float) -> str | float:
 
 
 def main():
+    # Load frozen snapshot sorted by country and year
     df = pd.read_csv(INPUT).sort_values(["Country_ISO3", "Year"]).reset_index(drop=True)
 
     required = [

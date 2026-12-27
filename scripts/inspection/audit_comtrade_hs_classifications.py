@@ -5,9 +5,7 @@ import time
 import requests
 import pandas as pd
 
-# ============================================================
-# CORIX — COMTRADE HS CLASSIFICATION AUDIT
-# ============================================================
+# Audit UN Comtrade HS classification revisions against official reference tables
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -41,12 +39,10 @@ COMMODITIES = {
     "2711": "Petroleum gases",
 }
 
-# ============================================================
-# HELPER FUNCTIONS
-# ============================================================
+# Helper functions to fetch cached HS references and normalize codes
 
+# Download and cache an official UN Comtrade HS reference JSON
 def download_reference(classification):
-    """Download and cache an official UN Comtrade HS reference."""
 
     file_path = RAW_REFERENCE_DIR / f"{classification}.json"
 
@@ -90,8 +86,8 @@ def download_reference(classification):
     )
 
 
+# Keep commodity codes as zero-padded four-character strings
 def normalize_code(value):
-    """Keep commodity codes as four-character strings."""
 
     value = str(value).strip()
 
@@ -101,9 +97,7 @@ def normalize_code(value):
     return value.zfill(4)
 
 
-# ============================================================
-# MAIN
-# ============================================================
+# Entry point to run HS classification comparison and validation
 
 def main():
 
@@ -127,9 +121,7 @@ def main():
 
     print(f"\nInput records: {len(df):,}")
 
-    # --------------------------------------------------------
     # 1. Identify classifications in the cleaned dataset
-    # --------------------------------------------------------
 
     classifications = sorted(
         df["classificationCode"]
@@ -143,9 +135,7 @@ def main():
         count = (df["classificationCode"] == classification).sum()
         print(f"  {classification}: {count:,} records")
 
-    # --------------------------------------------------------
     # 2. Download official reference tables
-    # --------------------------------------------------------
 
     reference_rows = []
 
@@ -199,9 +189,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 3. Build dataset classification coverage
-    # --------------------------------------------------------
 
     df["cmdCode"] = df["cmdCode"].apply(normalize_code)
 
@@ -236,9 +224,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 4. Compare official descriptions across revisions
-    # --------------------------------------------------------
 
     comparison = []
 
@@ -290,9 +276,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 5. Compare description consistency
-    # --------------------------------------------------------
 
     consistency_rows = []
 
@@ -327,9 +311,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 6. Check whether dataset codes have official definitions
-    # --------------------------------------------------------
 
     dataset_codes = set(
         zip(
@@ -373,9 +355,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 7. Summary
-    # --------------------------------------------------------
 
     summary = pd.DataFrame([{
         "Input_Records": len(df),
@@ -396,9 +376,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 8. Console output
-    # --------------------------------------------------------
 
     print("\n" + "=" * 75)
     print("AUDIT SUMMARY")

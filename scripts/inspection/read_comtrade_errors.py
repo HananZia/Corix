@@ -1,10 +1,12 @@
 
+# Inspect saved Comtrade JSON responses for API errors on selected countries
 from pathlib import Path
 import json
 
 ROOT = Path(__file__).resolve().parents[2]
 JSON_DIR = ROOT / "data" / "raw" / "comtrade" / "world_json"
 
+# Check each batch JSON for IND and FRA
 for country in ["IND", "FRA"]:
     print("\n" + "=" * 60)
     print("COUNTRY:", country)

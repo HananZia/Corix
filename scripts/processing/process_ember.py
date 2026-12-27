@@ -2,9 +2,7 @@
 from pathlib import Path
 import pandas as pd
 
-# ============================================================
-# CORIX — EMBER ELECTRICITY DATA PROCESSING
-# ============================================================
+# Process and validate raw Ember yearly electricity data
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -31,9 +29,7 @@ TARGET_COUNTRIES = [
     "Brazil", "Argentina", "Australia", "Mexico"
 ]
 
-# ============================================================
-# 1. LOAD RAW DATA
-# ============================================================
+# Load raw Ember CSV and verify required schema columns
 
 print("=" * 70)
 print("CORIX — EMBER ELECTRICITY PROCESSING")
@@ -59,9 +55,7 @@ missing_columns = [c for c in required_columns if c not in df.columns]
 if missing_columns:
     raise ValueError(f"Required columns missing: {missing_columns}")
 
-# ============================================================
-# 2. FILTER TARGET COUNTRIES AND YEARS
-# ============================================================
+# Filter to country/economy rows for target countries and years
 
 df["Year"] = pd.to_numeric(df["Year"], errors="coerce")
 
@@ -75,9 +69,7 @@ df["Year"] = df["Year"].astype("int64")
 
 print(f"Target-country records: {len(df):,}")
 
-# ============================================================
-# 3. STANDARDIZE COLUMN NAMES
-# ============================================================
+# Rename Ember columns to standardized snake/title format
 
 df = df.rename(columns={
     "Area": "Country",
@@ -98,9 +90,7 @@ df = df.rename(columns={
     "Emissions intensity (gCO2e/kWh)": "Emissions_Intensity_gCO2e_kWh"
 })
 
-# ============================================================
-# 4. VALIDATE DUPLICATES
-# ============================================================
+# Check for duplicate Country-Year-Electricity_Source keys
 
 key_columns = [
     "Country", "Year", "Electricity_Source"
@@ -119,9 +109,7 @@ print(f"Duplicate country-year-source records: {len(duplicate_rows):,}")
 
 # Do not automatically delete records.
 
-# ============================================================
-# 5. COUNTRY COVERAGE REPORT
-# ============================================================
+# Summarize coverage by country
 
 country_coverage = (
     df.groupby("Country")
@@ -142,9 +130,7 @@ country_coverage.to_csv(
     index=False
 )
 
-# ============================================================
-# 6. COUNTRY-YEAR COVERAGE
-# ============================================================
+# Summarize coverage by country and year
 
 country_year_coverage = (
     df.groupby(["Country", "Year"])
@@ -162,9 +148,7 @@ country_year_coverage.to_csv(
     index=False
 )
 
-# ============================================================
-# 7. ELECTRICITY SOURCE COVERAGE
-# ============================================================
+# Summarize coverage by electricity source and aggregation flag
 
 source_coverage = (
     df.groupby(["Electricity_Source", "Is_Aggregated_Source"])
@@ -185,9 +169,7 @@ source_coverage.to_csv(
     index=False
 )
 
-# ============================================================
-# 8. MISSING COUNTRY REPORT
-# ============================================================
+# Identify any target countries missing from Ember data
 
 available_countries = set(df["Country"].dropna().unique())
 
@@ -202,9 +184,7 @@ pd.DataFrame({
     index=False
 )
 
-# ============================================================
-# 9. MISSING VALUE ANALYSIS
-# ============================================================
+# Profile missing values across numeric electricity metrics
 
 numeric_columns = [
     "Generation_TWh",
@@ -264,9 +244,7 @@ missing_by_country.to_csv(
     index=False
 )
 
-# ============================================================
-# 10. 2025 COUNTRY COVERAGE
-# ============================================================
+# Check 2025 coverage separately to track latest-year availability
 
 coverage_2025 = (
     df[df["Year"] == 2025]
@@ -285,18 +263,14 @@ coverage_2025.to_csv(
     index=False
 )
 
-# ============================================================
-# 11. SAVE PROCESSED SOURCE-LEVEL DATA
-# ============================================================
+# Write processed source-level Ember dataset without dropping aggregates
 
 # All aggregate and individual source categories are preserved.
 # Do not sum aggregate categories with their component sources.
 
 df.to_csv(OUTPUT_FILE, index=False)
 
-# ============================================================
-# 12. FINAL SUMMARY
-# ============================================================
+# Print processing summary
 
 print("\n" + "=" * 70)
 print("EMBER PROCESSING COMPLETED")

@@ -11,9 +11,7 @@ from sklearn.metrics import silhouette_score
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-# ============================================================
-# Corix — PHASE 5B: COUNTRY CLUSTERING (SECONDARY ANALYSIS)
-# ============================================================
+# Phase 5B: cluster countries over 2018-2022 cross-domain indicators
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "analysis" / "country_year_engineered.csv"
@@ -24,6 +22,7 @@ SEED = 42
 
 
 def main():
+    # Load engineered country-year panel
     df = pd.read_csv(DATA)
 
     # Documented 5-year reference window prior to 2023-2025 water_stress reporting gaps

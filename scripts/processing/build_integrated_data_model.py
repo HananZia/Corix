@@ -3,9 +3,7 @@ from pathlib import Path
 import re
 import pandas as pd
 
-# ============================================================
-# Corix — BUILD INTEGRATED DATA MODEL
-# ============================================================
+# Build the integrated country-year star schema in data/processed/model/
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -63,18 +61,21 @@ COMMODITIES = {
 }
 
 
+# Read a required CSV file and raise a clear error if missing
 def read_csv(path):
     if not path.exists():
         raise FileNotFoundError(f"Required file missing: {path}")
     return pd.read_csv(path)
 
 
+# Normalize text into an underscore-separated identifier
 def slug(value):
     value = str(value).strip()
     value = re.sub(r"[^A-Za-z0-9]+", "_", value)
     return value.strip("_")
 
 
+# Assert uniqueness at the expected grain and write any duplicates to a report
 def validate_unique(df, columns, name):
     duplicates = df[df.duplicated(columns, keep=False)]
 
@@ -95,9 +96,7 @@ def main():
     print("Corix — BUILD INTEGRATED DATA MODEL")
     print("=" * 78)
 
-    # --------------------------------------------------------
     # 1. Load validated processed datasets
-    # --------------------------------------------------------
 
     print("\n1. Loading processed datasets...")
 
@@ -122,9 +121,7 @@ def main():
     print(f"World Bank records: {len(wb):,}")
     print(f"Trade records: {len(trade):,}")
 
-    # --------------------------------------------------------
     # 2. Validate source grains
-    # --------------------------------------------------------
 
     print("\n2. Validating source grains...")
 
@@ -152,9 +149,7 @@ def main():
         "trade_source"
     )
 
-    # --------------------------------------------------------
     # 3. Build country-year base from World Bank
-    # --------------------------------------------------------
 
     print("\n3. Building country-year base...")
 
@@ -186,9 +181,7 @@ def main():
             f"Expected 480 country-year rows, found {len(base)}."
         )
 
-    # --------------------------------------------------------
     # 4. Build Dim_Country
-    # --------------------------------------------------------
 
     print("\n4. Building Dim_Country...")
 
@@ -212,9 +205,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 5. Build Dim_Year
-    # --------------------------------------------------------
 
     print("\n5. Building Dim_Year...")
 
@@ -229,9 +220,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 6. Standardize Fact_Food
-    # --------------------------------------------------------
 
     print("\n6. Preparing Fact_Food...")
 
@@ -333,9 +322,7 @@ def main():
 
     food_wide.columns.name = None
 
-    # --------------------------------------------------------
     # 7. Standardize Fact_Energy
-    # --------------------------------------------------------
 
     print("\n7. Preparing Fact_Energy...")
 
@@ -427,9 +414,7 @@ def main():
         validate="one_to_one"
     )
 
-    # --------------------------------------------------------
     # 8. Prepare Fact_Trade
-    # --------------------------------------------------------
 
     print("\n8. Preparing Fact_Trade...")
 
@@ -500,9 +485,7 @@ def main():
         trade_wide[export_columns].sum(axis=1, min_count=1)
     )
 
-    # --------------------------------------------------------
     # 9. Integrate all aggregated features
-    # --------------------------------------------------------
 
     print("\n9. Integrating country-year features...")
 
@@ -530,9 +513,7 @@ def main():
         ["Country_ISO3", "Year"]
     ).reset_index(drop=True)
 
-    # --------------------------------------------------------
     # 10. Final grain and coverage validation
-    # --------------------------------------------------------
 
     print("\n10. Validating integrated fact table...")
 
@@ -553,9 +534,7 @@ def main():
     if integrated["Year"].nunique() != 16:
         raise ValueError("Integrated table does not contain 16 years.")
 
-    # --------------------------------------------------------
     # 11. Missingness report
-    # --------------------------------------------------------
 
     missingness = pd.DataFrame([
         {
@@ -574,9 +553,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 12. Country-year coverage
-    # --------------------------------------------------------
 
     coverage = (
         integrated.groupby("Country_ISO3")
@@ -594,9 +571,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 13. Source integration summary
-    # --------------------------------------------------------
 
     source_summary = pd.DataFrame([
         {
@@ -635,9 +610,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 14. Save integrated table
-    # --------------------------------------------------------
 
     output_file = MODEL_DIR / "Fact_Country_Year.csv"
 
@@ -646,9 +619,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 15. Final summary
-    # --------------------------------------------------------
 
     summary = pd.DataFrame([{
         "Integrated_Records": len(integrated),

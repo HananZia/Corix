@@ -6,6 +6,7 @@ import pandas as pd
 import requests
 
 
+# Recover Mexico inflation series from World Bank API without modifying original raw files
 ROOT = Path(__file__).resolve().parents[2]
 
 RAW_DIR = ROOT / "data" / "raw" / "world_bank"
@@ -59,7 +60,7 @@ session.headers.update({
 
 payload = None
 
-# Retry only this indicator.
+# Retry only this indicator with exponential backoff
 for attempt in range(1, 5):
     try:
         print(f"\nAttempt {attempt}/4")
@@ -100,6 +101,7 @@ if payload is None:
 
 records = payload[1] or []
 
+# Parse API records into the same schema as the raw inflation CSV
 rows = []
 
 for record in records:
@@ -140,8 +142,7 @@ df.to_csv(
     encoding="utf-8-sig"
 )
 
-# Update the existing recovery summary without
-# changing the other four indicator results.
+# Update the existing recovery summary without changing the other four indicator results
 if SUMMARY_FILE.exists():
     summary = pd.read_csv(SUMMARY_FILE)
 else:

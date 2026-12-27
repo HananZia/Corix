@@ -2,9 +2,7 @@
 from pathlib import Path
 import pandas as pd
 
-# ============================================================
-# Corix — DATASET GRAIN AND KEY INTEGRITY INSPECTION
-# ============================================================
+# Diagnostic inspection of dataset grain, coverage, and key integrity across all four sources
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data" / "processed"
@@ -25,9 +23,7 @@ EXPECTED_ISO3 = set(COUNTRIES.keys())
 EXPECTED_M49 = set(COUNTRIES.values())
 
 
-# ============================================================
-# GENERAL HELPER FUNCTIONS
-# ============================================================
+# Helper functions for printing coverage, duplicates, and distributions
 
 def print_section(title):
     print("\n" + "=" * 90)
@@ -142,9 +138,7 @@ def inspect_country_year_counts(df, country_column, year_column):
     print(counts.to_string())
 
 
-# ============================================================
-# LOAD DATASETS
-# ============================================================
+# Load all four processed source datasets
 
 files = {
     "FAOSTAT": DATA_DIR / "food" / "faostat_crop_production_2010_2024.csv",
@@ -172,9 +166,7 @@ for name, file in files.items():
     print(f"Loaded {len(datasets[name]):,} records.")
 
 
-# ============================================================
-# 1. FAOSTAT — FOOD
-# ============================================================
+# 1. FAOSTAT food data
 
 if "FAOSTAT" in datasets:
 
@@ -203,9 +195,7 @@ if "FAOSTAT" in datasets:
     print(df.isna().sum()[df.isna().sum() > 0].to_string())
 
 
-# ============================================================
-# 2. EMBER — ENERGY
-# ============================================================
+# 2. Ember energy data
 
 if "EMBER" in datasets:
 
@@ -246,9 +236,7 @@ if "EMBER" in datasets:
     print(df.isna().sum()[df.isna().sum() > 0].to_string())
 
 
-# ============================================================
-# 3. WORLD BANK — WATER, CLIMATE AND ECONOMY
-# ============================================================
+# 3. World Bank water, climate, and economy data
 
 if "WORLD BANK" in datasets:
 
@@ -273,9 +261,7 @@ if "WORLD BANK" in datasets:
     print(df.isna().sum()[df.isna().sum() > 0].to_string())
 
 
-# ============================================================
-# 4. UN COMTRADE — INTERNATIONAL TRADE
-# ============================================================
+# 4. UN Comtrade international trade data
 
 if "COMTRADE" in datasets:
 
@@ -361,9 +347,7 @@ if "COMTRADE" in datasets:
     print(df.isna().sum()[df.isna().sum() > 0].to_string())
 
 
-# ============================================================
-# FINAL SUMMARY
-# ============================================================
+# Final summary
 
 print_section("INSPECTION SUMMARY")
 

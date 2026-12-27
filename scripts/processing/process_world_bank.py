@@ -3,6 +3,7 @@ from pathlib import Path
 import ast
 import pandas as pd
 
+# Process raw World Bank indicator CSVs into country-year datasets and validation reports
 ROOT = Path(__file__).resolve().parents[2]
 RAW_DIR = ROOT / "data" / "raw" / "world_bank"
 
@@ -33,8 +34,8 @@ FILES = {
     "population": "population.csv",
 }
 
+# Parse serialized country dict strings into plain country names
 def clean_country_name(value):
-    """Extract country name from serialized World Bank country objects."""
     if pd.isna(value):
         return None
 
@@ -50,6 +51,7 @@ def clean_country_name(value):
 
 
 def load_indicator(indicator, filename):
+    # Read one raw indicator CSV and validate required columns and uniqueness
     path = RAW_DIR / filename
 
     if not path.exists():
@@ -90,6 +92,7 @@ def load_indicator(indicator, filename):
 
 
 def main():
+    # Process each World Bank indicator and build wide and long country-year outputs
     print("=" * 75)
     print("NEXUS360 — WORLD BANK PROCESSING")
     print("=" * 75)

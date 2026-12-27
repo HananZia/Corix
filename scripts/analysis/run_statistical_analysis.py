@@ -6,9 +6,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-# ============================================================
-# Corix — PHASE 4: STATISTICAL ANALYSIS
-# ============================================================
+# Phase 4: pooled, between-country, and within-panel statistical analysis
 
 ROOT = Path(__file__).resolve().parents[2]
 INPUT = ROOT / "data" / "analysis" / "country_year_engineered.csv"
@@ -34,8 +32,8 @@ VARS = [
 ]
 
 
+# Compute Spearman correlation matrix plus pairwise sample sizes and p-values
 def pairwise_spearman(df: pd.DataFrame, cols: list[str], label: str) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Compute Spearman correlation matrix plus pairwise sample sizes and p-values."""
     num = df[cols].apply(pd.to_numeric, errors="coerce")
     corr = num.corr(method="spearman", min_periods=20)
 
@@ -64,6 +62,7 @@ def pairwise_spearman(df: pd.DataFrame, cols: list[str], label: str) -> tuple[pd
     return corr, pd.DataFrame(detail_rows)
 
 
+# Render and save a labeled Spearman correlation heatmap
 def plot_corr_heatmap(corr: pd.DataFrame, title: str, out_path: Path) -> None:
     fig, ax = plt.subplots(figsize=(10, 8))
     im = ax.imshow(corr.values, vmin=-1, vmax=1, cmap="coolwarm", aspect="auto")

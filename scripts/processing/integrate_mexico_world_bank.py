@@ -6,9 +6,7 @@ import shutil
 import pandas as pd
 
 
-# ============================================================
-# NEXUS360 — INTEGRATE MEXICO INTO WORLD BANK RAW DATA
-# ============================================================
+# Integrate recovered Mexico World Bank records into the raw indicator CSVs
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -35,7 +33,7 @@ print("=" * 70)
 print("NEXUS360 — WORLD BANK MEXICO INTEGRATION")
 print("=" * 70)
 
-# Prepare every merged dataset before modifying original files.
+# Validate all five recovered datasets before touching any original files
 prepared = {}
 report_rows = []
 
@@ -204,7 +202,7 @@ for indicator in INDICATORS:
 
 print(f"\nOriginal files backed up to:\n{backup_folder}")
 
-# Write temporary files first.
+# Atomic replacement: write temp files first, then swap over originals
 temporary_files = {}
 
 for indicator, dataframe in prepared.items():

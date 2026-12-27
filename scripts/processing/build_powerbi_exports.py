@@ -2,9 +2,7 @@ from pathlib import Path
 import shutil
 import pandas as pd
 
-# ============================================================
-# Corix — BUILD POWER BI READY DATA EXPORTS (data/powerbi/)
-# ============================================================
+# Build Power BI ready CSV exports and relationship metadata in data/powerbi/
 
 ROOT = Path(__file__).resolve().parents[2]
 MODEL_DIR = ROOT / "data" / "processed" / "model"
@@ -51,8 +49,8 @@ REGION_MAP = {
 REGIONAL_PEERS = {"IND", "BGD", "NPL", "IRN", "IDN", "TUR", "EGY"}
 
 
+# Derive descriptive non-ranking labels for each KMeans cluster ID
 def assign_cluster_labels(clusters_df: pd.DataFrame, profiles_df: pd.DataFrame) -> dict[int, str]:
-    """Derive descriptive, non-ranking labels for each KMeans cluster ID."""
     labels = {}
     for _, row in profiles_df.iterrows():
         cid = int(row["Cluster"])
@@ -68,7 +66,7 @@ def assign_cluster_labels(clusters_df: pd.DataFrame, profiles_df: pd.DataFrame) 
 
 
 def main():
-    # 1. Enriched Dim_Country
+    # 1. Enriched Dim_Country with cluster archetypes and peer groups
     dim_country = pd.read_csv(MODEL_DIR / "Dim_Country.csv")
     clusters = pd.read_csv(EVAL_DIR / "country_clusters.csv")[["Country_ISO3", "Cluster"]]
     profiles = pd.read_csv(EVAL_DIR / "cluster_profiles.csv")

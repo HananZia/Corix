@@ -15,9 +15,7 @@ from reportlab.platypus import (
     TableStyle,
 )
 
-# ============================================================
-# Corix — GENERATE TECHNICAL RESULTS PDF REPORT IN docs/
-# ============================================================
+# Generate the Corix technical results PDF report in docs/
 
 ROOT = Path(__file__).resolve().parents[2]
 DOCS_DIR = ROOT / "docs"
@@ -30,6 +28,7 @@ LIGHT_BG = colors.HexColor("#F2F5F9")
 BORDER = colors.HexColor("#CBD5E1")
 
 
+# Build ReportLab paragraph styles for titles, headings, body, and tables
 def build_styles():
     styles = getSampleStyleSheet()
     styles.add(
@@ -126,6 +125,7 @@ def build_styles():
     return styles
 
 
+# Format a DataFrame into a styled ReportLab table with alternating row shading
 def make_table(df: pd.DataFrame, col_widths: list[float], styles) -> Table:
     header = [Paragraph(str(c), styles["TableHeader"]) for c in df.columns]
     rows = [header]
@@ -150,6 +150,7 @@ def make_table(df: pd.DataFrame, col_widths: list[float], styles) -> Table:
     return tbl
 
 
+# Embed a PNG figure scaled to width_in while preserving aspect ratio
 def add_image(path: Path, width_in: float, caption: str, styles, story: list) -> None:
     if not path.exists():
         return
@@ -164,6 +165,7 @@ def add_image(path: Path, width_in: float, caption: str, styles, story: list) ->
     story.append(Paragraph(caption, styles["Caption"]))
 
 
+# Draw running header and page number footer on every PDF page
 def draw_header_footer(canvas, doc):
     canvas.saveState()
     canvas.setFont("Helvetica", 8)
@@ -175,6 +177,7 @@ def draw_header_footer(canvas, doc):
     canvas.restoreState()
 
 
+# Format numeric values with compact B/M suffixes for large magnitudes
 def fmt_num(x, decimals=2):
     if pd.isna(x):
         return "NA"

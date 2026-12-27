@@ -2,12 +2,7 @@
 from pathlib import Path
 import pandas as pd
 
-# ============================================================
-# Corix — COMTRADE AGGREGATION AUDIT
-# Purpose:
-# Test candidate filters for world-total trade records.
-# Original data is read-only; no source data is modified.
-# ============================================================
+# Test candidate world-total filters on UN Comtrade data without modifying source files
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
@@ -51,8 +46,8 @@ GRAIN = [
 ]
 
 
+# Normalize codes without changing their meaning
 def normalize_code(series):
-    """Normalize codes without changing their meaning."""
     result = series.astype("string").str.strip()
     result = result.str.replace(r"\.0$", "", regex=True)
     result = result.replace(
@@ -67,8 +62,8 @@ def print_section(title):
     print("=" * 75)
 
 
+# Calculate coverage and grain metrics for a candidate filter
 def evaluate_candidate(name, mask, df):
-    """Calculate coverage and grain metrics for a candidate filter."""
 
     subset = df.loc[mask].copy()
 
@@ -206,9 +201,7 @@ def main():
         f"{len(df) - len(scoped):,}"
     )
 
-    # --------------------------------------------------------
     # 1. Candidate filter definitions
-    # --------------------------------------------------------
 
     partner_world = scoped["partnerCode"].eq("0")
     partner2_world = scoped["partner2Code"].eq("0")
@@ -250,9 +243,7 @@ def main():
         ),
     }
 
-    # --------------------------------------------------------
     # 2. Evaluate each candidate
-    # --------------------------------------------------------
 
     print_section("1. CANDIDATE FILTER COMPARISON")
 
@@ -282,9 +273,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 3. Dimension distributions
-    # --------------------------------------------------------
 
     print_section("2. DIMENSION VALUE DISTRIBUTIONS")
 
@@ -324,9 +313,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 4. Detailed grain and duplicate investigation
-    # --------------------------------------------------------
 
     print_section("3. DETAILED DUPLICATE INVESTIGATION")
 
@@ -373,9 +360,7 @@ def main():
     else:
         print("The all-four-conditions candidate returned zero records.")
 
-    # --------------------------------------------------------
     # 5. Country-year coverage for each candidate
-    # --------------------------------------------------------
 
     print_section("4. COUNTRY-YEAR COVERAGE")
 
@@ -410,9 +395,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 6. Missing expected combinations for all-four candidate
-    # --------------------------------------------------------
 
     print_section("5. MISSING EXPECTED COMBINATIONS")
 
@@ -453,9 +436,7 @@ def main():
         f"Missing combinations: {len(missing_combinations):,}"
     )
 
-    # --------------------------------------------------------
     # 7. Commodity and flow coverage
-    # --------------------------------------------------------
 
     print_section("6. COMMODITY AND FLOW COVERAGE")
 
@@ -494,9 +475,7 @@ def main():
 
     print(commodity_flow.to_string(index=False))
 
-    # --------------------------------------------------------
     # 8. Final summary
-    # --------------------------------------------------------
 
     print_section("7. AUDIT SUMMARY")
 

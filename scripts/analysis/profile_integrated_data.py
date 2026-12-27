@@ -4,9 +4,7 @@ from pathlib import Path
 import shutil
 import pandas as pd
 
-# ============================================================
-# Corix — PHASE 1: FREEZE SNAPSHOT & PROFILE INTEGRATED DATA
-# ============================================================
+# Phase 1: freeze integrated model snapshot and generate profiling reports
 
 ROOT = Path(__file__).resolve().parents[2]
 MODEL_DIR = ROOT / "data" / "processed" / "model"
@@ -17,6 +15,7 @@ ANALYSIS_DIR.mkdir(parents=True, exist_ok=True)
 OUT.mkdir(parents=True, exist_ok=True)
 
 
+# Compute SHA-256 checksum for a file in 64 KB chunks
 def sha256_file(path: Path) -> str:
     h = hashlib.sha256()
     with path.open("rb") as f:
@@ -25,8 +24,8 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+# Return structured domain, unit, source, and definition for Fact_Country_Year columns
 def infer_column_metadata(col: str) -> dict:
-    """Return structured domain, unit, source, and definition for Fact_Country_Year columns."""
     static_meta = {
         "Country_Name": ("Identifier", "Text", "World Bank", "Country display name", "Country"),
         "Country_ISO3": ("Identifier", "ISO 3166-1 alpha-3", "World Bank", "Primary country key", "Country"),
@@ -197,8 +196,8 @@ def infer_column_metadata(col: str) -> dict:
     }
 
 
+# Classify structural vs source missingness reasons for the missingness register
 def classify_missingness(col: str, missing_count: int) -> tuple[str, str]:
-    """Classify structural vs source missingness reasons for the missingness register."""
     if missing_count == 0:
         return "Complete", "No missing observations in 2010-2025 panel."
 
@@ -238,8 +237,8 @@ def classify_missingness(col: str, missing_count: int) -> tuple[str, str]:
     return "Source", "Observed missing values in source dataset."
 
 
+# Create stable frozen snapshot of Fact_Country_Year and manifest without touching source model
 def freeze_snapshot() -> Path:
-    """Create stable frozen snapshot of Fact_Country_Year and manifest without touching source model."""
     src_fact = MODEL_DIR / "Fact_Country_Year.csv"
     dst_fact = ANALYSIS_DIR / "Fact_Country_Year_snapshot.csv"
     shutil.copy2(src_fact, dst_fact)

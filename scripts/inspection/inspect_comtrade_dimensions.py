@@ -2,10 +2,7 @@
 from pathlib import Path
 import pandas as pd
 
-# ============================================================
-# Corix — COMTRADE DIMENSIONAL INVESTIGATION
-# Diagnostic only: does not modify source data.
-# ============================================================
+# Diagnostic inspection of UN Comtrade dimensions (read-only)
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -27,12 +24,14 @@ EXPECTED_COUNTRIES = [
 EXPECTED_YEARS = list(range(2010, 2026))
 
 
+# Print a section header in console output
 def section(title):
     print("\n" + "=" * 90)
     print(title)
     print("=" * 90)
 
 
+# Print top value counts for a categorical column
 def distribution(df, column):
     print(f"\n{column} DISTRIBUTION:")
 
@@ -52,9 +51,7 @@ def distribution(df, column):
     return result
 
 
-# ============================================================
-# LOAD DATA
-# ============================================================
+# Load combined Comtrade dataset
 
 section("Corix — COMTRADE DIMENSIONAL INVESTIGATION")
 
@@ -69,9 +66,7 @@ print(f"Total records: {len(df):,}")
 print(f"Total columns: {len(df.columns)}")
 
 
-# ============================================================
-# 1. REPORTER AND YEAR COVERAGE
-# ============================================================
+# 1. Reporter and year coverage
 
 section("1. REPORTER AND YEAR COVERAGE")
 
@@ -137,9 +132,7 @@ missing_years_df.to_csv(
 )
 
 
-# ============================================================
-# 2. PARTNER DIMENSIONS
-# ============================================================
+# 2. Partner dimensions
 
 section("2. PARTNER DIMENSION INVESTIGATION")
 
@@ -162,9 +155,7 @@ partner_summary.to_csv(
 )
 
 
-# ============================================================
-# 3. CLASSIFICATION DIMENSION
-# ============================================================
+# 3. Classification dimension
 
 section("3. CLASSIFICATION INVESTIGATION")
 
@@ -209,9 +200,7 @@ print(
 )
 
 
-# ============================================================
-# 4. CUSTOMS AND TRANSPORT DIMENSIONS
-# ============================================================
+# 4. Customs and transport dimensions
 
 section("4. CUSTOMS AND TRANSPORT INVESTIGATION")
 
@@ -243,9 +232,7 @@ for dimension in ["customsCode", "motCode", "qtyUnitCode"]:
     )
 
 
-# ============================================================
-# 5. REFERENCE PERIOD AND FREQUENCY
-# ============================================================
+# 5. Reference period and frequency
 
 section("5. REFERENCE PERIOD INVESTIGATION")
 
@@ -259,9 +246,7 @@ for column in [
     distribution(df, column)
 
 
-# ============================================================
-# 6. AGGREGATION DIMENSION COUNTS
-# ============================================================
+# 6. Aggregation dimension counts
 
 section("6. DIMENSIONAL UNIQUENESS ANALYSIS")
 
@@ -309,9 +294,7 @@ dimension_counts.to_csv(
 )
 
 
-# ============================================================
-# 7. CHECK IDENTICAL FULL ROWS
-# ============================================================
+# 7. Check identical full rows
 
 section("7. EXACT DUPLICATE ROW CHECK")
 
@@ -328,9 +311,7 @@ if exact_duplicates:
     )
 
 
-# ============================================================
-# 8. VALUE SUMMARIES BY CLASSIFICATION
-# ============================================================
+# 8. Value summaries by classification
 
 section("8. PRIMARY VALUE BY CLASSIFICATION")
 
@@ -352,9 +333,7 @@ classification_values.to_csv(
 )
 
 
-# ============================================================
-# FINAL SUMMARY
-# ============================================================
+# Final summary
 
 section("INVESTIGATION COMPLETE")
 

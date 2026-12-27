@@ -1,9 +1,7 @@
 from pathlib import Path
 import pandas as pd
 
-# ============================================================
-# CORIX — FAOSTAT DATA PROCESSING & VALIDATION
-# ============================================================
+# Process and validate raw FAOSTAT crop production data
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -35,9 +33,7 @@ CROP_MAPPING = {
     "Wheat": "Wheat"
 }
 
-# ============================================================
-# 1. LOAD RAW DATA
-# ============================================================
+# Load raw FAOSTAT CSV and verify required schema columns
 
 print("=" * 65)
 print("CORIX — FAOSTAT PROCESSING")
@@ -61,9 +57,7 @@ missing_columns = [c for c in required_columns if c not in df.columns]
 if missing_columns:
     raise ValueError(f"Missing required columns: {missing_columns}")
 
-# ============================================================
-# 2. STANDARDIZE DATA
-# ============================================================
+# Standardize numeric types, crop names, and output column names
 
 df["Year"] = pd.to_numeric(df["Year"], errors="coerce")
 df["Value"] = pd.to_numeric(df["Value"], errors="coerce")
@@ -112,9 +106,7 @@ final_columns = [c for c in preferred_columns if c in df.columns]
 remaining_columns = [c for c in df.columns if c not in final_columns]
 df = df[final_columns + remaining_columns]
 
-# ============================================================
-# 3. DUPLICATE VALIDATION
-# ============================================================
+# Check for duplicate Country-Year-Crop-Indicator keys
 
 key_columns = [
     "Country", "Year", "Crop", "Indicator"
@@ -132,9 +124,7 @@ duplicate_rows.to_csv(
 # Do not automatically delete duplicates.
 print(f"Duplicate key records: {len(duplicate_rows):,}")
 
-# ============================================================
-# 4. COUNTRY COVERAGE
-# ============================================================
+# Summarize record coverage by country
 
 country_coverage = (
     df.groupby("Country")
@@ -154,9 +144,7 @@ country_coverage.to_csv(
     index=False
 )
 
-# ============================================================
-# 5. COUNTRY-YEAR COVERAGE
-# ============================================================
+# Summarize record coverage by country and year
 
 country_year_coverage = (
     df.groupby(["Country", "Year"])
@@ -173,9 +161,7 @@ country_year_coverage.to_csv(
     index=False
 )
 
-# ============================================================
-# 6. CROP-INDICATOR COVERAGE
-# ============================================================
+# Summarize record coverage by crop and indicator
 
 crop_element_coverage = (
     df.groupby(["Crop", "Indicator"])
@@ -195,9 +181,7 @@ crop_element_coverage.to_csv(
     index=False
 )
 
-# ============================================================
-# 7. MISSING COUNTRY REPORT
-# ============================================================
+# Identify any expected countries absent from the raw extract
 
 available_countries = set(df["Country"].dropna().unique())
 
@@ -212,9 +196,7 @@ pd.DataFrame({
     index=False
 )
 
-# ============================================================
-# 8. MISSING VALUE ANALYSIS
-# ============================================================
+# Profile missing values by country and crop-indicator pair
 
 missing_value_rows = df[df["Value"].isna()].copy()
 
@@ -261,15 +243,11 @@ missing_by_crop_indicator.to_csv(
     index=False
 )
 
-# ============================================================
-# 9. SAVE PROCESSED DATA
-# ============================================================
+# Write processed FAOSTAT dataset
 
 df.to_csv(OUTPUT_FILE, index=False)
 
-# ============================================================
-# 10. FINAL SUMMARY
-# ============================================================
+# Print processing summary
 
 print("\n" + "=" * 65)
 print("FAOSTAT PROCESSING COMPLETED")

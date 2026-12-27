@@ -16,9 +16,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-# ============================================================
-# Corix — PHASE 5 & 6: TRAIN & EVALUATE FORECAST MODELS
-# ============================================================
+# Phase 5 & 6: train and evaluate t+1 electricity generation forecast models (v1)
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "analysis" / "forecast_dataset.csv"
@@ -55,6 +53,7 @@ MULTI_FEATURES = [
 ]
 
 
+# Compute symmetric mean absolute percentage error (sMAPE) in percent
 def smape(actual: np.ndarray, predicted: np.ndarray) -> float:
     denom = np.abs(actual) + np.abs(predicted)
     mask = denom > 0
@@ -63,6 +62,7 @@ def smape(actual: np.ndarray, predicted: np.ndarray) -> float:
     return float(np.mean(200.0 * np.abs(predicted[mask] - actual[mask]) / denom[mask]))
 
 
+# Compute standard regression metrics for one model on a chronological split
 def evaluate(model_name: str, split_name: str, part: pd.DataFrame, predicted: np.ndarray) -> dict:
     actual = part[TARGET].to_numpy(dtype=float)
     pred = np.asarray(predicted, dtype=float)
@@ -80,6 +80,7 @@ def evaluate(model_name: str, split_name: str, part: pd.DataFrame, predicted: np
 
 
 def main():
+    # Load forecast dataset and partition chronologically into train, validation, and test
     df = pd.read_csv(DATA)
 
     train = df[df[YEAR] <= 2018].copy()

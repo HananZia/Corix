@@ -1,4 +1,5 @@
 
+# Inspect schemas, data types, and missingness across all processed datasets
 from pathlib import Path
 import pandas as pd
 
@@ -28,6 +29,7 @@ print("=" * 75)
 print("Corix — PROCESSED DATASET SCHEMA INSPECTION")
 print("=" * 75)
 
+# Collect column types and missing counts for each processed CSV
 for relative_path in files:
 
     path = DATA_DIR / relative_path

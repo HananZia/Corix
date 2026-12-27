@@ -1,4 +1,5 @@
 
+# Validate combined UN Comtrade world-total dataset coverage, flags, and duplicate keys
 from pathlib import Path
 import pandas as pd
 
@@ -30,6 +31,7 @@ EXPECTED_FLOWS = ["M", "X"]
 
 
 def main():
+    # Load combined Comtrade dataset and run diagnostic coverage checks
 
     print("=" * 65)
     print("Corix - COMTRADE DATA VALIDATION")

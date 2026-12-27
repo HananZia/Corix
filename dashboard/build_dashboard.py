@@ -1,4 +1,4 @@
-"""Builds the Corix Power BI project (PBIP): data model, measures and 4 report pages and a tooltip page."""
+# Build the Corix Power BI project (PBIP): data model, DAX measures, 4 report pages, and tooltip page
 import json
 import shutil
 from pathlib import Path
@@ -62,16 +62,18 @@ MEASURES = {
 }
 
 
+# Write UTF-8 text file with LF line endings
 def write(path, text):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8", newline="\n")
 
 
+# Serialize and write a formatted JSON file
 def write_json(path, obj):
     write(path, json.dumps(obj, indent=2))
 
 
-# ---------------------------------------------------------------- data model
+# Data model generation helpers
 def column_types(frame):
     for name, dtype in frame.dtypes.items():
         if dtype == bool:
@@ -89,8 +91,8 @@ CATEGORIES = ["Low (<25%)", "Low-Medium (25-<50%)", "Medium-High (50-<75%)", "Hi
 GROUPS = {0: "Fossil exporters", 1: "Emerging", 2: "Hydro / renewable", 3: "High income"}
 
 
+# Power Query cleaning steps applied after column type conversion
 def extra_steps(table):
-    """Cleaning steps after type setting: (step name, M using {prev}, new columns)."""
     if table == "Food":
         return [("Removed China total rows", "Table.SelectRows({prev}, each [Country_ISO3] <> null)", [])]
     if table == "Country_Year":
@@ -109,6 +111,7 @@ def extra_steps(table):
     return []
 
 
+# Generate TMDL table definition, measures, and Power Query M partition
 def table_tmdl(table, file):
     frame = pd.read_csv(DATA / file, low_memory=False)
     out = [f"table {table}", ""]
@@ -141,6 +144,7 @@ def table_tmdl(table, file):
     return "\n".join(out)
 
 
+# Copy CSVs and emit SemanticModel TMDL files and relationships
 def build_model():
     DATA.mkdir(exist_ok=True)
     for file in TABLES.values():
@@ -163,7 +167,7 @@ def build_model():
         write(d / "tables" / f"{table}.tmdl", table_tmdl(table, file))
 
 
-# ---------------------------------------------------------------- report
+# Report visual and page layout helpers
 def literal(value):
     return {"expr": {"Literal": {"Value": value}}}
 
@@ -174,8 +178,8 @@ NAMES = {"Region_Group": "Region", "Country_Name": "Country", "Electricity_Sourc
          "Country_Group": "Country group", "Country Years": "Number of country-years"}
 
 
+# Resolve a 'Table.Column' or '[Measure]' string into a Power BI projection object
 def projection(spec):
-    """'Table.Column' is a column, '[Name]' is a measure."""
     if spec.startswith("["):
         table, prop, kind = "Country_Year", spec[1:-1], "Measure"
     else:
@@ -188,6 +192,7 @@ def projection(spec):
     return out
 
 
+# Build a Power BI visual container JSON specification
 def visual(kind, title, box, roles, sort=None, objects=None, sync=None, names=None):
     x, y, w, h = box
     state = {role: {"projections": [projection(s) for s in specs]} for role, specs in roles.items()}
@@ -247,8 +252,8 @@ def lit_color(c):
     return {"solid": {"color": literal(f"'{c}'")}}
 
 
+# Fixed color mapping per category so colors stay consistent across pages
 def colored(column, colors, **extra):
-    """Fixed colour per category, so a colour means the same thing on every page."""
     table, prop = column.split(".")
     points = [{"properties": {"fill": lit_color(c)}, "selector": {"data": [{"scopeId": {"Comparison": {
         "ComparisonKind": 0,
@@ -332,6 +337,7 @@ def heading_small(text, box):
     return out
 
 
+# Assemble the three main pages, drillthrough profile page, and tooltip page
 def pages():
     overview = [heading("Corix: Overview of Electricity and Water", (10, 10, 620, 50)), *slicers(),
         card("Electricity generation in latest year (TWh)", (10, 78, 415, 100), "[Generation Latest Year TWh]"),
@@ -388,6 +394,7 @@ def pages():
             ("profile", "Country Profile", profile_page()), ("countrytip", "Country tooltip", tooltip_page())]
 
 
+# Emit PBIP, PBIR, and all page/visual JSON files under Corix.Report
 def build_report():
     shutil.rmtree(REPORT / "definition", ignore_errors=True)
     write_json(HERE / "Corix.pbip", {"version": "1.0", "artifacts": [{"report": {"path": "Corix.Report"}}],

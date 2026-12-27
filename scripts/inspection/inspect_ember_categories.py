@@ -1,4 +1,5 @@
 
+# Validate Ember electricity source categories and target country coverage
 from pathlib import Path
 import pandas as pd
 
@@ -31,6 +32,7 @@ countries = [
     "Brazil", "Argentina", "Australia", "Mexico"
 ]
 
+# Summarize year and source coverage for the 30 target countries
 country_df = df[df["Area"].isin(countries)].copy()
 
 coverage = (

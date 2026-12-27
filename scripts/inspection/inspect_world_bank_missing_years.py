@@ -1,4 +1,5 @@
 
+# Report exact missing years per country for each processed World Bank indicator
 from pathlib import Path
 import pandas as pd
 
@@ -23,6 +24,7 @@ print("=" * 70)
 print("WORLD BANK — EXACT MISSING YEARS")
 print("=" * 70)
 
+# List missing years grouped by ISO3 and country name for each indicator
 for indicator in indicators:
     print(f"\n{indicator.upper()}")
 

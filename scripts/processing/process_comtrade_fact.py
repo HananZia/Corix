@@ -2,9 +2,7 @@
 from pathlib import Path
 import pandas as pd
 
-# ============================================================
-# CORIX — PROCESS COMTRADE FACT TABLE
-# ============================================================
+# Process clean Comtrade world totals into Fact_Trade and dimension tables
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -43,9 +41,7 @@ FLOW_NAMES = {
     "X": "Exports"
 }
 
-# ============================================================
-# MAIN
-# ============================================================
+# Entry point to validate, standardize, and export Fact_Trade and trade dimensions
 
 def main():
 
@@ -71,9 +67,7 @@ def main():
 
     print(f"\nInput records: {original_count:,}")
 
-    # --------------------------------------------------------
     # 1. Standardize key fields
-    # --------------------------------------------------------
 
     df["Country_ISO3"] = (
         df["Corix_reporter"].astype(str).str.strip().str.upper()
@@ -102,9 +96,7 @@ def main():
 
     df["Flow"] = df["Flow_Code"].map(FLOW_NAMES)
 
-    # --------------------------------------------------------
     # 2. Validate required fields
-    # --------------------------------------------------------
 
     required_columns = [
         "Country_ISO3",
@@ -132,9 +124,7 @@ def main():
             "Review invalid_required_records.csv."
         )
 
-    # --------------------------------------------------------
     # 3. Validate allowed project dimensions
-    # --------------------------------------------------------
 
     unexpected_countries = sorted(
         set(df["Country_ISO3"]) - set(COUNTRIES)
@@ -163,9 +153,7 @@ def main():
             f"Unexpected flows: {unexpected_flows}"
         )
 
-    # --------------------------------------------------------
     # 4. Define Fact_Trade columns
-    # --------------------------------------------------------
 
     fact = pd.DataFrame({
 
@@ -230,9 +218,7 @@ def main():
 
     })
 
-    # --------------------------------------------------------
     # 5. Validate intended grain
-    # --------------------------------------------------------
 
     grain = [
         "Country_ISO3",
@@ -259,9 +245,7 @@ def main():
             "Fact_Trade was not saved."
         )
 
-    # --------------------------------------------------------
     # 6. Build commodity dimension
-    # --------------------------------------------------------
 
     dim_commodity = pd.DataFrame([
         {
@@ -276,9 +260,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 7. Build trade flow dimension
-    # --------------------------------------------------------
 
     dim_flow = pd.DataFrame([
         {
@@ -293,9 +275,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 8. Country-year coverage
-    # --------------------------------------------------------
 
     country_year = (
         fact.groupby(["Country_ISO3", "Year"])
@@ -327,9 +307,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 9. Commodity-flow coverage
-    # --------------------------------------------------------
 
     commodity_flow = (
         fact.groupby(["Commodity_Code", "Flow_Code"])
@@ -348,9 +326,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 10. Generate missing expected combinations
-    # --------------------------------------------------------
 
     expected = pd.MultiIndex.from_product(
         [
@@ -380,9 +356,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 11. Classification coverage
-    # --------------------------------------------------------
 
     classification_coverage = (
         fact.groupby(
@@ -402,9 +376,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 12. Missing value audit
-    # --------------------------------------------------------
 
     value_columns = [
         "Trade_Value_USD",
@@ -431,17 +403,13 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 13. Save Fact_Trade
-    # --------------------------------------------------------
 
     output_file = OUTPUT_DIR / "Fact_Trade.csv"
 
     fact.to_csv(output_file, index=False)
 
-    # --------------------------------------------------------
     # 14. Final validation summary
-    # --------------------------------------------------------
 
     summary = pd.DataFrame([{
         "Input_Records": original_count,
@@ -468,9 +436,7 @@ def main():
         index=False
     )
 
-    # --------------------------------------------------------
     # 15. Console report
-    # --------------------------------------------------------
 
     print("\n" + "=" * 75)
     print("FACT_TRADE VALIDATION")

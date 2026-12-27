@@ -43,6 +43,7 @@ COUNTRIES = {
     "AUS": "Australia",
 }
 
+# World Bank indicator codes mapped to output column names
 INDICATORS = {
     "ER.H2O.FWST.ZS": "water_stress",
     "AG.LND.PRCP.MM": "average_precipitation",
@@ -58,6 +59,7 @@ BASE_URL = "https://api.worldbank.org/v2"
 
 
 def fetch_indicator(indicator_code, indicator_name):
+    # Query the World Bank v2 API across all target countries and paginate results
     country_codes = ";".join(COUNTRIES.keys())
 
     url = (
@@ -117,6 +119,7 @@ def fetch_indicator(indicator_code, indicator_name):
         "indicator",
     ]].copy()
 
+    # Standardize column names and coerce year and metric values to numeric
     df.rename(columns={
         "country": "country_name",
         "countryiso3code": "iso3",
@@ -130,6 +133,7 @@ def fetch_indicator(indicator_code, indicator_name):
         df[indicator_name], errors="coerce"
     )
 
+    # Filter to target countries and year window before saving
     df = df[df["iso3"].isin(COUNTRIES.keys())]
     df = df[
         (df["year"] >= START_YEAR) &
@@ -154,6 +158,7 @@ def fetch_indicator(indicator_code, indicator_name):
 
 
 def main():
+    # Download each configured World Bank indicator independently
     for code, name in INDICATORS.items():
         try:
             fetch_indicator(code, name)

@@ -1,4 +1,5 @@
 
+# Inspect raw World Bank indicator CSVs for row counts, columns, and missingness
 from pathlib import Path
 import pandas as pd
 
@@ -9,6 +10,7 @@ print("=" * 75)
 print("NEXUS360 — WORLD BANK DATA INSPECTION")
 print("=" * 75)
 
+# Summarize schema and missing counts for each raw indicator file
 for file in sorted(RAW_DIR.glob("*.csv")):
     print(f"\n{'=' * 75}")
     print(f"FILE: {file.name}")

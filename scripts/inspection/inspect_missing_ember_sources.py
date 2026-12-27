@@ -1,4 +1,5 @@
 
+# Profile missingness in processed Ember data by electricity source and 2025 country coverage
 from pathlib import Path
 import pandas as pd
 

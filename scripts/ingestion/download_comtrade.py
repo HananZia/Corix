@@ -10,9 +10,7 @@ from dotenv import load_dotenv
 from tqdm import tqdm
 
 
-# ============================================================
-# Corix - UN COMTRADE WORLD TRADE DATA DOWNLOADER
-# ============================================================
+# UN Comtrade world trade data downloader
 
 ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
@@ -24,9 +22,10 @@ BASE_URL = "https://comtradeapi.un.org/data/v1/get/C/A/HS"
 START_YEAR = 2010
 END_YEAR = 2025
 
-# Four-year batches: 2010-2013, 2014-2017, etc.
+# Four-year batches keep each API response well under the 100k record cap
 BATCH_SIZE = 4
 
+# Target HS4 agricultural and energy commodities
 COMMODITIES = [
     "1001",  # Wheat
     "1005",  # Maize
@@ -90,6 +89,7 @@ PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def year_batches():
+    # Split the full year range into contiguous multi-year chunks
     batches = []
 
     for start in range(START_YEAR, END_YEAR + 1, BATCH_SIZE):
@@ -100,6 +100,7 @@ def year_batches():
 
 
 def download_batch(session, country, reporter_code, years):
+    # Fetch one country and multi-year batch from the Comtrade API
     year_label = f"{years[0]}_{years[-1]}"
 
     csv_path = BATCH_DIR / f"{country}_{year_label}.csv"
@@ -187,6 +188,7 @@ def download_batch(session, country, reporter_code, years):
 
 
 def main():
+    # Validate API key and iterate through all country-batch download tasks
     print("=" * 62)
     print("Corix - UN COMTRADE WORLD DATA EXTRACTION")
     print("=" * 62)

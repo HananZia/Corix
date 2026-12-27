@@ -1,4 +1,5 @@
 
+# Probe UN Comtrade API reporter codes for India, France, and Australia
 from pathlib import Path
 import os
 import requests
@@ -24,6 +25,7 @@ tests = [
     ("Australia control", 36),
 ]
 
+# Test wheat imports in 2023 for each candidate reporter code
 for name, reporter_code in tests:
     params = {
         "reporterCode": reporter_code,

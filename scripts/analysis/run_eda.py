@@ -5,9 +5,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-# ============================================================
-# Corix — PHASE 2: EXPLORATORY DATA ANALYSIS (EDA)
-# ============================================================
+# Phase 2: exploratory data analysis tables and plots from frozen snapshot
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "analysis" / "Fact_Country_Year_snapshot.csv"
@@ -38,6 +36,7 @@ CROPS = ["Wheat", "Maize", "Rice", "Soybeans", "Sugar_cane"]
 PEERS = ["PAK", "IND", "BGD", "NPL", "IRN", "IDN", "TUR", "EGY"]
 
 
+# Plot global annual median trends and value histograms for core features
 def plot_trends_and_distributions(df: pd.DataFrame) -> None:
     for col in CORE_FEATURES:
         if col not in df.columns:
@@ -69,6 +68,7 @@ def plot_trends_and_distributions(df: pd.DataFrame) -> None:
             plt.close(fig)
 
 
+# Summarize crop production and yield by country and rank top/bottom performers
 def eda_food(df: pd.DataFrame) -> None:
     rows = []
     top_bottom_rows = []
@@ -110,6 +110,7 @@ def eda_food(df: pd.DataFrame) -> None:
     pd.concat(top_bottom_rows, ignore_index=True).to_csv(OUT / "food_top_bottom_by_crop.csv", index=False)
 
 
+# Summarize water stress and precipitation coverage and plot latest water stress
 def eda_water_climate(df: pd.DataFrame) -> None:
     wc = (
         df.groupby(["Country_ISO3", "Country_Name"], as_index=False)
@@ -153,6 +154,7 @@ def eda_water_climate(df: pd.DataFrame) -> None:
     plt.close(fig)
 
 
+# Summarize electricity generation, emissions intensity, and mix shares by country
 def eda_energy(df: pd.DataFrame) -> None:
     ren_cols = [
         "Energy_Share_Bioenergy_Percent",
@@ -209,6 +211,7 @@ def eda_energy(df: pd.DataFrame) -> None:
     plt.close(fig)
 
 
+# Summarize selected-commodity trade totals by country, year, and commodity
 def eda_trade(df: pd.DataFrame) -> None:
     tmp = df.copy()
     tmp["Selected_Trade_Balance_USD"] = (
@@ -276,6 +279,7 @@ def eda_trade(df: pd.DataFrame) -> None:
     plt.close(fig)
 
 
+# Compare cross-domain country means and Pakistan vs regional peer trends
 def eda_cross_domain_and_pakistan(df: pd.DataFrame) -> None:
     # Latest country comparison (Section 6.3 output)
     candidate = "gdp_current_usd"

@@ -2,9 +2,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-# ============================================================
-# Corix — PHASE 5: BUILD FORECAST DATASET (NO LEAKAGE)
-# ============================================================
+# Phase 5: build leakage-free forecast dataset with t+1 target and lagged predictors
 
 ROOT = Path(__file__).resolve().parents[2]
 INPUT = ROOT / "data" / "analysis" / "country_year_engineered.csv"
@@ -15,6 +13,7 @@ TARGET = "Energy_Total_Generation_TWh"
 
 
 def main():
+    # Sort panel by country and year so group shifts align chronologically
     df = pd.read_csv(INPUT).sort_values(["Country_ISO3", "Year"]).reset_index(drop=True)
     if TARGET not in df.columns:
         raise KeyError(f"Target not found: {TARGET}")
