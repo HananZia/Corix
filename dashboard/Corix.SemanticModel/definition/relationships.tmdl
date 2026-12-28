@@ -1,32 +1,48 @@
-relationship Country_Year_Dim_Country
+relationship Country_Year_Dim_Country_Country_ISO3
 	fromColumn: Country_Year.Country_ISO3
 	toColumn: Dim_Country.Country_ISO3
 
-relationship Energy_Dim_Country
+relationship Energy_Dim_Country_Country_ISO3
 	fromColumn: Energy.Country_ISO3
 	toColumn: Dim_Country.Country_ISO3
 
-relationship Food_Dim_Country
+relationship Food_Dim_Country_Country_ISO3
 	fromColumn: Food.Country_ISO3
 	toColumn: Dim_Country.Country_ISO3
 
-relationship Trade_Dim_Country
+relationship Trade_Dim_Country_Country_ISO3
 	fromColumn: Trade.Country_ISO3
 	toColumn: Dim_Country.Country_ISO3
 
-relationship Country_Year_Dim_Year
+relationship ML_Forecasts_Dim_Country_Country_ISO3
+	fromColumn: ML_Forecasts.Country_ISO3
+	toColumn: Dim_Country.Country_ISO3
+
+relationship Country_Year_Dim_Year_Year
 	fromColumn: Country_Year.Year
 	toColumn: Dim_Year.Year
 
-relationship Energy_Dim_Year
+relationship Energy_Dim_Year_Year
 	fromColumn: Energy.Year
 	toColumn: Dim_Year.Year
 
-relationship Food_Dim_Year
+relationship Food_Dim_Year_Year
 	fromColumn: Food.Year
 	toColumn: Dim_Year.Year
 
-relationship Trade_Dim_Year
+relationship Trade_Dim_Year_Year
 	fromColumn: Trade.Year
 	toColumn: Dim_Year.Year
+
+relationship ML_Forecasts_Dim_Year_year_to_predict
+	fromColumn: ML_Forecasts.year_to_predict
+	toColumn: Dim_Year.Year
+
+relationship ML_Forecasts_Dim_Target_target
+	fromColumn: ML_Forecasts.target
+	toColumn: Dim_Target.target
+
+relationship ML_Metrics_Dim_Target_target
+	fromColumn: ML_Metrics.target
+	toColumn: Dim_Target.target
 

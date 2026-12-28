@@ -1,111 +1,92 @@
 table Food
-	lineageTag: 8d0aa19e-4aa2-402f-9759-65a75ceaea46
 
 	column Country
 		dataType: string
-		lineageTag: 4c65f13d-2354-4c9c-aeb6-99c066ca9084
 		summarizeBy: none
 		sourceColumn: Country
 
 	column Country_M49
 		dataType: int64
-		lineageTag: 7dd951c2-140a-404e-a4ae-706e44e9f83b
 		summarizeBy: none
 		sourceColumn: Country_M49
 
 	column Year
 		dataType: int64
-		lineageTag: b8edba42-ac9e-4613-ae11-ac5653ca29ef
 		summarizeBy: none
 		sourceColumn: Year
 
 	column Crop
 		dataType: string
-		lineageTag: 69e516d1-16f0-46d0-ba51-44de71fce7da
 		summarizeBy: none
 		sourceColumn: Crop
 
 	column Original_Crop_Name
 		dataType: string
-		lineageTag: 5b9067d0-ac4b-40e9-8805-3e1e0ebf8c7d
 		summarizeBy: none
 		sourceColumn: Original_Crop_Name
 
 	column Crop_Code
 		dataType: double
-		lineageTag: 508635e9-7953-4665-9f4f-5df1d3141cfe
 		summarizeBy: none
 		sourceColumn: Crop_Code
 
 	column Indicator
 		dataType: string
-		lineageTag: bd8a62d7-54c2-432f-983f-d26cd19d81d7
 		summarizeBy: none
 		sourceColumn: Indicator
 
 	column Indicator_Code
 		dataType: double
-		lineageTag: 44a7b7ca-9e92-45a8-9667-3fe82a2d2bc4
 		summarizeBy: none
 		sourceColumn: Indicator_Code
 
 	column Food_Value
 		dataType: double
-		lineageTag: c294e838-95a1-43df-9eec-afbbab762baa
 		summarizeBy: none
 		sourceColumn: Food_Value
 
 	column Food_Unit
 		dataType: string
-		lineageTag: efbe1cb4-2f45-478a-a934-c27c55956825
 		summarizeBy: none
 		sourceColumn: Food_Unit
 
 	column Flag
 		dataType: string
-		lineageTag: 77fc6629-7667-4ca6-87ff-6d52edcb847e
 		summarizeBy: none
 		sourceColumn: Flag
 
 	column Flag_Description
 		dataType: string
-		lineageTag: 3005d968-2ca6-48d5-a717-50c610463048
 		summarizeBy: none
 		sourceColumn: Flag_Description
 
 	column 'Domain Code'
 		dataType: string
-		lineageTag: 98da677d-8f68-4773-998a-906b365d430a
 		summarizeBy: none
 		sourceColumn: Domain Code
 
 	column Domain
 		dataType: string
-		lineageTag: 4784f51d-36a5-4bc2-b1c2-420335208f86
 		summarizeBy: none
 		sourceColumn: Domain
 
 	column 'Year Code'
 		dataType: double
-		lineageTag: 2208fcd4-3dc0-4949-8f73-cd85ef79f0d9
 		summarizeBy: none
 		sourceColumn: Year Code
 
 	column Note
 		dataType: double
-		lineageTag: 419a34e6-9d2a-4eb6-b910-74b234cf06ec
 		summarizeBy: none
 		sourceColumn: Note
 
 	column Country_ISO3
 		dataType: string
-		lineageTag: 7025b444-ddca-45b0-9c1b-addc101dbda3
 		summarizeBy: none
 		sourceColumn: Country_ISO3
 
 	column Geography_Status
 		dataType: string
-		lineageTag: 267ee151-a880-4492-856a-e63f76a57500
 		summarizeBy: none
 		sourceColumn: Geography_Status
 
@@ -120,4 +101,3 @@ table Food
 				    #"Removed China total rows" = Table.SelectRows(#"Set data types", each [Country_ISO3] <> null)
 				in
 				    #"Removed China total rows"
-

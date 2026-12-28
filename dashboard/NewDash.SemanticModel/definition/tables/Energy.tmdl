@@ -1,0 +1,158 @@
+table Energy
+	lineageTag: 35b7da62-0df7-4ef5-9c94-bbc8014ccfeb
+
+	column Country
+		dataType: string
+		lineageTag: 558a54a5-b831-464d-8a92-eb4afb1aeee8
+		summarizeBy: none
+		sourceColumn: Country
+
+	column Country_ISO3
+		dataType: string
+		lineageTag: 17ef690b-1fe6-4128-8a0b-b42b5189435d
+		summarizeBy: none
+		sourceColumn: Country_ISO3
+
+	column Year
+		dataType: int64
+		lineageTag: d3086342-30e0-4d9f-a942-2b295acfe13f
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Area_Type
+		dataType: string
+		lineageTag: abbede46-c05c-42dc-8794-58c96dcecce8
+		summarizeBy: none
+		sourceColumn: Area_Type
+
+	column Electricity_Source
+		dataType: string
+		lineageTag: 8d994dae-0ff4-4283-9f9a-c906d50e6b0f
+		summarizeBy: none
+		sourceColumn: Electricity_Source
+
+	column Is_Aggregated_Source
+		dataType: boolean
+		lineageTag: 213e8731-dd96-4bed-94be-101bf3d417d6
+		summarizeBy: none
+		sourceColumn: Is_Aggregated_Source
+
+	column Generation_TWh
+		dataType: double
+		lineageTag: b62ba4f1-d92c-4473-8bab-d7dad81958da
+		summarizeBy: none
+		sourceColumn: Generation_TWh
+
+	column Generation_YoY_TWh
+		dataType: double
+		lineageTag: f1b96c01-e579-43fb-a319-c303f15f1ce4
+		summarizeBy: none
+		sourceColumn: Generation_YoY_TWh
+
+	column Generation_YoY_Percent
+		dataType: double
+		lineageTag: 985cc99f-7cc4-48c9-9fd9-140d52f28312
+		summarizeBy: none
+		sourceColumn: Generation_YoY_Percent
+
+	column Generation_Share_Percent
+		dataType: double
+		lineageTag: 84d2753c-bc85-4fc2-903c-dce716aac525
+		summarizeBy: none
+		sourceColumn: Generation_Share_Percent
+
+	column Generation_Share_YoY_Points
+		dataType: double
+		lineageTag: b8af4826-f976-4193-b12f-c306371053c9
+		summarizeBy: none
+		sourceColumn: Generation_Share_YoY_Points
+
+	column Capacity_GW
+		dataType: double
+		lineageTag: f4cc3399-0400-40f3-862b-d1c47446f23a
+		summarizeBy: none
+		sourceColumn: Capacity_GW
+
+	column Emissions_MtCO2e
+		dataType: double
+		lineageTag: dfcc6fd1-f051-44bc-968e-2d021e7ad0b9
+		summarizeBy: none
+		sourceColumn: Emissions_MtCO2e
+
+	column Emissions_YoY_MtCO2e
+		dataType: double
+		lineageTag: 5cc0af43-8c22-4817-87f0-407ea32508ea
+		summarizeBy: none
+		sourceColumn: Emissions_YoY_MtCO2e
+
+	column Emissions_YoY_Percent
+		dataType: double
+		lineageTag: a499632f-4359-4693-bf06-16ce1c57d4e6
+		summarizeBy: none
+		sourceColumn: Emissions_YoY_Percent
+
+	column Emissions_Share_Percent
+		dataType: double
+		lineageTag: 54af4465-62b1-4021-b9e2-dc66c575e3fe
+		summarizeBy: none
+		sourceColumn: Emissions_Share_Percent
+
+	column Emissions_Intensity_gCO2e_kWh
+		dataType: double
+		lineageTag: 5cdece30-4f09-447e-9625-9fc5410c792b
+		summarizeBy: none
+		sourceColumn: Emissions_Intensity_gCO2e_kWh
+
+	column Continent
+		dataType: string
+		lineageTag: 0925fd8a-3ce1-4bec-a4a6-51574664533f
+		summarizeBy: none
+		sourceColumn: Continent
+
+	column 'Ember region'
+		dataType: string
+		lineageTag: 80cd1371-326d-4a0d-926b-8d5d4a3d7843
+		summarizeBy: none
+		sourceColumn: Ember region
+
+	column 'EU member'
+		dataType: boolean
+		lineageTag: 1c4daff9-96d8-4d3a-8118-72948a0d73ee
+		summarizeBy: none
+		sourceColumn: EU member
+
+	column 'OECD member'
+		dataType: boolean
+		lineageTag: fc0d1fe8-2ed8-4ae2-bcbf-65513102472d
+		summarizeBy: none
+		sourceColumn: OECD member
+
+	column 'G20 member'
+		dataType: boolean
+		lineageTag: af0ae7f7-d062-4acf-b40b-30e464a0ae45
+		summarizeBy: none
+		sourceColumn: G20 member
+
+	column 'G7 member'
+		dataType: boolean
+		lineageTag: fe705f72-4205-4c84-996c-cdf4f4efdefc
+		summarizeBy: none
+		sourceColumn: G7 member
+
+	column 'ASEAN member'
+		dataType: boolean
+		lineageTag: 56172c3f-ad7c-4419-b8b6-ca72a54225dd
+		summarizeBy: none
+		sourceColumn: ASEAN member
+
+	partition Energy = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Fact_Energy_PowerBI.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed blanks to null" = Table.ReplaceValue(#"Promoted headers", "", null, Replacer.ReplaceValue, Table.ColumnNames(#"Promoted headers")),
+				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"Country", type text}, {"Country_ISO3", type text}, {"Year", Int64.Type}, {"Area_Type", type text}, {"Electricity_Source", type text}, {"Is_Aggregated_Source", type logical}, {"Generation_TWh", type number}, {"Generation_YoY_TWh", type number}, {"Generation_YoY_Percent", type number}, {"Generation_Share_Percent", type number}, {"Generation_Share_YoY_Points", type number}, {"Capacity_GW", type number}, {"Emissions_MtCO2e", type number}, {"Emissions_YoY_MtCO2e", type number}, {"Emissions_YoY_Percent", type number}, {"Emissions_Share_Percent", type number}, {"Emissions_Intensity_gCO2e_kWh", type number}, {"Continent", type text}, {"Ember region", type text}, {"EU member", type logical}, {"OECD member", type logical}, {"G20 member", type logical}, {"G7 member", type logical}, {"ASEAN member", type logical}}, "en-US")
+				in
+				    #"Set data types"
+

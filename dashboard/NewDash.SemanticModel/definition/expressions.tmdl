@@ -1,0 +1,5 @@
+expression DataFolder = "C:\Projects\Corix\dashboard\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 53ba143f-a4e8-4fe7-9aa0-df76dcec8e0e
+
+	annotation PBI_ResultType = Text
+

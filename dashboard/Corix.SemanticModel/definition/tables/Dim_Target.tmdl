@@ -1,0 +1,22 @@
+table Dim_Target
+
+	column target
+		dataType: string
+		summarizeBy: none
+		sourceColumn: target
+
+	column Target_Label
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Target_Label
+
+	partition Dim_Target = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Dim_Target.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed blanks to null" = Table.ReplaceValue(#"Promoted headers", "", null, Replacer.ReplaceValue, Table.ColumnNames(#"Promoted headers")),
+				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"target", type text}, {"Target_Label", type text}}, "en-US")
+				in
+				    #"Set data types"

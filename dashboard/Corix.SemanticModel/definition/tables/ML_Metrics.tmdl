@@ -1,0 +1,89 @@
+table ML_Metrics
+
+	measure 'Test MAE' = CALCULATE(AVERAGE(ML_Metrics[MAE]), ML_Metrics[split] = "test")
+		formatString: #,0.00
+
+	measure 'Test RMSE' = CALCULATE(AVERAGE(ML_Metrics[RMSE]), ML_Metrics[split] = "test")
+		formatString: #,0.00
+
+	measure 'Test sMAPE %' = CALCULATE(AVERAGE(ML_Metrics[sMAPE_Percent]), ML_Metrics[split] = "test")
+		formatString: 0.00
+
+	measure 'Validation sMAPE %' = CALCULATE(AVERAGE(ML_Metrics[sMAPE_Percent]), ML_Metrics[split] = "validation")
+		formatString: 0.00
+
+	column target
+		dataType: string
+		summarizeBy: none
+		sourceColumn: target
+
+	column unit
+		dataType: string
+		summarizeBy: none
+		sourceColumn: unit
+
+	column model
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model
+
+	column split
+		dataType: string
+		summarizeBy: none
+		sourceColumn: split
+
+	column years
+		dataType: string
+		summarizeBy: none
+		sourceColumn: years
+
+	column n
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: n
+
+	column countries
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: countries
+
+	column MAE
+		dataType: double
+		summarizeBy: none
+		sourceColumn: MAE
+
+	column RMSE
+		dataType: double
+		summarizeBy: none
+		sourceColumn: RMSE
+
+	column sMAPE_Percent
+		dataType: double
+		summarizeBy: none
+		sourceColumn: sMAPE_Percent
+
+	column Mean_Bias
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Mean_Bias
+
+	column Beats_Persistence_MAE
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: Beats_Persistence_MAE
+
+	column Beats_Persistence_RMSE
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: Beats_Persistence_RMSE
+
+	partition ML_Metrics = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Fact_ML_Model_Metrics_PowerBI.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed blanks to null" = Table.ReplaceValue(#"Promoted headers", "", null, Replacer.ReplaceValue, Table.ColumnNames(#"Promoted headers")),
+				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"target", type text}, {"unit", type text}, {"model", type text}, {"split", type text}, {"years", type text}, {"n", Int64.Type}, {"countries", Int64.Type}, {"MAE", type number}, {"RMSE", type number}, {"sMAPE_Percent", type number}, {"Mean_Bias", type number}, {"Beats_Persistence_MAE", type logical}, {"Beats_Persistence_RMSE", type logical}}, "en-US")
+				in
+				    #"Set data types"

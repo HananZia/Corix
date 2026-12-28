@@ -1,0 +1,567 @@
+table Country_Year
+	lineageTag: 93d3af42-79d5-4ced-8797-b99d26496c2e
+
+	measure 'Generation TWh' = SUM(Country_Year[Energy_Total_Generation_TWh])
+		formatString: #,0
+		lineageTag: 1939911c-6793-4cde-8cb6-629313f21479
+
+	measure 'Latest Year' = CALCULATE(MAX(Country_Year[Year]), FILTER(Country_Year, NOT ISBLANK(Country_Year[Energy_Total_Generation_TWh])))
+		formatString: 0
+		lineageTag: 67104026-3453-40ff-9f8c-b956aec46133
+
+	measure 'Generation Latest Year TWh' = VAR y = [Latest Year] RETURN CALCULATE([Generation TWh], Dim_Year[Year] = y)
+		formatString: #,0
+		lineageTag: 4956af10-a308-4c25-a046-626e34156538
+
+	measure 'Renewable Share %' = DIVIDE(SUMX(Country_Year, Country_Year[Energy_Renewable_Share_Percent] * Country_Year[Energy_Total_Generation_TWh]), CALCULATE([Generation TWh], FILTER(Country_Year, NOT ISBLANK(Country_Year[Energy_Renewable_Share_Percent]))))
+		formatString: 0.0
+		lineageTag: 43a7b07e-e0e3-4f64-bf1e-c01c97ef749d
+
+	measure 'Carbon Intensity g per kWh' = AVERAGE(Country_Year[Energy_Total_Intensity_gCO2e_kWh])
+		formatString: 0
+		lineageTag: 21bffac5-9e0a-4b4e-9234-c0ee95e91d9a
+
+	measure 'Water Stress %' = AVERAGE(Country_Year[water_stress])
+		formatString: #,0.0
+		lineageTag: b38a6e27-d1af-4a3e-9587-5021e261c69a
+
+	measure 'Median Water Stress %' = MEDIAN(Country_Year[water_stress])
+		formatString: #,0.0
+		lineageTag: 2b58a288-0b1c-44ef-955b-3385787195f5
+
+	measure 'GDP per Person USD' = AVERAGE(Country_Year[GDP_Per_Capita_USD])
+		formatString: #,0
+		lineageTag: 8b492f96-4ae6-4f31-a0ab-1b6d33b71d8a
+
+	measure 'Wheat Yield kg per ha' = AVERAGE(Country_Year[Food_Wheat_Yield])
+		formatString: #,0
+		lineageTag: 98a314e7-32b5-4b0b-99cb-df85adb871ea
+
+	measure 'Country Years' = COUNT(Country_Year[water_stress])
+		formatString: #,0
+		lineageTag: 8a0f92b5-2e5d-4fe7-85b6-b021e3b2dd83
+
+	measure 'Electricity by Source TWh' = CALCULATE(SUM(Energy[Generation_TWh]), KEEPFILTERS(Energy[Is_Aggregated_Source] = FALSE()), KEEPFILTERS(Energy[Electricity_Source] <> "Net imports"))
+		formatString: #,0
+		lineageTag: 5829cccc-8808-463a-bd6c-fb9705f1a3db
+
+	measure 'Crop Production Million t' = DIVIDE(CALCULATE(SUM(Food[Food_Value]), Food[Indicator] = "Production", Food[Geography_Status] = "Standard country mapping"), 1000000)
+		formatString: #,0
+		lineageTag: 7ea6c9d0-b49f-46c5-ab0b-8ff3178f1e25
+
+	measure 'Imports Billion USD' = DIVIDE(CALCULATE(SUM(Trade[Trade_Value_USD]), Trade[Flow] = "Imports"), 1000000000)
+		formatString: #,0
+		lineageTag: ecd9f3a4-4bc8-44dd-8ffc-9ae33eb5d602
+
+	measure 'Exports Billion USD' = DIVIDE(CALCULATE(SUM(Trade[Trade_Value_USD]), Trade[Flow] = "Exports"), 1000000000)
+		formatString: #,0
+		lineageTag: c45c01b6-88fc-402b-b9d8-a1deb8555f53
+
+	measure 'Trade Balance Billion USD' = [Exports Billion USD] - [Imports Billion USD]
+		formatString: #,0
+		lineageTag: af8a7871-4ed3-4af8-844f-1d2ebfe4c05c
+
+	measure 'Latest Renewable Share %' = VAR y = [Latest Year] RETURN CALCULATE([Renewable Share %], Dim_Year[Year] = y)
+		formatString: 0.0
+		lineageTag: a28ae292-958d-4637-a7d3-ffe4415ea9be
+
+	measure 'Latest Water Stress %' = VAR y = CALCULATE(MAX(Country_Year[Year]), FILTER(Country_Year, NOT ISBLANK(Country_Year[water_stress]))) RETURN CALCULATE([Water Stress %], Dim_Year[Year] = y)
+		formatString: #,0.0
+		lineageTag: de9fe933-273f-4f55-9f23-cf95f2451d8c
+
+	measure 'Latest Wheat Yield kg per ha' = VAR y = CALCULATE(MAX(Country_Year[Year]), FILTER(Country_Year, NOT ISBLANK(Country_Year[Food_Wheat_Yield]))) RETURN CALCULATE([Wheat Yield kg per ha], Dim_Year[Year] = y)
+		formatString: #,0
+		lineageTag: fd6f0ccd-dded-4260-a075-6eee99aceb7d
+
+	measure 'Selected Country' = SELECTEDVALUE(Dim_Country[Country_Name], "All countries")
+		lineageTag: d203b331-ac53-429a-bc6d-218d68b96ca2
+
+	column Country_Name
+		dataType: string
+		lineageTag: acf6d863-559f-4977-a370-1e8894c99561
+		summarizeBy: none
+		sourceColumn: Country_Name
+
+	column Country_ISO3
+		dataType: string
+		lineageTag: cb743fb3-ac65-449d-9eee-cdb69837ea1e
+		summarizeBy: none
+		sourceColumn: Country_ISO3
+
+	column Year
+		dataType: int64
+		lineageTag: 53588094-d2a9-48ba-ad75-c66e7af97fea
+		summarizeBy: none
+		sourceColumn: Year
+
+	column water_stress
+		dataType: double
+		lineageTag: ee91b601-90da-413d-998d-8d9f29003537
+		summarizeBy: none
+		sourceColumn: water_stress
+
+	column average_precipitation
+		dataType: double
+		lineageTag: f9972114-f670-4062-b10f-191ebe3f1723
+		summarizeBy: none
+		sourceColumn: average_precipitation
+
+	column gdp_current_usd
+		dataType: double
+		lineageTag: 8c3fbddc-5a3e-4324-b4fb-4ef73536cb24
+		summarizeBy: none
+		sourceColumn: gdp_current_usd
+
+	column inflation
+		dataType: double
+		lineageTag: 8262a551-d884-4ae2-b5c6-e224d3221a08
+		summarizeBy: none
+		sourceColumn: inflation
+
+	column population
+		dataType: double
+		lineageTag: 83f9a1dd-40e3-4a72-bd95-0016420a5656
+		summarizeBy: none
+		sourceColumn: population
+
+	column Food_Maize_Area_harvested
+		dataType: double
+		lineageTag: ef21ab50-4354-430c-b730-efda261a5742
+		summarizeBy: none
+		sourceColumn: Food_Maize_Area_harvested
+
+	column Food_Maize_Production
+		dataType: double
+		lineageTag: c2cf69e8-f3a6-46f5-a4be-052670ddc458
+		summarizeBy: none
+		sourceColumn: Food_Maize_Production
+
+	column Food_Maize_Yield
+		dataType: double
+		lineageTag: 249efe18-1022-4dd8-abd5-c883a6679931
+		summarizeBy: none
+		sourceColumn: Food_Maize_Yield
+
+	column Food_Rice_Area_harvested
+		dataType: double
+		lineageTag: 90c329c9-ff0d-4f08-a214-a1cf3123dd09
+		summarizeBy: none
+		sourceColumn: Food_Rice_Area_harvested
+
+	column Food_Rice_Production
+		dataType: double
+		lineageTag: 13e182ee-ae01-4c90-a1aa-9553b31ea2cd
+		summarizeBy: none
+		sourceColumn: Food_Rice_Production
+
+	column Food_Rice_Yield
+		dataType: double
+		lineageTag: 8ca6761f-4d4a-4003-bd57-932ea1189ed3
+		summarizeBy: none
+		sourceColumn: Food_Rice_Yield
+
+	column Food_Soybeans_Area_harvested
+		dataType: double
+		lineageTag: f037d252-6320-456f-a052-ad9b088cdd7c
+		summarizeBy: none
+		sourceColumn: Food_Soybeans_Area_harvested
+
+	column Food_Soybeans_Production
+		dataType: double
+		lineageTag: d947ebb9-dfd4-4656-a1f8-86d2b963f2a6
+		summarizeBy: none
+		sourceColumn: Food_Soybeans_Production
+
+	column Food_Soybeans_Yield
+		dataType: double
+		lineageTag: 5663c68b-51a1-4325-aed2-f6a2edfb75e2
+		summarizeBy: none
+		sourceColumn: Food_Soybeans_Yield
+
+	column Food_Sugar_cane_Area_harvested
+		dataType: double
+		lineageTag: 1662ac66-b3ec-4f12-9639-06f56252c633
+		summarizeBy: none
+		sourceColumn: Food_Sugar_cane_Area_harvested
+
+	column Food_Sugar_cane_Production
+		dataType: double
+		lineageTag: 147be50d-923e-4452-bd7d-15389e10b1de
+		summarizeBy: none
+		sourceColumn: Food_Sugar_cane_Production
+
+	column Food_Sugar_cane_Yield
+		dataType: double
+		lineageTag: 5fe6a7f5-0da1-4991-90e9-8731dd61417f
+		summarizeBy: none
+		sourceColumn: Food_Sugar_cane_Yield
+
+	column Food_Wheat_Area_harvested
+		dataType: double
+		lineageTag: 094aa0f3-324f-40c3-930e-2789fc5f8ddc
+		summarizeBy: none
+		sourceColumn: Food_Wheat_Area_harvested
+
+	column Food_Wheat_Production
+		dataType: double
+		lineageTag: eb064e07-88ac-4c87-b2d5-a4c6dce59f70
+		summarizeBy: none
+		sourceColumn: Food_Wheat_Production
+
+	column Food_Wheat_Yield
+		dataType: double
+		lineageTag: 24068223-86cd-4342-b6f4-a4b0bb009345
+		summarizeBy: none
+		sourceColumn: Food_Wheat_Yield
+
+	column Energy_Total_Generation_TWh
+		dataType: double
+		lineageTag: 0c431cf4-a85d-48ae-ae57-91630da3d63e
+		summarizeBy: none
+		sourceColumn: Energy_Total_Generation_TWh
+
+	column Energy_Total_Capacity_GW
+		dataType: double
+		lineageTag: 0ae690c4-bc97-441d-8009-24419615ed16
+		summarizeBy: none
+		sourceColumn: Energy_Total_Capacity_GW
+
+	column Energy_Total_Emissions_MtCO2e
+		dataType: double
+		lineageTag: 6ff44d63-87fc-46ce-92c6-26f7387992f0
+		summarizeBy: none
+		sourceColumn: Energy_Total_Emissions_MtCO2e
+
+	column Energy_Total_Intensity_gCO2e_kWh
+		dataType: double
+		lineageTag: 15bf21b6-4d4e-4d6f-a2f8-09fb53d1aa03
+		summarizeBy: none
+		sourceColumn: Energy_Total_Intensity_gCO2e_kWh
+
+	column Energy_Share_Bioenergy_Percent
+		dataType: double
+		lineageTag: f43ce429-c891-406d-b579-4a0a59e6c95e
+		summarizeBy: none
+		sourceColumn: Energy_Share_Bioenergy_Percent
+
+	column Energy_Share_Coal_Percent
+		dataType: double
+		lineageTag: 2f40e902-9f1a-42bf-bdb8-82006b3409f3
+		summarizeBy: none
+		sourceColumn: Energy_Share_Coal_Percent
+
+	column Energy_Share_Gas_Percent
+		dataType: double
+		lineageTag: b5329472-4a69-49d6-af95-6fe95adb5236
+		summarizeBy: none
+		sourceColumn: Energy_Share_Gas_Percent
+
+	column Energy_Share_Hydro_Percent
+		dataType: double
+		lineageTag: 2ac3addc-a455-4d7e-a0ef-74f68d5b63f6
+		summarizeBy: none
+		sourceColumn: Energy_Share_Hydro_Percent
+
+	column Energy_Share_Nuclear_Percent
+		dataType: double
+		lineageTag: a530ccce-b508-4e2d-80da-67e3e0aa6cd7
+		summarizeBy: none
+		sourceColumn: Energy_Share_Nuclear_Percent
+
+	column Energy_Share_Other_fossil_Percent
+		dataType: double
+		lineageTag: fd6c7cb0-0376-4add-9183-0c67d4c5edd3
+		summarizeBy: none
+		sourceColumn: Energy_Share_Other_fossil_Percent
+
+	column Energy_Share_Other_renewables_Percent
+		dataType: double
+		lineageTag: 73f2e90c-f72c-4657-984a-8635ff3a6692
+		summarizeBy: none
+		sourceColumn: Energy_Share_Other_renewables_Percent
+
+	column Energy_Share_Solar_Percent
+		dataType: double
+		lineageTag: d2d73a1e-6295-44d9-90b7-14ab8a490b12
+		summarizeBy: none
+		sourceColumn: Energy_Share_Solar_Percent
+
+	column Energy_Share_Wind_Percent
+		dataType: double
+		lineageTag: 67535900-5ace-43e5-8a01-1a97170d4707
+		summarizeBy: none
+		sourceColumn: Energy_Share_Wind_Percent
+
+	column Exports_Crude_Petroleum_USD
+		dataType: double
+		lineageTag: f59770a0-186f-4c5a-9b76-d2e6b5569946
+		summarizeBy: none
+		sourceColumn: Exports_Crude_Petroleum_USD
+
+	column Exports_Maize_USD
+		dataType: double
+		lineageTag: 22d081e4-131b-4d52-ab44-b13a33b054f5
+		summarizeBy: none
+		sourceColumn: Exports_Maize_USD
+
+	column Exports_Petroleum_Gases_USD
+		dataType: double
+		lineageTag: 3c5c042d-7f38-482f-82ef-23db561acdb2
+		summarizeBy: none
+		sourceColumn: Exports_Petroleum_Gases_USD
+
+	column Exports_Refined_Petroleum_USD
+		dataType: double
+		lineageTag: 99b5cb4e-5e70-46a0-afc4-73b446a50ad0
+		summarizeBy: none
+		sourceColumn: Exports_Refined_Petroleum_USD
+
+	column Exports_Rice_USD
+		dataType: double
+		lineageTag: ec96bc12-6e6a-4e18-a78e-c0394f02119a
+		summarizeBy: none
+		sourceColumn: Exports_Rice_USD
+
+	column Exports_Soybeans_USD
+		dataType: double
+		lineageTag: e897c8c1-7026-4bb9-907c-28e48112344a
+		summarizeBy: none
+		sourceColumn: Exports_Soybeans_USD
+
+	column Exports_Wheat_USD
+		dataType: double
+		lineageTag: d7f017f0-56d9-4752-970d-1c0efd5be2e5
+		summarizeBy: none
+		sourceColumn: Exports_Wheat_USD
+
+	column Imports_Crude_Petroleum_USD
+		dataType: double
+		lineageTag: 6d46ae6a-0d06-4f19-818f-2014db5107ec
+		summarizeBy: none
+		sourceColumn: Imports_Crude_Petroleum_USD
+
+	column Imports_Maize_USD
+		dataType: double
+		lineageTag: 80b2ed3b-3da4-4316-a1d1-b18101007226
+		summarizeBy: none
+		sourceColumn: Imports_Maize_USD
+
+	column Imports_Petroleum_Gases_USD
+		dataType: double
+		lineageTag: 61dedfe0-8ae9-4c22-9dcf-0db5e7aa6b31
+		summarizeBy: none
+		sourceColumn: Imports_Petroleum_Gases_USD
+
+	column Imports_Refined_Petroleum_USD
+		dataType: double
+		lineageTag: be313e4d-9120-4fe8-8963-3fb678d35f76
+		summarizeBy: none
+		sourceColumn: Imports_Refined_Petroleum_USD
+
+	column Imports_Rice_USD
+		dataType: double
+		lineageTag: f58bf431-3722-49ee-ac07-1260099359a6
+		summarizeBy: none
+		sourceColumn: Imports_Rice_USD
+
+	column Imports_Soybeans_USD
+		dataType: double
+		lineageTag: 14c13fa1-750a-4475-9176-9e3910daf37d
+		summarizeBy: none
+		sourceColumn: Imports_Soybeans_USD
+
+	column Imports_Wheat_USD
+		dataType: double
+		lineageTag: 471b12bf-48da-4779-ae3e-7ef41e9fa8f1
+		summarizeBy: none
+		sourceColumn: Imports_Wheat_USD
+
+	column Trade_Selected_Commodities_Imports_USD
+		dataType: double
+		lineageTag: d4f2c5d5-84e7-4d54-b98a-629bbf6ce928
+		summarizeBy: none
+		sourceColumn: Trade_Selected_Commodities_Imports_USD
+
+	column Trade_Selected_Commodities_Exports_USD
+		dataType: double
+		lineageTag: 9f596e2b-9370-4c04-9ff7-e98b352cf2e9
+		summarizeBy: none
+		sourceColumn: Trade_Selected_Commodities_Exports_USD
+
+	column GDP_Per_Capita_USD
+		dataType: double
+		lineageTag: 4b41fcd0-db9f-47c9-8ffa-b481d61f5c48
+		summarizeBy: none
+		sourceColumn: GDP_Per_Capita_USD
+
+	column Food_Selected_Crops_Present_Count
+		dataType: double
+		lineageTag: fae37135-6313-49e3-9860-239ab93966a8
+		summarizeBy: none
+		sourceColumn: Food_Selected_Crops_Present_Count
+
+	column Food_Selected_Crops_All_5_Present_Flag
+		dataType: boolean
+		lineageTag: e5dcd8e1-ee85-4768-994f-400cf7c450f0
+		summarizeBy: none
+		sourceColumn: Food_Selected_Crops_All_5_Present_Flag
+
+	column Food_Selected_Crops_Production_Sum_t
+		dataType: double
+		lineageTag: ad171c34-a149-49a2-aaf6-ed83427fb89e
+		summarizeBy: none
+		sourceColumn: Food_Selected_Crops_Production_Sum_t
+
+	column Food_3Cereals_All_Present_Flag
+		dataType: boolean
+		lineageTag: 37d9cfdd-dd7e-4acd-bce0-677225f95c06
+		summarizeBy: none
+		sourceColumn: Food_3Cereals_All_Present_Flag
+
+	column Food_3Cereals_Production_Sum_t
+		dataType: double
+		lineageTag: 457715d7-46f2-4e0a-859f-40d4ddccc979
+		summarizeBy: none
+		sourceColumn: Food_3Cereals_Production_Sum_t
+
+	column Energy_Renewable_Share_Percent
+		dataType: double
+		lineageTag: c4a1f042-f2a4-4ee0-9d69-9799b4a3e7f9
+		summarizeBy: none
+		sourceColumn: Energy_Renewable_Share_Percent
+
+	column Energy_Fossil_Share_Percent
+		dataType: double
+		lineageTag: e2b8838d-86dd-4b41-8d04-543a666b8a25
+		summarizeBy: none
+		sourceColumn: Energy_Fossil_Share_Percent
+
+	column Energy_Low_Carbon_Share_Percent
+		dataType: double
+		lineageTag: a641b352-b061-49fe-9ccc-b60777fdb63b
+		summarizeBy: none
+		sourceColumn: Energy_Low_Carbon_Share_Percent
+
+	column Energy_Mix_Shares_Valid_Flag
+		dataType: boolean
+		lineageTag: 2d92ee2c-de47-412a-8f0b-a979f4ae3ff7
+		summarizeBy: none
+		sourceColumn: Energy_Mix_Shares_Valid_Flag
+
+	column Energy_Generation_Per_Capita_MWh
+		dataType: double
+		lineageTag: 5d394a3c-e2da-452b-a16e-6d0a5e2ab52f
+		summarizeBy: none
+		sourceColumn: Energy_Generation_Per_Capita_MWh
+
+	column Selected_Trade_Balance_USD
+		dataType: double
+		lineageTag: c79944b7-1e05-4052-9e6d-04169badac66
+		summarizeBy: none
+		sourceColumn: Selected_Trade_Balance_USD
+
+	column Selected_Import_Export_Ratio
+		dataType: double
+		lineageTag: 343667b7-6b1e-4b77-9686-8340e0501f5a
+		summarizeBy: none
+		sourceColumn: Selected_Import_Export_Ratio
+
+	column Trade_Ratio_Valid_Flag
+		dataType: boolean
+		lineageTag: 78828a10-c9e3-419a-9470-25f0a03a684d
+		summarizeBy: none
+		sourceColumn: Trade_Ratio_Valid_Flag
+
+	column Trade_Ratio_Low_Export_Warning_Flag
+		dataType: boolean
+		lineageTag: f4ed6542-69e1-4378-84b9-c397a71a2f14
+		summarizeBy: none
+		sourceColumn: Trade_Ratio_Low_Export_Warning_Flag
+
+	column Trade_Selected_Food_Exports_USD
+		dataType: double
+		lineageTag: 25e81c69-347c-481e-8b4b-77e21e10e8af
+		summarizeBy: none
+		sourceColumn: Trade_Selected_Food_Exports_USD
+
+	column Trade_Selected_Food_Imports_USD
+		dataType: double
+		lineageTag: ec75c1e8-7c7f-430b-8ddd-c9f74520f8d9
+		summarizeBy: none
+		sourceColumn: Trade_Selected_Food_Imports_USD
+
+	column Trade_Selected_Food_Balance_USD
+		dataType: double
+		lineageTag: 6df6bd6e-ace8-4a28-869b-81b9eac701e4
+		summarizeBy: none
+		sourceColumn: Trade_Selected_Food_Balance_USD
+
+	column Trade_Selected_Food_Balance_Valid_Flag
+		dataType: boolean
+		lineageTag: 74291018-a5af-452f-9a08-e7675c7fde80
+		summarizeBy: none
+		sourceColumn: Trade_Selected_Food_Balance_Valid_Flag
+
+	column Trade_Selected_Energy_Exports_USD
+		dataType: double
+		lineageTag: 102b4fa6-aef1-4ce7-b928-c4f9a47b6a73
+		summarizeBy: none
+		sourceColumn: Trade_Selected_Energy_Exports_USD
+
+	column Trade_Selected_Energy_Imports_USD
+		dataType: double
+		lineageTag: c948017e-954c-4ec3-ac00-f23ec4bd76a8
+		summarizeBy: none
+		sourceColumn: Trade_Selected_Energy_Imports_USD
+
+	column Trade_Selected_Energy_Balance_USD
+		dataType: double
+		lineageTag: 1d12ee15-3f4e-4bf7-9788-be4a66bfa7c8
+		summarizeBy: none
+		sourceColumn: Trade_Selected_Energy_Balance_USD
+
+	column Trade_Selected_Energy_Balance_Valid_Flag
+		dataType: boolean
+		lineageTag: 131b3a59-bb11-4dd5-96ea-0df311108780
+		summarizeBy: none
+		sourceColumn: Trade_Selected_Energy_Balance_Valid_Flag
+
+	column Water_Stress_Valid_Flag
+		dataType: boolean
+		lineageTag: 80995437-d7ff-45e4-ba89-9906036d5bf6
+		summarizeBy: none
+		sourceColumn: Water_Stress_Valid_Flag
+
+	column Water_Stress_SDG642_Category
+		dataType: string
+		lineageTag: 153d9ad2-784e-4f53-afc4-2f7f6d4c560e
+		summarizeBy: none
+		sourceColumn: Water_Stress_SDG642_Category
+		sortByColumn: Water_Stress_Order
+
+	column Water_Stress_Order
+		dataType: int64
+		lineageTag: 61640dca-059c-4f3f-935c-d90432b9c540
+		summarizeBy: none
+		sourceColumn: Water_Stress_Order
+
+	column Water_Stress_Level
+		dataType: string
+		lineageTag: a96e1962-4a60-4f44-8a97-598c283ec1c0
+		summarizeBy: none
+		sourceColumn: Water_Stress_Level
+		sortByColumn: Water_Stress_Order
+
+	partition Country_Year = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Fact_Country_Year_PowerBI.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed blanks to null" = Table.ReplaceValue(#"Promoted headers", "", null, Replacer.ReplaceValue, Table.ColumnNames(#"Promoted headers")),
+				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"Country_Name", type text}, {"Country_ISO3", type text}, {"Year", Int64.Type}, {"water_stress", type number}, {"average_precipitation", type number}, {"gdp_current_usd", type number}, {"inflation", type number}, {"population", type number}, {"Food_Maize_Area_harvested", type number}, {"Food_Maize_Production", type number}, {"Food_Maize_Yield", type number}, {"Food_Rice_Area_harvested", type number}, {"Food_Rice_Production", type number}, {"Food_Rice_Yield", type number}, {"Food_Soybeans_Area_harvested", type number}, {"Food_Soybeans_Production", type number}, {"Food_Soybeans_Yield", type number}, {"Food_Sugar_cane_Area_harvested", type number}, {"Food_Sugar_cane_Production", type number}, {"Food_Sugar_cane_Yield", type number}, {"Food_Wheat_Area_harvested", type number}, {"Food_Wheat_Production", type number}, {"Food_Wheat_Yield", type number}, {"Energy_Total_Generation_TWh", type number}, {"Energy_Total_Capacity_GW", type number}, {"Energy_Total_Emissions_MtCO2e", type number}, {"Energy_Total_Intensity_gCO2e_kWh", type number}, {"Energy_Share_Bioenergy_Percent", type number}, {"Energy_Share_Coal_Percent", type number}, {"Energy_Share_Gas_Percent", type number}, {"Energy_Share_Hydro_Percent", type number}, {"Energy_Share_Nuclear_Percent", type number}, {"Energy_Share_Other_fossil_Percent", type number}, {"Energy_Share_Other_renewables_Percent", type number}, {"Energy_Share_Solar_Percent", type number}, {"Energy_Share_Wind_Percent", type number}, {"Exports_Crude_Petroleum_USD", type number}, {"Exports_Maize_USD", type number}, {"Exports_Petroleum_Gases_USD", type number}, {"Exports_Refined_Petroleum_USD", type number}, {"Exports_Rice_USD", type number}, {"Exports_Soybeans_USD", type number}, {"Exports_Wheat_USD", type number}, {"Imports_Crude_Petroleum_USD", type number}, {"Imports_Maize_USD", type number}, {"Imports_Petroleum_Gases_USD", type number}, {"Imports_Refined_Petroleum_USD", type number}, {"Imports_Rice_USD", type number}, {"Imports_Soybeans_USD", type number}, {"Imports_Wheat_USD", type number}, {"Trade_Selected_Commodities_Imports_USD", type number}, {"Trade_Selected_Commodities_Exports_USD", type number}, {"GDP_Per_Capita_USD", type number}, {"Food_Selected_Crops_Present_Count", type number}, {"Food_Selected_Crops_All_5_Present_Flag", type logical}, {"Food_Selected_Crops_Production_Sum_t", type number}, {"Food_3Cereals_All_Present_Flag", type logical}, {"Food_3Cereals_Production_Sum_t", type number}, {"Energy_Renewable_Share_Percent", type number}, {"Energy_Fossil_Share_Percent", type number}, {"Energy_Low_Carbon_Share_Percent", type number}, {"Energy_Mix_Shares_Valid_Flag", type logical}, {"Energy_Generation_Per_Capita_MWh", type number}, {"Selected_Trade_Balance_USD", type number}, {"Selected_Import_Export_Ratio", type number}, {"Trade_Ratio_Valid_Flag", type logical}, {"Trade_Ratio_Low_Export_Warning_Flag", type logical}, {"Trade_Selected_Food_Exports_USD", type number}, {"Trade_Selected_Food_Imports_USD", type number}, {"Trade_Selected_Food_Balance_USD", type number}, {"Trade_Selected_Food_Balance_Valid_Flag", type logical}, {"Trade_Selected_Energy_Exports_USD", type number}, {"Trade_Selected_Energy_Imports_USD", type number}, {"Trade_Selected_Energy_Balance_USD", type number}, {"Trade_Selected_Energy_Balance_Valid_Flag", type logical}, {"Water_Stress_Valid_Flag", type logical}, {"Water_Stress_SDG642_Category", type text}}, "en-US"),
+				    #"Added water stress order" = Table.AddColumn(#"Set data types", "Water_Stress_Order", each if [Water_Stress_SDG642_Category] = "Low (<25%)" then 1 else if [Water_Stress_SDG642_Category] = "Low-Medium (25-<50%)" then 2 else if [Water_Stress_SDG642_Category] = "Medium-High (50-<75%)" then 3 else if [Water_Stress_SDG642_Category] = "High (75-<100%)" then 4 else if [Water_Stress_SDG642_Category] = "Critical (>=100%)" then 5 else null, Int64.Type),
+				    #"Added water stress level" = Table.AddColumn(#"Added water stress order", "Water_Stress_Level", each if [Water_Stress_Order] = null then null else {"Low", "Low-Medium", "Medium-High", "High", "Critical"}{[Water_Stress_Order] - 1}, type text)
+				in
+				    #"Added water stress level"
+

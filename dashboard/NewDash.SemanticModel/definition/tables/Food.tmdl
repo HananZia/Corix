@@ -1,0 +1,123 @@
+table Food
+	lineageTag: 79b1dba6-a725-41d2-a61d-0412c11a5e8f
+
+	column Country
+		dataType: string
+		lineageTag: d2a551b6-ae96-4b1e-8ad3-cec322256c4a
+		summarizeBy: none
+		sourceColumn: Country
+
+	column Country_M49
+		dataType: int64
+		lineageTag: b8169146-5e66-4f8e-b8c0-5d8824d6c6f0
+		summarizeBy: none
+		sourceColumn: Country_M49
+
+	column Year
+		dataType: int64
+		lineageTag: 1bc57b9e-2eb5-4fbf-bcc5-70645414bf03
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Crop
+		dataType: string
+		lineageTag: 586a9f01-d869-48b2-b224-e513e9ad830e
+		summarizeBy: none
+		sourceColumn: Crop
+
+	column Original_Crop_Name
+		dataType: string
+		lineageTag: 81f657ec-f73e-484c-8192-c683a8b1102c
+		summarizeBy: none
+		sourceColumn: Original_Crop_Name
+
+	column Crop_Code
+		dataType: double
+		lineageTag: 1ebd9043-bdd9-4a9d-ab99-881a743378ae
+		summarizeBy: none
+		sourceColumn: Crop_Code
+
+	column Indicator
+		dataType: string
+		lineageTag: 9bd20be3-d436-4eb2-b67d-34af190d3932
+		summarizeBy: none
+		sourceColumn: Indicator
+
+	column Indicator_Code
+		dataType: double
+		lineageTag: 319bf8a5-509b-42ea-a1f9-b4d7f43076d8
+		summarizeBy: none
+		sourceColumn: Indicator_Code
+
+	column Food_Value
+		dataType: double
+		lineageTag: 078b4b5d-37da-4183-a4e7-cc3b5a4d8dd9
+		summarizeBy: none
+		sourceColumn: Food_Value
+
+	column Food_Unit
+		dataType: string
+		lineageTag: 1e538845-7a8c-4b7b-97cd-e70ac1c7bdfb
+		summarizeBy: none
+		sourceColumn: Food_Unit
+
+	column Flag
+		dataType: string
+		lineageTag: a86f8523-fe3f-4a68-8109-6785a7f3be58
+		summarizeBy: none
+		sourceColumn: Flag
+
+	column Flag_Description
+		dataType: string
+		lineageTag: d36edf96-ee5c-4ca4-80b9-eb5f566cb650
+		summarizeBy: none
+		sourceColumn: Flag_Description
+
+	column 'Domain Code'
+		dataType: string
+		lineageTag: 257691e2-53b6-4445-933a-13897da54ab9
+		summarizeBy: none
+		sourceColumn: Domain Code
+
+	column Domain
+		dataType: string
+		lineageTag: 64341255-fee2-43ae-aa8b-4a8c0ab33eb2
+		summarizeBy: none
+		sourceColumn: Domain
+
+	column 'Year Code'
+		dataType: double
+		lineageTag: c478df2d-8b33-44f8-a41a-69b1e08dcbbd
+		summarizeBy: none
+		sourceColumn: Year Code
+
+	column Note
+		dataType: double
+		lineageTag: 55174646-2c79-496b-b59e-7bf9a45142c1
+		summarizeBy: none
+		sourceColumn: Note
+
+	column Country_ISO3
+		dataType: string
+		lineageTag: 3065fc37-ac3a-470f-810e-bbea52b119a5
+		summarizeBy: none
+		sourceColumn: Country_ISO3
+
+	column Geography_Status
+		dataType: string
+		lineageTag: d2d3805e-3e61-4a40-b8cd-bbd6ffbbd4d9
+		summarizeBy: none
+		sourceColumn: Geography_Status
+
+	partition Food = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Fact_Food_PowerBI.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed blanks to null" = Table.ReplaceValue(#"Promoted headers", "", null, Replacer.ReplaceValue, Table.ColumnNames(#"Promoted headers")),
+				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"Country", type text}, {"Country_M49", Int64.Type}, {"Year", Int64.Type}, {"Crop", type text}, {"Original_Crop_Name", type text}, {"Crop_Code", type number}, {"Indicator", type text}, {"Indicator_Code", type number}, {"Food_Value", type number}, {"Food_Unit", type text}, {"Flag", type text}, {"Flag_Description", type text}, {"Domain Code", type text}, {"Domain", type text}, {"Year Code", type number}, {"Note", type number}, {"Country_ISO3", type text}, {"Geography_Status", type text}}, "en-US"),
+				    #"Removed China total rows" = Table.SelectRows(#"Set data types", each [Country_ISO3] <> null)
+				in
+				    #"Removed China total rows"
+

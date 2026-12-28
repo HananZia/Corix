@@ -1,0 +1,108 @@
+table ML_Metrics
+	lineageTag: a96a4717-3dc9-4d17-8ae2-659fca6b68c3
+
+	measure 'Test MAE' = CALCULATE(AVERAGE(ML_Metrics[MAE]), ML_Metrics[split] = "test")
+		formatString: #,0.00
+		lineageTag: 6df783b1-6d96-41cc-b01d-62c8eef90aa6
+
+	measure 'Test RMSE' = CALCULATE(AVERAGE(ML_Metrics[RMSE]), ML_Metrics[split] = "test")
+		formatString: #,0.00
+		lineageTag: 597673d3-769c-42d7-bfc4-14592f260465
+
+	measure 'Test sMAPE %' = CALCULATE(AVERAGE(ML_Metrics[sMAPE_Percent]), ML_Metrics[split] = "test")
+		formatString: 0.00
+		lineageTag: 1b8aaa64-ffb3-4733-ae8c-aa48ef19534c
+
+	measure 'Validation sMAPE %' = CALCULATE(AVERAGE(ML_Metrics[sMAPE_Percent]), ML_Metrics[split] = "validation")
+		formatString: 0.00
+		lineageTag: c48a6a01-dfb5-414d-b9f8-ea20099c7a6d
+
+	column target
+		dataType: string
+		lineageTag: 2e4d16f1-e81b-46e8-934c-055c86a0ae03
+		summarizeBy: none
+		sourceColumn: target
+
+	column unit
+		dataType: string
+		lineageTag: f8d1aaed-750f-43fa-9663-49b0baebd4b0
+		summarizeBy: none
+		sourceColumn: unit
+
+	column model
+		dataType: string
+		lineageTag: 7fac1885-1589-4109-9288-85bfedb835b1
+		summarizeBy: none
+		sourceColumn: model
+
+	column split
+		dataType: string
+		lineageTag: 07425ba0-8552-4ba3-bba4-9474b7a9efb8
+		summarizeBy: none
+		sourceColumn: split
+
+	column years
+		dataType: string
+		lineageTag: 053b1195-5a57-46f7-88aa-f555898bd751
+		summarizeBy: none
+		sourceColumn: years
+
+	column n
+		dataType: int64
+		lineageTag: 03029434-966b-4659-b022-ce5cfc44970b
+		summarizeBy: none
+		sourceColumn: n
+
+	column countries
+		dataType: double
+		lineageTag: 600f6717-ca21-44f6-abf1-3450e59902ac
+		summarizeBy: none
+		sourceColumn: countries
+
+	column MAE
+		dataType: double
+		lineageTag: 544f60e2-69e8-4b24-ab54-45eada8cad58
+		summarizeBy: none
+		sourceColumn: MAE
+
+	column RMSE
+		dataType: double
+		lineageTag: e79bcd5a-9211-454b-8853-17085f10dd59
+		summarizeBy: none
+		sourceColumn: RMSE
+
+	column sMAPE_Percent
+		dataType: double
+		lineageTag: 3bee02a6-cae7-421d-b2f2-d20d7e69c83f
+		summarizeBy: none
+		sourceColumn: sMAPE_Percent
+
+	column Mean_Bias
+		dataType: double
+		lineageTag: fb8ba245-e25c-4132-b455-6889be9aaef0
+		summarizeBy: none
+		sourceColumn: Mean_Bias
+
+	column Beats_Persistence_MAE
+		dataType: boolean
+		lineageTag: 57940f1d-7148-455b-9b03-36aa50690562
+		summarizeBy: none
+		sourceColumn: Beats_Persistence_MAE
+
+	column Beats_Persistence_RMSE
+		dataType: boolean
+		lineageTag: 872f5e45-ddc7-4daf-a3c0-4a7d75e93746
+		summarizeBy: none
+		sourceColumn: Beats_Persistence_RMSE
+
+	partition ML_Metrics = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Fact_ML_Model_Metrics_PowerBI.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed blanks to null" = Table.ReplaceValue(#"Promoted headers", "", null, Replacer.ReplaceValue, Table.ColumnNames(#"Promoted headers")),
+				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"target", type text}, {"unit", type text}, {"model", type text}, {"split", type text}, {"years", type text}, {"n", Int64.Type}, {"countries", type number}, {"MAE", type number}, {"RMSE", type number}, {"sMAPE_Percent", type number}, {"Mean_Bias", type number}, {"Beats_Persistence_MAE", type logical}, {"Beats_Persistence_RMSE", type logical}}, "en-US")
+				in
+				    #"Set data types"
+

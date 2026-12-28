@@ -1,147 +1,122 @@
 table Energy
-	lineageTag: ae5cf8e0-5d27-47d7-be9e-2c1e5b37f658
 
 	column Country
 		dataType: string
-		lineageTag: b90ecfe2-3dfe-4a40-8377-3fdb97750497
 		summarizeBy: none
 		sourceColumn: Country
 
 	column Country_ISO3
 		dataType: string
-		lineageTag: e61e8a86-2ccb-4c26-b28a-725be439785d
 		summarizeBy: none
 		sourceColumn: Country_ISO3
 
 	column Year
 		dataType: int64
-		lineageTag: a52cfa9f-1e6a-4e63-a9dd-503256021154
 		summarizeBy: none
 		sourceColumn: Year
 
 	column Area_Type
 		dataType: string
-		lineageTag: afb5cfd7-14dd-4899-9794-80d87e976d25
 		summarizeBy: none
 		sourceColumn: Area_Type
 
 	column Electricity_Source
 		dataType: string
-		lineageTag: 139d02e0-02a5-4f85-a3d4-4f57cba4be6a
 		summarizeBy: none
 		sourceColumn: Electricity_Source
 
 	column Is_Aggregated_Source
 		dataType: boolean
-		lineageTag: 1b0c12d8-ca51-4a5e-a2c6-7207198035df
 		summarizeBy: none
 		sourceColumn: Is_Aggregated_Source
 
 	column Generation_TWh
 		dataType: double
-		lineageTag: 09671dae-6860-4de5-be3e-2d1a4cf28020
 		summarizeBy: none
 		sourceColumn: Generation_TWh
 
 	column Generation_YoY_TWh
 		dataType: double
-		lineageTag: 1958fd03-80fc-4c05-a249-c77eeefa631c
 		summarizeBy: none
 		sourceColumn: Generation_YoY_TWh
 
 	column Generation_YoY_Percent
 		dataType: double
-		lineageTag: 63243671-1a0f-49d1-a11e-8f7430abf6ba
 		summarizeBy: none
 		sourceColumn: Generation_YoY_Percent
 
 	column Generation_Share_Percent
 		dataType: double
-		lineageTag: b0de3bba-9de2-470c-bb24-f5bc63cda660
 		summarizeBy: none
 		sourceColumn: Generation_Share_Percent
 
 	column Generation_Share_YoY_Points
 		dataType: double
-		lineageTag: 438f3b90-573c-40bc-a39e-ad827e6fe7af
 		summarizeBy: none
 		sourceColumn: Generation_Share_YoY_Points
 
 	column Capacity_GW
 		dataType: double
-		lineageTag: e1aa3b34-6764-4a0a-a24d-7cc0ed25dbd1
 		summarizeBy: none
 		sourceColumn: Capacity_GW
 
 	column Emissions_MtCO2e
 		dataType: double
-		lineageTag: ff91c1db-4778-4c5d-9d1b-8ecdfed71a8a
 		summarizeBy: none
 		sourceColumn: Emissions_MtCO2e
 
 	column Emissions_YoY_MtCO2e
 		dataType: double
-		lineageTag: fbb6fe1a-71fa-40ee-a41a-d36dd232e595
 		summarizeBy: none
 		sourceColumn: Emissions_YoY_MtCO2e
 
 	column Emissions_YoY_Percent
 		dataType: double
-		lineageTag: 44f9acab-6404-4e1b-a850-fe36841d9858
 		summarizeBy: none
 		sourceColumn: Emissions_YoY_Percent
 
 	column Emissions_Share_Percent
 		dataType: double
-		lineageTag: e9f98dcb-9a17-49b2-b63d-ef089caddab6
 		summarizeBy: none
 		sourceColumn: Emissions_Share_Percent
 
 	column Emissions_Intensity_gCO2e_kWh
 		dataType: double
-		lineageTag: 9be9ce4e-28ed-492d-abf2-38a3c4f6d5fc
 		summarizeBy: none
 		sourceColumn: Emissions_Intensity_gCO2e_kWh
 
 	column Continent
 		dataType: string
-		lineageTag: 9706a184-e257-4d97-a248-94e1aeddb6b6
 		summarizeBy: none
 		sourceColumn: Continent
 
 	column 'Ember region'
 		dataType: string
-		lineageTag: 0d2a5319-35a1-4d1e-89a3-4f0879b2a378
 		summarizeBy: none
 		sourceColumn: Ember region
 
 	column 'EU member'
 		dataType: boolean
-		lineageTag: 0e481c4e-24ab-418f-824d-9c8a05af43c7
 		summarizeBy: none
 		sourceColumn: EU member
 
 	column 'OECD member'
 		dataType: boolean
-		lineageTag: a34bb9bc-54e6-4e36-8984-106a9f08476e
 		summarizeBy: none
 		sourceColumn: OECD member
 
 	column 'G20 member'
 		dataType: boolean
-		lineageTag: 955b173d-ad50-45d2-a626-83ec0b71fcba
 		summarizeBy: none
 		sourceColumn: G20 member
 
 	column 'G7 member'
 		dataType: boolean
-		lineageTag: 8a11ecb4-5989-4d93-af67-1e8b12b78efb
 		summarizeBy: none
 		sourceColumn: G7 member
 
 	column 'ASEAN member'
 		dataType: boolean
-		lineageTag: 176f3614-89ee-4f18-a575-a626b3ffed95
 		summarizeBy: none
 		sourceColumn: ASEAN member
 
@@ -155,4 +130,3 @@ table Energy
 				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"Country", type text}, {"Country_ISO3", type text}, {"Year", Int64.Type}, {"Area_Type", type text}, {"Electricity_Source", type text}, {"Is_Aggregated_Source", type logical}, {"Generation_TWh", type number}, {"Generation_YoY_TWh", type number}, {"Generation_YoY_Percent", type number}, {"Generation_Share_Percent", type number}, {"Generation_Share_YoY_Points", type number}, {"Capacity_GW", type number}, {"Emissions_MtCO2e", type number}, {"Emissions_YoY_MtCO2e", type number}, {"Emissions_YoY_Percent", type number}, {"Emissions_Share_Percent", type number}, {"Emissions_Intensity_gCO2e_kWh", type number}, {"Continent", type text}, {"Ember region", type text}, {"EU member", type logical}, {"OECD member", type logical}, {"G20 member", type logical}, {"G7 member", type logical}, {"ASEAN member", type logical}}, "en-US")
 				in
 				    #"Set data types"
-

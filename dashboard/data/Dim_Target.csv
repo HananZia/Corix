@@ -1,0 +1,4 @@
+target,Target_Label
+Energy_Total_Generation_TWh,Electricity Generation (TWh)
+Energy_Total_Intensity_gCO2e_kWh,Carbon Intensity (gCO2e/kWh)
+Food_Wheat_Yield,Wheat Yield (kg/ha)

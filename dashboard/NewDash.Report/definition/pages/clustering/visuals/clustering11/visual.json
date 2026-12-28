@@ -1,0 +1,244 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "clustering11",
+  "position": {
+    "x": 480,
+    "y": 456,
+    "width": 790,
+    "height": 254,
+    "z": 11,
+    "tabOrder": 11
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ML_Clusters"
+                    }
+                  },
+                  "Property": "Country_Name"
+                }
+              },
+              "queryRef": "ML_Clusters.Country_Name",
+              "nativeQueryRef": "Country_Name",
+              "displayName": "Country"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ML_Clusters"
+                    }
+                  },
+                  "Property": "Cluster"
+                }
+              },
+              "queryRef": "ML_Clusters.Cluster",
+              "nativeQueryRef": "Cluster",
+              "displayName": "K-Means cluster"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ML_Clusters"
+                    }
+                  },
+                  "Property": "Reference_Window"
+                }
+              },
+              "queryRef": "ML_Clusters.Reference_Window",
+              "nativeQueryRef": "Reference_Window",
+              "displayName": "Training window"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ML_Clusters"
+                    }
+                  },
+                  "Property": "water_stress_median"
+                }
+              },
+              "queryRef": "ML_Clusters.water_stress_median",
+              "nativeQueryRef": "water_stress_median",
+              "displayName": "Water stress median"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ML_Clusters"
+                    }
+                  },
+                  "Property": "renewable_share_median"
+                }
+              },
+              "queryRef": "ML_Clusters.renewable_share_median",
+              "nativeQueryRef": "renewable_share_median",
+              "displayName": "Renewable share median"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ML_Clusters"
+                    }
+                  },
+                  "Property": "gdp_per_capita_median"
+                }
+              },
+              "queryRef": "ML_Clusters.gdp_per_capita_median",
+              "nativeQueryRef": "gdp_per_capita_median",
+              "displayName": "GDP/person median"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#CBD5E1'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Trained K-Means assignments and cluster profile'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

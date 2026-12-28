@@ -4,7 +4,7 @@
   "artifacts": [
     {
       "report": {
-        "path": "Corix.Report"
+        "path": "NewDash.Report"
       }
     }
   ],

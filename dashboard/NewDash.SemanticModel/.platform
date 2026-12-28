@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "NewDash"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "38cf59d8-63e3-4654-864a-2d2a1713796c"
+  }
+}

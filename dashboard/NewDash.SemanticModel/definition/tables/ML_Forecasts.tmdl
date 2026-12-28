@@ -1,0 +1,129 @@
+table ML_Forecasts
+	lineageTag: 993d2987-cb29-4331-b272-06d245232a1d
+
+	measure 'Actual Value' = AVERAGE(ML_Forecasts[target_next_year])
+		formatString: #,0.0
+		lineageTag: 9b99a167-85d6-41c7-8bda-6ec38a146234
+
+	measure 'ML Predicted' = AVERAGE(ML_Forecasts[model_pred])
+		formatString: #,0.0
+		lineageTag: c78a54cb-9885-4984-93ea-7d6bb44b857c
+
+	measure 'Persistence Baseline' = AVERAGE(ML_Forecasts[persistence_pred])
+		formatString: #,0.0
+		lineageTag: e4d77b85-5213-4618-86c4-cd0db6aafc21
+
+	measure 'Model MAE' = AVERAGE(ML_Forecasts[Abs_Error_Model])
+		formatString: #,0.00
+		lineageTag: f81b05d1-b6df-4e0e-953f-c6ea3164cf1a
+
+	measure 'Baseline MAE' = AVERAGE(ML_Forecasts[Abs_Error_Persistence])
+		formatString: #,0.00
+		lineageTag: 0506c628-fd97-43f8-8599-86b4d67d8524
+
+	measure 'MAE Improvement %' = DIVIDE([Baseline MAE] - [Model MAE], [Baseline MAE]) * 100
+		formatString: 0.0
+		lineageTag: 752742c6-af70-4b9e-a96a-fba218f8c576
+
+	measure 'Prediction Count' = COUNTROWS(ML_Forecasts)
+		formatString: #,0
+		lineageTag: 8cc86ed1-f4fc-46ae-b3f3-c9ef9c5fb85b
+
+	measure 'Best Model' = SELECTEDVALUE(ML_Forecasts[best_v2_model], "Multiple models")
+		lineageTag: 1f918706-5a32-4bfe-932c-92c4fe462504
+
+	column Country_ISO3
+		dataType: string
+		lineageTag: c62e6079-afd4-4e21-84ed-2fc58175e5ce
+		summarizeBy: none
+		sourceColumn: Country_ISO3
+
+	column Country_Name
+		dataType: string
+		lineageTag: 1ea1ce35-a88a-4f60-9e46-cc3209e1c151
+		summarizeBy: none
+		sourceColumn: Country_Name
+
+	column Year
+		dataType: int64
+		lineageTag: d2f8d055-f5be-4df9-9f2c-65877abac75e
+		summarizeBy: none
+		sourceColumn: Year
+
+	column year_to_predict
+		dataType: int64
+		lineageTag: dc1f23a6-0c2c-4334-b0bb-22bdf6cf44fd
+		summarizeBy: none
+		sourceColumn: year_to_predict
+
+	column target_lag_1
+		dataType: double
+		lineageTag: bf27547e-e2b5-414d-a9bc-c1437818db92
+		summarizeBy: none
+		sourceColumn: target_lag_1
+
+	column target_next_year
+		dataType: double
+		lineageTag: 812ba4d4-ed50-485a-9970-7e1df26d6f08
+		summarizeBy: none
+		sourceColumn: target_next_year
+
+	column target
+		dataType: string
+		lineageTag: 12ba4490-cae3-4cbf-8f02-3718c99d6bc2
+		summarizeBy: none
+		sourceColumn: target
+
+	column unit
+		dataType: string
+		lineageTag: 69dcd79e-078a-4746-a00d-ce800ea696dc
+		summarizeBy: none
+		sourceColumn: unit
+
+	column best_v2_model
+		dataType: string
+		lineageTag: 2734fe9d-0012-461d-a9a5-b960c5445e4e
+		summarizeBy: none
+		sourceColumn: best_v2_model
+
+	column persistence_pred
+		dataType: double
+		lineageTag: 193714e0-9847-4c9f-9e23-0daef9149fe0
+		summarizeBy: none
+		sourceColumn: persistence_pred
+
+	column model_pred
+		dataType: double
+		lineageTag: b0b65ee0-e480-479d-8b8a-5e7a6bb614de
+		summarizeBy: none
+		sourceColumn: model_pred
+
+	column Residual_Model
+		dataType: double
+		lineageTag: f4f68020-d507-4ed1-87eb-f0e5b5d0545a
+		summarizeBy: none
+		sourceColumn: Residual_Model
+
+	column Abs_Error_Model
+		dataType: double
+		lineageTag: 9babfb0b-d0fa-4d9f-a0db-ccb06f101a12
+		summarizeBy: none
+		sourceColumn: Abs_Error_Model
+
+	column Abs_Error_Persistence
+		dataType: double
+		lineageTag: 688df616-a1cd-4dfd-9968-97ec44d4717d
+		summarizeBy: none
+		sourceColumn: Abs_Error_Persistence
+
+	partition ML_Forecasts = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Fact_ML_Forecast_Predictions_PowerBI.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed blanks to null" = Table.ReplaceValue(#"Promoted headers", "", null, Replacer.ReplaceValue, Table.ColumnNames(#"Promoted headers")),
+				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"Country_ISO3", type text}, {"Country_Name", type text}, {"Year", Int64.Type}, {"year_to_predict", Int64.Type}, {"target_lag_1", type number}, {"target_next_year", type number}, {"target", type text}, {"unit", type text}, {"best_v2_model", type text}, {"persistence_pred", type number}, {"model_pred", type number}, {"Residual_Model", type number}, {"Abs_Error_Model", type number}, {"Abs_Error_Persistence", type number}}, "en-US")
+				in
+				    #"Set data types"
+

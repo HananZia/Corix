@@ -1,0 +1,72 @@
+table Dim_Country
+	lineageTag: 1360770a-17eb-44c1-bafb-863ca592c934
+
+	measure 'Clustered Countries' = COUNTROWS(FILTER(Dim_Country, NOT ISBLANK(Dim_Country[Cluster_ID])))
+		formatString: #,0
+		lineageTag: 3f183bfa-ab71-45ed-be4e-683fa64a1390
+
+	measure 'Cluster Count' = DISTINCTCOUNT(Dim_Country[Cluster_ID])
+		formatString: 0
+		lineageTag: 1c9d7cb8-00a8-4528-8993-4b51353b4e8a
+
+	column Country_ISO3
+		dataType: string
+		lineageTag: ce1d04d6-3487-4cd2-b073-f727ce33428d
+		summarizeBy: none
+		sourceColumn: Country_ISO3
+
+	column Country_Name
+		dataType: string
+		lineageTag: 64b3e1f4-b958-440e-b2e0-3248ba3e6f6a
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: Country_Name
+
+	column Country_M49
+		dataType: int64
+		lineageTag: 6418c0a8-d5c6-4889-b280-3da37ae9c1de
+		summarizeBy: none
+		sourceColumn: Country_M49
+
+	column Cluster_ID
+		dataType: int64
+		lineageTag: bd87d3e6-07e8-4d13-a1cd-b301317ea2c2
+		summarizeBy: none
+		sourceColumn: Cluster_ID
+
+	column Cluster_Archetype
+		dataType: string
+		lineageTag: a3b8f30e-ed94-416b-95d3-b7987fefb83d
+		summarizeBy: none
+		sourceColumn: Cluster_Archetype
+
+	column Region_Group
+		dataType: string
+		lineageTag: 7a58b0de-cf1d-4b5d-ba46-42eabfcec3ad
+		summarizeBy: none
+		sourceColumn: Region_Group
+
+	column Pakistan_Peer_Group
+		dataType: string
+		lineageTag: fb63b1b4-86ea-416a-84e2-359eb52a3426
+		summarizeBy: none
+		sourceColumn: Pakistan_Peer_Group
+
+	column Country_Group
+		dataType: string
+		lineageTag: f8620c71-63e4-4387-83da-25a7427953c7
+		summarizeBy: none
+		sourceColumn: Country_Group
+
+	partition Dim_Country = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Dim_Country.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed blanks to null" = Table.ReplaceValue(#"Promoted headers", "", null, Replacer.ReplaceValue, Table.ColumnNames(#"Promoted headers")),
+				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"Country_ISO3", type text}, {"Country_Name", type text}, {"Country_M49", Int64.Type}, {"Cluster_ID", Int64.Type}, {"Cluster_Archetype", type text}, {"Region_Group", type text}, {"Pakistan_Peer_Group", type text}}, "en-US"),
+				    #"Added short country group" = Table.AddColumn(#"Set data types", "Country_Group", each if [Cluster_ID] = 0 then "Fossil exporters" else if [Cluster_ID] = 1 then "Emerging" else if [Cluster_ID] = 2 then "Hydro / renewable" else if [Cluster_ID] = 3 then "High income" else "Not grouped", type text)
+				in
+				    #"Added short country group"
+

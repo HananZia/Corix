@@ -1,0 +1,26 @@
+table Dim_Target
+	lineageTag: 2c25cc7d-92a2-4006-8c88-c906dff6bd6d
+
+	column target
+		dataType: string
+		lineageTag: 24a263a8-6672-40e5-bc0e-7052f9c048f4
+		summarizeBy: none
+		sourceColumn: target
+
+	column Target_Label
+		dataType: string
+		lineageTag: 5f49036b-aa05-4247-a8b2-4b652ca1714f
+		summarizeBy: none
+		sourceColumn: Target_Label
+
+	partition Dim_Target = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Dim_Target.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed blanks to null" = Table.ReplaceValue(#"Promoted headers", "", null, Replacer.ReplaceValue, Table.ColumnNames(#"Promoted headers")),
+				    #"Set data types" = Table.TransformColumnTypes(#"Changed blanks to null", {{"target", type text}, {"Target_Label", type text}}, "en-US")
+				in
+				    #"Set data types"
+

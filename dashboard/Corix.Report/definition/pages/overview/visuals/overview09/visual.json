@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
   "name": "overview09",
   "position": {
     "x": 10,
     "y": 454,
-    "z": 9,
-    "height": 256,
     "width": 630,
+    "height": 256,
+    "z": 9,
     "tabOrder": 9
   },
   "visual": {
@@ -28,8 +28,8 @@
               },
               "queryRef": "Dim_Country.Country_Name",
               "nativeQueryRef": "Country_Name",
-              "active": true,
-              "displayName": "Country"
+              "displayName": "Country",
+              "active": true
             }
           ]
         },
@@ -53,6 +53,7 @@
         }
       }
     },
+    "drillFilterOtherVisuals": true,
     "objects": {
       "bubbleLayer": [
         {
@@ -80,36 +81,78 @@
             }
           }
         }
-      ],
-      "mapControls": [
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
         {
           "properties": {
-            "zoom": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "0.02D"
+                  "Value": "true"
                 }
               }
             },
-            "centerLatitude": {
-              "expr": {
-                "Literal": {
-                  "Value": "21.206930237047658D"
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
                 }
               }
             },
-            "centerLongitude": {
+            "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "-118.59294128417969D"
+                  "Value": "0D"
                 }
               }
             }
           }
         }
-      ]
-    },
-    "visualContainerObjects": {
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#94A3B8'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
       "title": [
         {
           "properties": {
@@ -131,6 +174,55 @@
               "expr": {
                 "Literal": {
                   "Value": "11D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "divider": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
                 }
               }
             }
@@ -164,7 +256,6 @@
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }
